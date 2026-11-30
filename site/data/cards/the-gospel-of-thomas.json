@@ -5,13 +5,46 @@
   "question": "How reliable is the Gospel of Thomas?",
   "subtitle": "Dating, Thomas 114, and what we don't defend",
   "card": "questions/the-gospel-of-thomas.md",
-  "aliases": ["is the Gospel of Thomas real", "when was Thomas written", "Thomas 114", "make herself male", "Nag Hammadi", "is Thomas Gnostic", "why isn't Thomas in the Bible", "Goodacre", "sayings gospel", "Oxyrhynchus"],
+  "aliases": [
+    "is the Gospel of Thomas real",
+    "when was Thomas written",
+    "Thomas 114",
+    "make herself male",
+    "Nag Hammadi",
+    "is Thomas Gnostic",
+    "why isn't Thomas in the Bible",
+    "Goodacre",
+    "sayings gospel",
+    "Oxyrhynchus"
+  ],
   "finding": "Thomas is a real, ancient, independently circulating collection of 114 Jesus sayings with no narrative, no passion, no atonement and no apocalypse, and the honest claim about it is narrower than our own notes have sometimes made. The defensible position is layered: a kernel of early sayings inside a collection whose received form is late and accretive. The mainstream dating of the collection is c. 140 CE; the 50-70 date is a real minority position. DeConick's rolling-corpus model is the most defensible frame. So we use Thomas as corroboration where it parallels Synoptic material, as evidence about a documented early community where it stands alone, and never as a standalone proof. It contains sayings we don't defend and would not read aloud, and we name them. Subtract Thomas entirely and every argument in this collection still stands on the red text.",
   "findingLinks": [
-    {"words": "a kernel of early sayings", "sources": ["Gospel of Thomas 9, the Sower without the allegory"]},
-    {"words": "as corroboration where it parallels Synoptic material", "sources": ["Gospel of Thomas 3 and 113", "Luke 17:20-21"]},
-    {"words": "as evidence about a documented early community where it stands alone", "sources": ["Gospel of Thomas 12"]},
-    {"words": "It contains sayings we don't defend", "sources": ["Gospel of Thomas 114", "Gospel of Thomas 7, the lion"]}
+    {
+      "words": "a kernel of early sayings",
+      "sources": [
+        "Gospel of Thomas 9, the Sower without the allegory"
+      ]
+    },
+    {
+      "words": "as corroboration where it parallels Synoptic material",
+      "sources": [
+        "Gospel of Thomas 3 and 113",
+        "Luke 17:20-21"
+      ]
+    },
+    {
+      "words": "as evidence about a documented early community where it stands alone",
+      "sources": [
+        "Gospel of Thomas 12"
+      ]
+    },
+    {
+      "words": "It contains sayings we don't defend",
+      "sources": [
+        "Gospel of Thomas 114",
+        "Gospel of Thomas 7, the lion"
+      ]
+    }
   ],
   "oneLiners": [
     "Mainstream dating is around 140. A real minority of specialists argue 50 to 70. We'll argue the layered model, and we'll tell you which layer we're standing on.",
@@ -27,32 +60,180 @@
     "Don't improvise an interpretation of Thomas 7 under pressure. There is no scholarly consensus.",
     "Don't use Thomas for the love-is-the-law argument. It has in-group love (25) and no love of enemies or neighbor. Thomas supplies the epistemology; the Synoptics supply the ethics."
   ],
-  "boardLabels": {"for": "WHAT HOLDS UP", "against": "THE UGLY SAYINGS · READ THESE FIRST", "other": "THE MANUSCRIPTS AND THE DEBATE"},
+  "boardLabels": {
+    "for": "WHAT HOLDS UP · Thomas as a second witness",
+    "against": "THE UGLY SAYINGS · READ THESE FIRST",
+    "other": "THE MANUSCRIPTS AND THE DEBATE"
+  },
   "sources": [
-    {"side": "for", "tier": "Thomas · Lambdin · multiple attestation", "title": "Gospel of Thomas 3 and 113", "path": "christianity/Incoming/gospel-of-thomas-full-text.md", "phrase": "spread out upon the earth", "edition": "Lambdin", "note": "Set against Luke 17:20-21, two source streams agree on the kingdom's location and timing. That holds even on a 140 CE dating, because the point is attestation across streams, not Thomas's priority. The strongest use."},
-    {"side": "for", "tier": "red text", "ref": "Luke 17:20-21", "phrase": "cometh not with observation", "note": "The Synoptic half of the parallel."},
-    {"side": "for", "tier": "Thomas · Lambdin · against every later orthodoxy", "title": "Gospel of Thomas 12", "path": "christianity/Incoming/gospel-of-thomas-full-text.md", "phrase": "James the righteous", "edition": "Lambdin", "note": "No priesthood, no church, no Peter-gets-the-keys; the authority goes to James. Nobody invents that in 140 CE."},
-    {"side": "for", "tier": "Thomas · Lambdin · the date-proof claim", "title": "Gospel of Thomas 70 and 1", "path": "christianity/Incoming/gospel-of-thomas-full-text.md", "phrase": "bring it forth from yourselves", "edition": "Lambdin", "note": "Whatever its date, Thomas documents a community that transmitted Jesus as a wisdom teacher whose answer to death was recognition: no cross-as-payment, no blood, no judgment day, no bishop. Early: a window onto pre-Pauline tradition. Late: proof the canonical process excluded them. Never let it become \"prove Thomas is early.\""},
-    {"side": "for", "tier": "Thomas · Lambdin · the independence evidence", "title": "Gospel of Thomas 9, the Sower without the allegory", "path": "christianity/Incoming/gospel-of-thomas-full-text.md", "phrase": "the sower went out", "edition": "Lambdin", "note": "Mark 4:13-20 appends an allegorical interpretation; Thomas 9 has none. Patterson catalogued this pattern across the shared material. If Thomas were copying finished gospels, the consistent stripping of their editorial work needs an explanation. Plus: no passion at all, and roughly 37 of 114 with Q parallels."},
-    {"side": "for", "tier": "Thomas · Lambdin · the earlier theology", "title": "Gospel of Thomas 22", "path": "christianity/Incoming/gospel-of-thomas-full-text.md", "phrase": "make the male and the female one and the same", "edition": "Lambdin", "note": "\"So that the male not be male nor the female.\" The dissolution of gender as a category. Saying 114 is a cruder, later restatement in the hierarchical idiom of its culture. An explanation, not an excuse."},
-    {"side": "against", "tier": "Thomas · Lambdin · we don't defend it", "title": "Gospel of Thomas 114", "path": "christianity/Incoming/gospel-of-thomas-full-text.md", "phrase": "make herself male", "edition": "Lambdin", "note": "Read it out loud yourself, first. The strongest candidate in the collection for a late accretion: last saying, appended after 113 which reads like a closing, in the ascetic idiom of the latest layer. \"Women are not worthy of life\" is Peter's line; Jesus's reply overrules the exclusion, and Mary stays. The same tool that handles 1 Corinthians 14:34-35 handles this: identify the layer, date it, don't attribute it to the center."},
-    {"side": "against", "tier": "Thomas · Lambdin · world-renouncing cluster", "title": "Gospel of Thomas 56, 80, 87, 112, 29", "path": "christianity/Incoming/gospel-of-thomas-full-text.md", "phrase": "superior to the world", "edition": "Lambdin", "note": "\"Gnostic world-hatred.\" Concede the cluster: second-century Syrian ascetic milieu (Gathercole), accretion on the layered model. But read them: having understood the world you are \"superior to\" it, a knowledge claim, in a collection that says the kingdom is spread out upon the earth. And \"whoever loves their life loses it\" (John 12:25), \"hate father and mother\" (Luke 14:26), Romans 7-8 are canonical and harsher."},
-    {"side": "against", "tier": "Thomas · Lambdin · genuinely obscure", "title": "Gospel of Thomas 7, the lion", "path": "christianity/Incoming/gospel-of-thomas-full-text.md", "phrase": "Blessed is the lion", "edition": "Lambdin", "note": "Nobody knows what it means. \"That one's genuinely obscure\" is a stronger answer than a guess, and it buys credibility for everything else."},
-    {"side": "against", "tier": "Thomas · Lambdin · the most substantive criticism", "title": "Gospel of Thomas 25, the only love command", "path": "christianity/Incoming/gospel-of-thomas-full-text.md", "phrase": "Love your brother like your soul", "edition": "Lambdin", "note": "\"Thomas has no love-of-enemies and no love-of-neighbor.\" Verified. In-group love only; 101 requires hating father and mother. So the division of labor: Thomas supplies the epistemology, the Synoptics the ethics. The love case stands on Mark 12:29-31, Matthew 5:43-48, Luke 6:27-36, Matthew 25, John 13:34-35, Leviticus 19:18 and Didache 1-2."},
-    {"side": "against", "tier": "Thomas · Lambdin · \"no cross\" is false", "title": "Gospel of Thomas 55", "path": "christianity/Incoming/gospel-of-thomas-full-text.md", "phrase": "take up his cross", "edition": "Lambdin", "note": "Cross-bearing as the cost of following (Matthew 10:38; Luke 14:27), not the crucifixion as atonement. Make the precise claim and it's airtight."},
-    {"side": "against", "tier": "Thomas · Lambdin · proto-Gnostic affinities, conceded", "title": "Gospel of Thomas 28", "path": "christianity/Incoming/gospel-of-thomas-full-text.md", "phrase": "I found all of them intoxicated", "edition": "Lambdin", "note": "\"Thomas is a Gnostic gospel.\" Thomas has no demiurge, archons, Sophia myth, aeons or cosmogony. It exalts James, blesses the poor, debates circumcision in Jewish terms, and circulated in Greek at Oxyrhynchus. Concede what's real: 28 is a revealer-descent saying and the monachos material (16, 49, 75) has proto-Gnostic affinities, in the later layer. A wisdom collection with proto-Gnostic accretions."},
-    {"side": "other", "tier": "the manuscripts · not held", "title": "Nag Hammadi Codex II (c. 340, Coptic); P.Oxy. 1, 654, 655 (Greek, c. 130-250)", "link": "https://en.wikipedia.org/wiki/Gospel_of_Thomas#Manuscripts", "note": "Our earliest physical fragment is c. 200 CE and the only complete text is a fourth-century Coptic translation. Concede that first. Then: the Greek fragments prove Thomas circulated in Greek in Egypt before the Coptic, and differ from it in minor ways, which is direct manuscript evidence that the collection moved and grew in transmission."},
-    {"side": "other", "tier": "the dating debate · scholarship, in copyright", "title": "Goodacre (2012), Gathercole (2014) vs. Koester, Patterson, Crossan; DeConick (2005) in the middle", "link": "https://en.wikipedia.org/wiki/Gospel_of_Thomas#Date_of_composition", "note": "Goodacre's argument is serious and partially correct: concede the Synoptic fingerprints in some sayings. His evidence is saying-by-saying and his conclusion collection-wide, which is what the rolling-corpus model predicts. Secondary orality is a real mechanism (Dunn). And the hole stays open: if Thomas read all three Synoptics, the total absence of the passion and the James appointment are unexplained. We cannot prove independence and don't claim to; genuinely contested is enough for corroborative use."},
-    {"side": "for", "tier": "patristic · held", "title": "Clement of Alexandria, Stromata 2.9, the Gospel to the Hebrews", "path": "christianity/Incoming/clement-of-alexandria-stromata-full-text.md", "phrase": "He that wonders shall reign, and he that has reigned shall rest", "edition": "ANF vol. 2, public domain", "note": "Thomas 2's saying, quoted about 200 from another gospel by name, so it circulated outside Thomas. The Coptic Thomas has no \"rest\" (that step is in the Greek P.Oxy. 654, not held); the 5.14 form names no source."},
-    {"side": "other", "tier": "Greek NT · held", "title": "Luke 16:13 // Matthew 6:24, the case for Q in one verse", "path": "christianity/Incoming/greek-nt-westcott-hort/03-luke.md", "phrase": "ουδεις οικετης δυναται δυσιν κυριοις δουλευειν", "edition": "Westcott-Hort 1881", "note": "Matthew 6:24 has the same 27 Greek words in the same order, lacking only οικετης. Agreement this close is what the Q hypothesis explains."}
+    {
+      "side": "for",
+      "tier": "Thomas · Lambdin · a second witness to Luke 17",
+      "title": "Gospel of Thomas 3 and 113",
+      "path": "christianity/Incoming/gospel-of-thomas-full-text.md",
+      "phrase": "spread out upon the earth",
+      "edition": "Lambdin",
+      "note": "Thomas 113: asked when the kingdom will come, Jesus says \"It will not come by waiting for it. It will not be a matter of saying 'here it is' or 'there it is.' Rather, the kingdom of the father is spread out upon the earth, and men do not see it.\" Thomas 3: \"the kingdom is inside of you, and it is outside of you.\" Luke 17:20-21 says the same about timing and place: \"The kingdom of God cometh not with observation: Neither shall they say, Lo here! or, lo there! for, behold, the kingdom of God is within you.\" (Lambdin's translation.) Why it's here: two separate streams of tradition agree on where the kingdom is and when it comes. That holds even if Thomas dates to 140, because the point is attestation across streams, not that Thomas came first. It is the strongest use of Thomas: corroboration of the red text."
+    },
+    {
+      "side": "for",
+      "tier": "red text · the gospel half of the parallel",
+      "ref": "Luke 17:20-21",
+      "phrase": "cometh not with observation",
+      "note": "Asked when the kingdom of God should come, Jesus says: \"The kingdom of God cometh not with observation: Neither shall they say, Lo here! or, lo there! for, behold, the kingdom of God is within you.\" Thomas 113 (Lambdin) gives the same answer: \"It will not be a matter of saying 'here it is' or 'there it is.' Rather, the kingdom of the father is spread out upon the earth, and men do not see it.\" Why it's here: it is the canonical half of the parallel. The teaching stands on Luke; Thomas adds a second witness to it."
+    },
+    {
+      "side": "for",
+      "tier": "Thomas · Lambdin · against every later orthodoxy",
+      "title": "Gospel of Thomas 12",
+      "path": "christianity/Incoming/gospel-of-thomas-full-text.md",
+      "phrase": "James the righteous",
+      "edition": "Lambdin",
+      "note": "The disciples ask who will lead them after Jesus leaves. He answers: \"Wherever you are, you are to go to James the righteous, for whose sake heaven and earth came into being.\" (Lambdin's translation.) Thomas has no priesthood, no church, and no keys given to Peter; the authority goes to James. Why it's here: it is one of the arguments for independence that holds up. Naming James runs against the interest of every later orthodoxy, Roman and Protestant alike. Nobody invents that in 140."
+    },
+    {
+      "side": "for",
+      "tier": "Thomas · Lambdin · the date-proof claim",
+      "title": "Gospel of Thomas 70 and 1",
+      "path": "christianity/Incoming/gospel-of-thomas-full-text.md",
+      "phrase": "bring it forth from yourselves",
+      "edition": "Lambdin",
+      "note": "Thomas 70: \"That which you have will save you if you bring it forth from yourselves. That which you do not have within you will kill you if you do not have it within you.\" Thomas 1: \"Whoever finds the interpretation of these sayings will not experience death.\" (Lambdin's translation.) Why it's here: this is the one claim about Thomas that doesn't depend on its date. Whatever its date, it shows a Christian community that passed Jesus on as a wisdom teacher whose answer to death was recognition, with no cross-as-payment, no blood, no judgment day, no rapture and no bishop. If Thomas is early, that is a window onto tradition before Paul. If it is late, it proves a large second-century community still read Jesus this way and the canon left them out. Both help, and one is certainly true. Never let the conversation become prove Thomas is early."
+    },
+    {
+      "side": "for",
+      "tier": "Thomas · Lambdin · the independence evidence",
+      "title": "Gospel of Thomas 9, the Sower without the allegory",
+      "path": "christianity/Incoming/gospel-of-thomas-full-text.md",
+      "phrase": "the sower went out",
+      "edition": "Lambdin",
+      "note": "Thomas 9 gives the parable of the sower: \"Now the sower went out, took a handful (of seeds), and scattered them,\" through the seed on the good soil that \"bore sixty per measure and a hundred and twenty per measure,\" and it stops there. (Lambdin's translation.) Mark tells the same parable and then adds an explanation that makes it an allegory: \"Know ye not this parable? and how then will ye know all parables? The sower soweth the word\" (Mark 4:13-20). Why it's here: it is one of the independence arguments that survives the critics. Stephen Patterson catalogued this pattern across the shared sayings: Thomas's versions often lack the gospels' editorial layer. If Thomas were copying finished gospels, the steady stripping of their edits needs explaining. Add that Thomas has no passion story at all, and that roughly 37 of its 114 sayings have Q parallels. This is why the dating is still debated. It doesn't prove independence, and we don't claim it does."
+    },
+    {
+      "side": "for",
+      "tier": "Thomas · Lambdin · the earlier theology, set against 114",
+      "title": "Gospel of Thomas 22",
+      "path": "christianity/Incoming/gospel-of-thomas-full-text.md",
+      "phrase": "make the male and the female one and the same",
+      "edition": "Lambdin",
+      "note": "Thomas 22: \"when you make the two one, and when you make the inside like the outside and the outside like the inside, and the above like the below, and when you make the male and the female one and the same, so that the male not be male nor the female; ... then will you enter the kingdom.\" (Lambdin's translation.) That dissolves gender as a category. Thomas 114, by contrast, has Jesus say he will lead Mary \"in order to make her male.\" Why it's here: Thomas itself states the opposite goal to 114. On our reading, 114 is a cruder, later restatement of 22's make the two one, in the idiom of a culture where male was the default complete human. That is an explanation, not an excuse, and we don't oversell it."
+    },
+    {
+      "side": "against",
+      "tier": "Thomas · Lambdin · we don't defend it",
+      "title": "Gospel of Thomas 114",
+      "path": "christianity/Incoming/gospel-of-thomas-full-text.md",
+      "phrase": "make herself male",
+      "edition": "Lambdin",
+      "note": "Thomas 114: Simon Peter says \"Let Mary leave us, for women are not worthy of life.\" Jesus answers: \"I myself shall lead her in order to make her male, so that she too may become a living spirit resembling you males. For every woman who will make herself male will enter the kingdom of heaven.\" (Lambdin's translation.) Why it's here: it is the saying critics reach for first, so we read it out loud ourselves, first. We don't defend it, we don't need it, and it is ugly. Our analysis: it is the strongest candidate in the collection for a late addition. It is the last saying, appended after 113, which reads like a closing, and it sits with the latest, most ascetic material. Note who says what: women are not worthy of life is Peter's line; Jesus's reply overrules the exclusion, and Mary stays. By modern standards the terms are still indefensible. And the tool that handles 1 Corinthians 14:34-35 (identify the layer, date it, don't attribute it to the center) is the same tool we use here. We apply it to both or to neither."
+    },
+    {
+      "side": "against",
+      "tier": "Thomas · Lambdin · world-renouncing cluster",
+      "title": "Gospel of Thomas 56, 80, 87, 112, 29",
+      "path": "christianity/Incoming/gospel-of-thomas-full-text.md",
+      "phrase": "superior to the world",
+      "edition": "Lambdin",
+      "note": "The world-renouncing sayings. Thomas 56: \"Whoever has come to understand the world has found (only) a corpse, and whoever has found a corpse is superior to the world.\" Thomas 80: \"He who has recognized the world has found the body, but he who has found the body is superior to the world.\" Thomas 87: \"Wretched is the body that is dependant upon a body.\" Thomas 112: \"Woe to the flesh that depends on the soul; woe to the soul that depends on the flesh.\" Thomas 29: \"I am amazed at how this great wealth has made its home in this poverty.\" (Lambdin's translation.) Why it's here: this is the other side's case that Thomas teaches world-hatred, and we concede the cluster: Gathercole's reading, that it comes from a second-century Syrian ascetic setting, is reasonable, and on the layered model it is a later addition. But read what they say. 56 and 80 end the same way: having understood the world, you are \"superior to the world.\" That is a claim about seeing through matter, in a collection that says the kingdom is \"spread out upon the earth\" (113). Thomas 29 is the image Paul uses: \"we have this treasure in earthen vessels\" (2 Corinthians 4:7). And the canon has the same language: \"He that loveth his life shall lose it\" (John 12:25); \"If any man come to me, and hate not his father, and mother ... he cannot be my disciple\" (Luke 14:26). Paul's flesh and spirit in Romans 7-8 is harsher than anything in Thomas."
+    },
+    {
+      "side": "against",
+      "tier": "Thomas · Lambdin · genuinely obscure",
+      "title": "Gospel of Thomas 7, the lion",
+      "path": "christianity/Incoming/gospel-of-thomas-full-text.md",
+      "phrase": "Blessed is the lion",
+      "edition": "Lambdin",
+      "note": "Thomas 7: \"Blessed is the lion which becomes man when consumed by man; and cursed is the man whom the lion consumes, and the lion becomes man.\" (Lambdin's translation.) Why it's here: it is the saying critics call incoherent, and the honest answer is that nobody knows what it means. There is no scholarly consensus. Saying so plainly is a stronger answer than an improvised guess, and it buys credibility for everything else on the card."
+    },
+    {
+      "side": "against",
+      "tier": "Thomas · Lambdin · the closest it comes to a love command",
+      "title": "Gospel of Thomas 25, the only love command",
+      "path": "christianity/Incoming/gospel-of-thomas-full-text.md",
+      "phrase": "Love your brother like your soul",
+      "edition": "Lambdin",
+      "note": "Thomas 25: \"Love your brother like your soul, guard him like the pupil of your eye.\" (Lambdin's translation.) That is love within the group. Thomas 95 gives an economic ethic: \"If you have money, do not lend it at interest, but give it to one from whom you will not get it back.\" Thomas 101 says \"Whoever does not hate his father and his mother as I do cannot become a disciple to me\" (and, in the next line, whoever does not love them as he does cannot either). There is no love your enemies and no love your neighbour as yourself anywhere in the 114 sayings. Why it's here: this is the most substantive criticism of Thomas, and it is correct. So the division of labor has to be said honestly: Thomas supplies how the kingdom is seen; the other gospels supply the ethics. The love case stands on the red text and the earliest community documents without Thomas: Mark 12:29-31, Matthew 5:43-48, Luke 6:27-36, Matthew 7:12, Matthew 25:31-46, John 13:34-35, Leviticus 19:18 behind them all, and Didache 1-2."
+    },
+    {
+      "side": "against",
+      "tier": "Thomas · Lambdin · the cross is in Thomas, once",
+      "title": "Gospel of Thomas 55",
+      "path": "christianity/Incoming/gospel-of-thomas-full-text.md",
+      "phrase": "take up his cross",
+      "edition": "Lambdin",
+      "note": "Thomas 55: \"whoever does not hate his brothers and sisters and take up his cross in my way will not be worthy of me.\" (Lambdin's translation.) It parallels Matthew 10:38 (\"he that taketh not his cross, and followeth after me, is not worthy of me\") and Luke 14:27 (\"whosoever doth not bear his cross, and come after me, cannot be my disciple\"). Why it's here: critics use it to correct the line that there is no cross in Thomas, and they are right, so we say it first. It is carrying the cross as the cost of following, not the crucifixion as atonement. The precise claim: no passion story, no account of the crucifixion, no atonement theology, no blood. Said that way, it holds."
+    },
+    {
+      "side": "against",
+      "tier": "Thomas · Lambdin · proto-Gnostic affinities, conceded",
+      "title": "Gospel of Thomas 28",
+      "path": "christianity/Incoming/gospel-of-thomas-full-text.md",
+      "phrase": "I found all of them intoxicated",
+      "edition": "Lambdin",
+      "note": "Thomas 28: \"I took my place in the midst of the world, and I appeared to them in flesh. I found all of them intoxicated; I found none of them thirsty.\" (Lambdin's translation.) Why it's here: it is real evidence for the charge that Thomas is a Gnostic gospel, and we concede it: 28 is a saying about a revealer coming down into the world, and the solitary one sayings (16, 49, 75) have genuine proto-Gnostic affinities. Both belong to the later layer. But Thomas has none of the machinery of classical Gnosticism: no demiurge, no archons, no Sophia myth, no aeons, no evil creator god, no account of creation at all. It exalts James (12), blesses the poor (54), debates circumcision in Jewish terms (53), and circulated in Greek at Oxyrhynchus. The accurate description is a wisdom collection with proto-Gnostic additions, not a Gnostic treatise."
+    },
+    {
+      "side": "other",
+      "tier": "the manuscripts · not held",
+      "title": "Nag Hammadi Codex II (c. 340, Coptic); P.Oxy. 1, 654, 655 (Greek, c. 130-250)",
+      "link": "https://en.wikipedia.org/wiki/Gospel_of_Thomas#Manuscripts",
+      "note": "What we physically have: the complete 114 sayings survive only in a Coptic manuscript from about 340 (Nag Hammadi Codex II). Three Greek fragments are older: P.Oxy. 1 (about 200), P.Oxy. 654 (about 250) and P.Oxy. 655 (about 130-250). None of these manuscripts is held in the library. Why it's here: we state what we have before anyone else does. Our earliest physical fragment is around 200, and the only full text is a fourth-century translation; we concede that first. But the Greek fragments prove Thomas circulated in Greek, in Egypt, well before the Coptic, so it is not a Nag Hammadi composition. And they differ from the Coptic in small ways, which is direct manuscript evidence that the collection moved and grew as it was copied. That is what makes the layered model more than a convenience."
+    },
+    {
+      "side": "other",
+      "tier": "the dating debate · scholarship, in copyright",
+      "title": "Goodacre (2012), Gathercole (2014) vs. Koester, Patterson, Crossan; DeConick (2005) in the middle",
+      "link": "https://en.wikipedia.org/wiki/Gospel_of_Thomas#Date_of_composition",
+      "note": "The dating, stated accurately. The mainstream view: c. 120-140, dependent on the other gospels (Mark Goodacre, 2012; Simon Gathercole, 2014). A real minority: core sayings 50-70, independent of them (Koester, Patterson, Davies, Crossan). In the middle, April DeConick (2005): an early kernel with additions running to about 120. These books are in copyright and not held. Why it's here: this is the other side's best argument, and we treat it as serious and partly correct. Goodacre shows Thomas agreeing with wording that is Matthew's or Luke's own editing of Mark; we concede those fingerprints in some sayings. But his evidence is saying by saying and his conclusion is about the whole collection, which is exactly what the layered model predicts: later additions carry later wording. Sayings could also pick up gospel wording by being heard read aloud (secondary orality, a real mechanism in James Dunn's work). And the hole stays open: if Thomas read all three gospels, why no passion story at all, and why James over Peter? We cannot prove independence and don't claim to. Genuinely contested is enough to use Thomas as corroboration, not as a proof text."
+    },
+    {
+      "side": "for",
+      "tier": "patristic · held · Thomas 2 quoted from another gospel",
+      "title": "Clement of Alexandria, Stromata 2.9, the Gospel to the Hebrews",
+      "path": "christianity/Incoming/clement-of-alexandria-stromata-full-text.md",
+      "phrase": "He that wonders shall reign, and he that has reigned shall rest",
+      "edition": "ANF vol. 2, public domain",
+      "note": "Clement of Alexandria, writing about 200: \"So also in the Gospel to the Hebrews it is written, 'He that wonders shall reign, and he that has reigned shall rest.'\" It is the same saying as Thomas 2: \"Let him who seeks continue seeking until he finds. When he finds, he will become troubled. When he becomes troubled, he will be astonished, and he will rule over the All\" (Lambdin). Why it's here: it shows one of Thomas's sayings circulating outside Thomas, under another gospel's name. Two cautions: the Coptic Thomas has no rest at the end (that step is in the Greek fragment P.Oxy. 654, not held), and the longer form in Stromata 5.14 names no source."
+    },
+    {
+      "side": "other",
+      "tier": "Greek NT · held · why Q is thought to exist",
+      "title": "Luke 16:13 // Matthew 6:24, the case for Q in one verse",
+      "path": "christianity/Incoming/greek-nt-westcott-hort/03-luke.md",
+      "phrase": "ουδεις οικετης δυναται δυσιν κυριοις δουλευειν",
+      "edition": "Westcott-Hort 1881",
+      "note": "Luke 16:13 in the Westcott-Hort Greek begins \"ουδεις οικετης δυναται δυσιν κυριοις δουλευειν.\" Matthew 6:24 has the same 27 Greek words in the same order, lacking only οικετης, servant. You can see it in the KJV: Luke has \"No servant can serve two masters,\" Matthew \"No man can serve two masters,\" and both go on \"Ye cannot serve God and mammon.\" Why it's here: agreement this close between two writers who don't otherwise share this material is what the Q hypothesis explains. It matters for Thomas because roughly 37 of its 114 sayings have Q parallels, and Thomas proved that a gospel of sayings alone existed, which before 1945 was the standard objection to Q itself."
+    }
   ],
   "goDeeper": [
-    {"title": "Primary source, all 114 sayings, Lambdin. Verify here before quoting; sayings are inline as (N)", "path": "christianity/Incoming/gospel-of-thomas-full-text.md"},
-    {"title": "The Lambdin-vs-our-notes translation variants table (sayings 12, 13, 113)", "path": "questions/CITATION-NOTES.md"},
-    {"title": "The manuscripts, the Oxyrhynchus table, the full dating debate, DeConick's model", "path": "gnosticism/gospel-of-thomas/2026-02-22-gospel-of-thomas-deep-dive.md"},
-    {"title": "The three-position dating table with named proponents; Thomas and Q", "path": "christianity/gospel-of-thomas-cliff-notes.md"},
-    {"title": "What classical Gnosticism actually contains: the control for the \"Thomas is Gnostic\" objection", "path": "gnosticism/00-overview.md"},
-    {"title": "The companion card: the same discipline applied to John", "path": "questions/how-we-read-john.md"}
+    {
+      "title": "Primary source, all 114 sayings, Lambdin. Verify here before quoting; sayings are inline as (N)",
+      "path": "christianity/Incoming/gospel-of-thomas-full-text.md"
+    },
+    {
+      "title": "The Lambdin-vs-our-notes translation variants table (sayings 12, 13, 113)",
+      "path": "questions/CITATION-NOTES.md"
+    },
+    {
+      "title": "The manuscripts, the Oxyrhynchus table, the full dating debate, DeConick's model",
+      "path": "gnosticism/gospel-of-thomas/2026-02-22-gospel-of-thomas-deep-dive.md"
+    },
+    {
+      "title": "The three-position dating table with named proponents; Thomas and Q",
+      "path": "christianity/gospel-of-thomas-cliff-notes.md"
+    },
+    {
+      "title": "What classical Gnosticism actually contains: the control for the \"Thomas is Gnostic\" objection",
+      "path": "gnosticism/00-overview.md"
+    },
+    {
+      "title": "The companion card: the same discipline applied to John",
+      "path": "questions/how-we-read-john.md"
+    }
   ],
-  "next": ["how-we-read-john", "two-ways-kingdom-within", "hell-afterlife"]
+  "next": [
+    "how-we-read-john",
+    "two-ways-kingdom-within",
+    "hell-afterlife"
+  ]
 }

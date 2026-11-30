@@ -5,15 +5,59 @@
   "question": "What does the resurrection evidence actually support?",
   "subtitle": "",
   "card": "questions/resurrection.md",
-  "aliases": ["did Jesus rise from the dead", "is the resurrection historical", "empty tomb", "do I have to believe in the resurrection", "minimal facts", "the disciples died for it", "1 Corinthians 15", "ending of Mark", "post-resurrection appearances", "bodily resurrection"],
+  "aliases": [
+    "did Jesus rise from the dead",
+    "is the resurrection historical",
+    "empty tomb",
+    "do I have to believe in the resurrection",
+    "minimal facts",
+    "the disciples died for it",
+    "1 Corinthians 15",
+    "ending of Mark",
+    "post-resurrection appearances",
+    "bodily resurrection"
+  ],
   "finding": "Something happened after the crucifixion that convinced a shattered group of Jewish followers their teacher was alive and vindicated. We take that seriously, and we don't claim to know what it was. The sources describe appearances, not an examined body, and they describe them inconsistently and with increasing detail the later they were written. Our claim is narrower: salvation in Jesus's own recorded teaching never depends on believing a historical event. Asked how to obtain eternal life he answered \"keep the commandments.\" In the forty days the texts give him after the resurrection, he commissions repentance, forgiveness, service and the kingdom, and never once tells anyone to believe his death was a payment for sin. The requirement to affirm the event as the condition of salvation is Pauline and then Nicene. It is not his.",
   "findingLinks": [
-    {"words": "The sources describe appearances", "sources": ["1 Corinthians 15:5-8"]},
-    {"words": "with increasing detail the later they were written", "sources": ["Mark 16:8", "Mark 16:9"]},
-    {"words": "keep the commandments", "sources": ["Matthew 19:17"]},
-    {"words": "In the forty days", "sources": ["Acts 1:3"]},
-    {"words": "he commissions repentance, forgiveness, service and the kingdom", "sources": ["Luke 24:47", "John 20:23", "Matthew 28:20"]},
-    {"words": "is Pauline", "sources": ["1 Corinthians 15:14"]}
+    {
+      "words": "The sources describe appearances",
+      "sources": [
+        "1 Corinthians 15:5-8"
+      ]
+    },
+    {
+      "words": "with increasing detail the later they were written",
+      "sources": [
+        "Mark 16:8",
+        "Mark 16:9"
+      ]
+    },
+    {
+      "words": "keep the commandments",
+      "sources": [
+        "Matthew 19:17"
+      ]
+    },
+    {
+      "words": "In the forty days",
+      "sources": [
+        "Acts 1:3"
+      ]
+    },
+    {
+      "words": "he commissions repentance, forgiveness, service and the kingdom",
+      "sources": [
+        "Luke 24:47",
+        "John 20:23",
+        "Matthew 28:20"
+      ]
+    },
+    {
+      "words": "is Pauline",
+      "sources": [
+        "1 Corinthians 15:14"
+      ]
+    }
   ],
   "oneLiners": [
     "We're not saying it didn't happen. We're saying nothing in his own words makes your standing with God depend on your opinion about it.",
@@ -28,30 +72,147 @@
     "Don't dodge Luke 24:26 and 24:46-47. Concede that Luke reads the suffering as necessary; then read what gets proclaimed: repentance.",
     "Don't use the podcast-archive Tabor episodes as sources. Background only; auto-captioned."
   ],
-  "boardLabels": {"for": "FOR", "against": "AGAINST · READ THESE FIRST", "other": "THE OTHER STACK · Paul's creed"},
+  "boardLabels": {
+    "for": "HIS TEACHING DOESN'T HANG ON IT · the risen Jesus's commission and how the accounts grew",
+    "against": "BELIEF IN THE EVENT IS THE GATE · READ THESE FIRST",
+    "other": "PAUL'S CREED · the earliest list of appearances"
+  },
   "sources": [
-    {"side": "for", "tier": "red text · after the resurrection", "ref": "Matthew 28:20", "phrase": "observe all things whatsoever I have commanded you", "note": "The commission is the commandments. If believing in the atoning death were the saving message, this was the moment and this was the audience."},
-    {"side": "for", "tier": "red text · after the resurrection · John", "ref": "John 20:23", "phrase": "Whose soever sins ye remit", "note": "Forgiveness delegated directly to human beings with no blood mechanism attached. (Demoted under the how-we-read-John rule; Matthew 18:18 and 6:14-15 carry the point without it.)"},
-    {"side": "for", "tier": "Acts · after the resurrection", "ref": "Acts 1:3", "phrase": "pertaining to the kingdom of God", "note": "Forty days, \"speaking of the things pertaining to the kingdom of God.\""},
-    {"side": "for", "tier": "red text · after the resurrection · own it", "ref": "Luke 24:47", "phrase": "repentance and remission of sins", "note": "Concede the obvious half: Luke's risen Jesus reads the suffering as scripturally necessary (24:26, 24:46). Then read the rest: what gets proclaimed is repentance. Not belief in a transaction. \"Necessary that he suffer\" and \"believe his death paid your debt\" are two different claims."},
-    {"side": "for", "tier": "red text · triple-attested", "ref": "Matthew 19:17", "phrase": "keep the commandments", "note": "He answered the salvation question before the cross existed as a doctrine. A condition anyone in any century can meet; no historical event has to be verified first."},
-    {"side": "for", "tier": "red text · earliest gospel", "ref": "Mark 16:8", "phrase": "for they were afraid", "note": "Mark ends here in Sinaiticus and Vaticanus: a forward reference to Galilee (16:7) and no narrated encounter. Then watch the development: Matthew's mountain where \"some doubted\" (28:17); Luke and John's touching, wound inspection, broiled fish. The appearances get more corporeal, more detailed and less geographically consistent as the sources get later."},
-    {"side": "for", "tier": "red text", "ref": "Luke 24:49", "phrase": "tarry ye in the city of Jerusalem", "note": "Mark and Matthew send the disciples to Galilee; Luke tells them to stay in Jerusalem (also Acts 1:4). One of those gospels is wrong about where the most important event in history happened."},
-    {"side": "for", "tier": "Thomas · Lambdin · date-proof", "title": "Gospel of Thomas 70 and 1", "path": "christianity/Incoming/gospel-of-thomas-full-text.md", "phrase": "bring it forth from yourselves", "edition": "Lambdin", "note": "114 sayings, no passion narrative, no empty tomb, no appearances, no atonement. Whatever its date, an early Jesus community built its entire soteriology without the event. Don't argue Thomas's priority here."},
-    {"side": "against", "tier": "what Paul taught", "ref": "1 Corinthians 15:14", "phrase": "your faith is also vain", "note": "\"If Christ has not been raised, your faith is futile.\" Paul's criterion, inside Paul's system, the same one that makes confession the mechanism (Romans 10:9). Jesus, asked the identical question, pointed to the commandments. Prefer Paul's standard if you like, but say so, because only one of them comes from Jesus."},
-    {"side": "against", "tier": "red text · own gospel", "ref": "Luke 24:26", "phrase": "Ought not Christ to have suffered", "note": "\"Your own gospel says the cross was required.\" Granted. \"Necessary\" in Luke is scriptural fulfillment, not penal substitution, which needs a further claim Luke never makes. Three verses later what is proclaimed is repentance (24:47)."},
-    {"side": "against", "tier": "what Paul taught · the five hundred", "ref": "1 Corinthians 15:6", "phrase": "five hundred brethren at once", "note": "\"The minimal-facts case: empty tomb, appearances, five hundred witnesses.\" Appearance claims are good evidence of experiences people couldn't explain. They cannot discriminate between a body and a vision, because the sources use one verb for both. The five hundred are never named, located or interviewed; they appear once, in a list, in a letter."},
-    {"side": "against", "tier": "KJV prints it · absent from Sinaiticus and Vaticanus", "ref": "Mark 16:9", "phrase": "when Jesus was risen early", "note": "The longer ending, 16:9-20. The KJV has it; our two oldest complete Greek codices don't; nearly every modern Bible brackets it (Ehrman and the committees of believing scholars agree). \"The disciples died for this\": sincerity establishes belief, not accuracy, which is what we concede. The tomb narratives strain: three women and a young man; an earthquake and an angel; two men; Mary alone, then two angels."},
-    {"side": "against", "tier": "early church · the gate", "title": "Didache 1-6 and 9-10: no creed, no resurrection requirement", "path": "christianity/Incoming/didache-full-text.md", "phrase": "two ways, one of life", "edition": "Richardson (1953)", "note": "\"Denying the bodily resurrection means you aren't a Christian.\" We're not denying it; we decline to make an unverifiable event the gate, because the earliest Christians didn't. The pre-baptismal catechism has no creed and no resurrection requirement. The \"unless you affirm X\" line enters with Paul and hardens at Nicaea."},
-    {"side": "other", "tier": "what Paul taught · the creed, mid-30s", "ref": "1 Corinthians 15:5-8", "phrase": "he was seen of Cephas", "note": "Received tradition (παρέλαβον / παρέδωκα), Aramaic \"Cephas\", dated by Lüdemann, Hengel and Habermas alike to within two to five years of the crucifixion. Granted loudly. One verb, ōphthē, for Cephas, the Twelve, the five hundred and Paul himself. Pushing it back to the 30s makes the problem older, not smaller: the earliest formula reports appearances in language that cannot distinguish a body from a vision. (\"Died for our sins\" is inside the formula too; early attestation of an interpretation is not Jesus teaching it.)"},
-    {"side": "other", "tier": "Acts · the only first-person witness", "ref": "Acts 26:19", "phrase": "the heavenly vision", "note": "Paul's own experience is a light and a voice, and Acts has him call it exactly that: \"the heavenly vision.\" He places it in the same grammatical category as everyone else's (Tabor, Paul and Jesus, 2012)."}
+    {
+      "side": "for",
+      "tier": "red text · after the resurrection · the commission is the commandments",
+      "ref": "Matthew 28:20",
+      "phrase": "observe all things whatsoever I have commanded you",
+      "note": "The risen Jesus sends his disciples out \"Teaching them to observe all things whatsoever I have commanded you.\" Why it's here: when the risen Jesus gives his followers their message, its content is his commandments. If believing in the atoning death were the saving message, this was the moment and this was the audience, and he doesn't say it."
+    },
+    {
+      "side": "for",
+      "tier": "red text · after the resurrection · John · forgiveness handed to people",
+      "ref": "John 20:23",
+      "phrase": "Whose soever sins ye remit",
+      "note": "The risen Jesus tells the disciples: \"Whose soever sins ye remit, they are remitted unto them; and whose soever sins ye retain, they are retained.\" Forgiveness goes straight to human beings, with no blood mechanism attached. This is John, and under the library's rule for reading John it carries less weight, but Matthew carries the same point without it: \"if ye forgive men their trespasses, your heavenly Father will also forgive you\" (6:14), and \"Whatsoever ye shall bind on earth shall be bound in heaven\" (18:18). Why it's here: after the resurrection, forgiveness is handed to people, not tied to belief in a payment."
+    },
+    {
+      "side": "for",
+      "tier": "Acts · forty days, and the subject was the kingdom",
+      "ref": "Acts 1:3",
+      "phrase": "pertaining to the kingdom of God",
+      "note": "Acts says the risen Jesus \"shewed himself alive after his passion by many infallible proofs, being seen of them forty days, and speaking of the things pertaining to the kingdom of God.\" Why it's here: the texts give him forty days after the resurrection, and the subject they report is the kingdom of God, never belief in his death as a payment for sin."
+    },
+    {
+      "side": "for",
+      "tier": "red text · after the resurrection · the hard verse, raised by us",
+      "ref": "Luke 24:47",
+      "phrase": "repentance and remission of sins",
+      "note": "The risen Jesus says \"thus it behoved Christ to suffer, and to rise from the dead the third day,\" and \"that repentance and remission of sins should be preached in his name among all nations\" (24:46-47). Concede the obvious half: Luke's risen Jesus reads the suffering as written in scripture and necessary (also 24:26, \"Ought not Christ to have suffered these things\"). Then read the rest of the sentence: what gets preached is repentance. Why it's here: a necessary death and a death that paid your debt are two different claims, and Luke only makes the first. The content of Luke's commission is repentance, a change of life, not belief in a transaction."
+    },
+    {
+      "side": "for",
+      "tier": "red text · triple-attested · his answer on eternal life",
+      "ref": "Matthew 19:17",
+      "phrase": "keep the commandments",
+      "note": "Asked what to do to have eternal life, Jesus answers: \"if thou wilt enter into life, keep the commandments.\" Mark 10:17-19 and Luke 18:18-20 have the same exchange. Why it's here: he answered the salvation question before the cross existed as a doctrine. The condition is one anyone in any century can meet, and no historical event has to be verified first. Whatever happened Easter morning, this answer stands on its own."
+    },
+    {
+      "side": "for",
+      "tier": "earliest gospel · where Mark ends, with no appearance",
+      "ref": "Mark 16:8",
+      "phrase": "for they were afraid",
+      "note": "In the two oldest complete Greek manuscripts, Codex Sinaiticus and Codex Vaticanus, Mark ends here: the women \"fled from the sepulchre... neither said they any thing to any man; for they were afraid.\" Mark does know an appearance tradition and points to it: \"he goeth before you into Galilee: there shall ye see him\" (16:7; also 14:28). But he narrates no encounter. The later gospels add more: on Matthew's mountain \"some doubted\" (28:17); Luke and John have touching, wound inspection and broiled fish (Luke 24:39-43; John 20:27, 21:13). Why it's here: the earliest gospel promises an appearance and shows none. The appearances get more physical and more detailed as the sources get later, and less consistent about where they happened (see Luke 24:49)."
+    },
+    {
+      "side": "for",
+      "tier": "red text · Luke and Mark disagree on the place",
+      "ref": "Luke 24:49",
+      "phrase": "tarry ye in the city of Jerusalem",
+      "note": "Luke's risen Jesus tells the disciples, \"tarry ye in the city of Jerusalem, until ye be endued with power from on high,\" and Acts 1:4 says he \"commanded them that they should not depart from Jerusalem.\" But in Mark the message at the tomb is \"he goeth before you into Galilee: there shall ye see him\" (16:7), and in Matthew \"the eleven disciples went away into Galilee, into a mountain\" (28:16). Why it's here: Mark and Matthew send the disciples to Galilee; Luke keeps them in Jerusalem. One of those gospels is wrong about where the most important event in history happened."
+    },
+    {
+      "side": "for",
+      "tier": "Thomas · Lambdin · a gospel with no resurrection in it",
+      "title": "Gospel of Thomas 70 and 1",
+      "path": "christianity/Incoming/gospel-of-thomas-full-text.md",
+      "phrase": "bring it forth from yourselves",
+      "edition": "Lambdin",
+      "note": "Thomas has 114 sayings and no passion narrative, no empty tomb, no appearances and no atonement. Its answer to death is recognition: \"That which you have will save you if you bring it forth from yourselves\" (70), and \"Whoever finds the interpretation of these sayings will not experience death\" (1). Why it's here: whatever Thomas's date, it shows an early Jesus community built its whole way of salvation without the event. The card doesn't argue Thomas's priority here, and Thomas isn't alone: the sayings Matthew and Luke share (Q) also have no passion, empty tomb or appearance. Their one cross is the follower's: \"whosoever doth not bear his cross, and come after me, cannot be my disciple\" (Luke 14:27)."
+    },
+    {
+      "side": "against",
+      "tier": "Paul's letters · Paul's test, against Jesus's answer",
+      "ref": "1 Corinthians 15:14",
+      "phrase": "your faith is also vain",
+      "note": "Paul: \"And if Christ be not risen, then is our preaching vain, and your faith is also vain.\" Why it's here: it is the other side's best verse; without the resurrection, the whole faith collapses. The library's answer: that is Paul's test, inside Paul's system, the same system that makes confession the way of salvation: \"if thou shalt confess with thy mouth the Lord Jesus, and shalt believe in thine heart that God hath raised him from the dead, thou shalt be saved\" (Romans 10:9). Asked the same question, Jesus said \"keep the commandments\" (Matthew 19:17). You can prefer Paul's standard, but say so, because only one of them comes from Jesus."
+    },
+    {
+      "side": "against",
+      "tier": "red text · the objection from Luke's own gospel",
+      "ref": "Luke 24:26",
+      "phrase": "Ought not Christ to have suffered",
+      "note": "The risen Jesus asks: \"Ought not Christ to have suffered these things, and to enter into his glory?\" The objection: Luke's own gospel says the cross was required. Why it's here: granted, and the library puts it up itself. But necessary, in Luke, means scripture fulfilled: the Messiah's suffering was written, so it happened as written. That isn't penal substitution, which needs a further claim Luke never makes: that the death was a payment transferring guilt. When Luke's Jesus says what is to be preached, it is \"repentance and remission of sins\" (24:47), not belief in a mechanism. A necessary death and a transactional death are different doctrines; the second is Paul's, systematized by Anselm in 1098 and made penal by the Reformers."
+    },
+    {
+      "side": "against",
+      "tier": "Paul's letters · the five hundred and the minimal-facts case",
+      "ref": "1 Corinthians 15:6",
+      "phrase": "five hundred brethren at once",
+      "note": "Paul says the risen Christ \"was seen of above five hundred brethren at once; of whom the greater part remain unto this present.\" The objection is the minimal-facts case: the empty tomb, the appearances, five hundred witnesses, skeptics converted. Why it's here: it is the other side's strongest historical case, and the library grants its core: appearance claims are good evidence that people had experiences they couldn't explain. What they can't do is tell a body from a vision, because the sources use one verb for both, and the one witness who speaks in the first person describes \"the heavenly vision\" (Acts 26:19). The five hundred are never named, located or interviewed; they appear once, in a list, in a letter. That is testimony about conviction, not a forensic finding."
+    },
+    {
+      "side": "against",
+      "tier": "the longer ending · printed in the KJV, absent from Sinaiticus and Vaticanus",
+      "ref": "Mark 16:9",
+      "phrase": "when Jesus was risen early",
+      "note": "\"Now when Jesus was risen early the first day of the week, he appeared first to Mary Magdalene.\" This opens the longer ending of Mark, 16:9-20. The KJV prints it; the two oldest complete Greek manuscripts, Codex Sinaiticus and Codex Vaticanus, stop at 16:8, and nearly every modern Bible brackets it. Textual critics, Bart Ehrman and believing scholars alike, regard it as a later addition. Why it's here: the appearance stories in Mark that the other side relies on are in these added verses. It sits with the objection that the disciples died for this, and nobody dies for what they know is a lie. True, and it doesn't settle the question: sincerity shows belief, not accuracy, and belief is what the library already grants. The tomb stories themselves strain: Mark has three women and a young man; Matthew an earthquake and one angel; Luke two men; John Mary alone, then two angels."
+    },
+    {
+      "side": "against",
+      "tier": "early church · the earliest catechism has no resurrection test",
+      "title": "Didache 1-6 and 9-10: no creed, no resurrection requirement",
+      "path": "christianity/Incoming/didache-full-text.md",
+      "phrase": "two ways, one of life",
+      "edition": "Richardson (1953)",
+      "note": "The Didache opens: \"There are two ways, one of life and one of death; and between the two ways there is a great difference.\" Its teaching before baptism (chapters 1-6) has no creed and no requirement to affirm the resurrection, and its communion prayers (9-10) have no blood language; chapter 14's sacrifice language is the assembly's own offering, not Jesus's death. Why it's here: it answers the charge that denying the bodily resurrection means you aren't a Christian. The library isn't denying it; it declines to make an unverifiable event the gate, because the earliest Christians didn't. The affirm-this-or-you're-out line enters with Paul and hardens at Nicaea in 325. If the first converts could be baptized without it, the word Christian is doing work here that history won't support."
+    },
+    {
+      "side": "other",
+      "tier": "Paul's letters · the creed from the mid-30s, granted, and what it says",
+      "ref": "1 Corinthians 15:5-8",
+      "phrase": "he was seen of Cephas",
+      "note": "Paul passes on what he received: Christ \"was seen of Cephas, then of the twelve,\" then \"of above five hundred brethren at once,\" then \"of James,\" and \"last of all he was seen of me also, as of one born out of due time.\" He marks it as handed-down tradition (\"I delivered unto you first of all that which I also received,\" 15:3), and it uses the Aramaic Cephas rather than Paul's usual Peter. Lüdemann, Hengel and Habermas, who agree on little else, date it to within two to five years of the crucifixion. Why it's here: the library grants that loudly; it shows Jesus's followers were convinced very early that he was alive. But the formula uses one verb, ōphthē, \"was seen,\" for Cephas, the Twelve, the five hundred and Paul himself, and Paul's own experience was a vision (Acts 26:19). An earlier date makes that problem older, not smaller. One more honesty: \"Christ died for our sins according to the scriptures\" (15:3) is inside the formula too. Early attestation of an interpretation is not Jesus teaching it."
+    },
+    {
+      "side": "other",
+      "tier": "Acts · Paul calls his own experience a vision",
+      "ref": "Acts 26:19",
+      "phrase": "the heavenly vision",
+      "note": "Paul, telling King Agrippa about his encounter with the risen Jesus, a light and a voice: \"Whereupon, O king Agrippa, I was not disobedient unto the heavenly vision.\" Why it's here: Paul is the New Testament's only first-person resurrection witness, he calls what he saw a vision, and in 1 Corinthians 15:8 he lists it with the same verb as everyone else's: \"last of all he was seen of me also.\" James Tabor presses this point (Paul and Jesus, 2012). The earliest list of appearances can't tell a body from a vision."
+    }
   ],
   "goDeeper": [
-    {"title": "Every post-resurrection appearance, what he says in each, scored", "path": "jesus-site-reference/source/docs/after-the-resurrection.md"},
-    {"title": "The red-text position and the three discoveries that reframe it", "path": "christianity/what-jesus-actually-said.md"},
-    {"title": "The manuscript layering of the cup saying", "path": "christianity/matt-26-28-textual-layers.md"},
-    {"title": "The table of what Thomas has no trace of: passion, empty tomb, appearances", "path": "gnosticism/gospel-of-thomas/2026-02-22-gospel-of-thomas-deep-dive.md"},
-    {"title": "The philosophical case against penal substitution", "path": "christianity/blood-atonement-logical-incoherence.md"}
+    {
+      "title": "Every post-resurrection appearance, what he says in each, scored",
+      "path": "jesus-site-reference/source/docs/after-the-resurrection.md"
+    },
+    {
+      "title": "The red-text position and the three discoveries that reframe it",
+      "path": "christianity/what-jesus-actually-said.md"
+    },
+    {
+      "title": "The manuscript layering of the cup saying",
+      "path": "christianity/matt-26-28-textual-layers.md"
+    },
+    {
+      "title": "The table of what Thomas has no trace of: passion, empty tomb, appearances",
+      "path": "gnosticism/gospel-of-thomas/2026-02-22-gospel-of-thomas-deep-dive.md"
+    },
+    {
+      "title": "The philosophical case against penal substitution",
+      "path": "christianity/blood-atonement-logical-incoherence.md"
+    }
   ],
-  "next": ["blood-atonement-and-salvation", "pauls-legitimacy", "method-and-criteria"]
+  "next": [
+    "blood-atonement-and-salvation",
+    "pauls-legitimacy",
+    "method-and-criteria"
+  ]
 }

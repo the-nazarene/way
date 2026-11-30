@@ -5,17 +5,72 @@
   "question": "Where did Jesus's movement come from?",
   "subtitle": "The Essene-Nazarene-Ebionite stream",
   "card": "questions/essene-nazarene-origins.md",
-  "aliases": ["was Jesus an Essene", "Dead Sea Scrolls and Jesus", "Qumran", "who were the Nazarenes", "Ebionites", "James the Just", "Pella", "children of light", "works of the law", "did Jesus start a new religion", "John the Baptist Essene"],
+  "aliases": [
+    "was Jesus an Essene",
+    "Dead Sea Scrolls and Jesus",
+    "Qumran",
+    "who were the Nazarenes",
+    "Ebionites",
+    "James the Just",
+    "Pella",
+    "children of light",
+    "works of the law",
+    "did Jesus start a new religion",
+    "John the Baptist Essene"
+  ],
   "finding": "Jesus did not appear out of nowhere with a brand-new religion. He emerged from the Essene-Nazarene reform stream of Second Temple Judaism: a wilderness movement that broke with the Temple establishment, immersed converts, lived communally, organized itself as a council of twelve with an inner three, blessed bread and wine at a sacred meal, and held that righteousness is reckoned to you by doing what is right. We know this because that movement's own library was recovered in 1947, and its distinctive vocabulary, found nowhere in the Hebrew Bible and nowhere in Pharisaic or Sadducean material, turns up throughout the earliest Christian writings. After Jesus's death, leadership passed to his brother James and then his cousin Simeon; the community left Jerusalem for Pella and survived in the Trans-Jordan as the Nazarenes and Ebionites, until the church that claimed Jesus's authority declared Jesus's own sect heretical.",
   "findingLinks": [
-    {"words": "a wilderness movement", "sources": ["1QS 8:12-14, the wilderness and Isaiah 40:3"]},
-    {"words": "immersed converts", "sources": ["1QS 3:4-7, immersion without transformation does nothing"]},
-    {"words": "righteousness is reckoned to you by doing what is right", "sources": ["4QMMT C 31, \"reckoned to you as righteousness\""]},
-    {"words": "its distinctive vocabulary", "sources": ["Community Rule 1QS 3:17-19, the Two Spirits", "John 14:17", "John 12:36"]},
-    {"words": "leadership passed to his brother James", "sources": ["Hegesippus on James, in Eusebius, Church History 2.23; Josephus, Antiquities 20.9.1", "Gospel of Thomas 12"]},
-    {"words": "left Jerusalem for Pella", "sources": ["Eusebius, Church History 3.5.3, the flight to Pella"]},
-    {"words": "the Nazarenes and Ebionites", "sources": ["Epiphanius, Panarion 29 and 30, on the Nazoraeans and Ebionites"]},
-    {"words": "Jesus's own sect", "sources": ["Acts 24:5"]}
+    {
+      "words": "a wilderness movement",
+      "sources": [
+        "1QS 8:12-14, the wilderness and Isaiah 40:3"
+      ]
+    },
+    {
+      "words": "immersed converts",
+      "sources": [
+        "1QS 3:4-7, immersion without transformation does nothing"
+      ]
+    },
+    {
+      "words": "righteousness is reckoned to you by doing what is right",
+      "sources": [
+        "4QMMT C 31, \"reckoned to you as righteousness\""
+      ]
+    },
+    {
+      "words": "its distinctive vocabulary",
+      "sources": [
+        "Community Rule 1QS 3:17-19, the Two Spirits",
+        "John 14:17",
+        "John 12:36"
+      ]
+    },
+    {
+      "words": "leadership passed to his brother James",
+      "sources": [
+        "Hegesippus on James, in Eusebius, Church History 2.23; Josephus, Antiquities 20.9.1",
+        "Gospel of Thomas 12"
+      ]
+    },
+    {
+      "words": "left Jerusalem for Pella",
+      "sources": [
+        "Eusebius, Church History 3.5.3, the flight to Pella"
+      ]
+    },
+    {
+      "words": "the Nazarenes and Ebionites",
+      "sources": [
+        "Epiphanius, Panarion 29 and 30, on the Nazoraeans and Ebionites"
+      ]
+    },
+    {
+      "words": "Jesus's own sect",
+      "sources": [
+        "Acts 24:5"
+      ]
+    }
   ],
   "oneLiners": [
     "\"Children of Light\" isn't in the Hebrew Bible. It's Qumran vocabulary, and it turns up in John, in Luke, and in Paul. The whole first generation was speaking Essene.",
@@ -30,38 +85,221 @@
     "Don't make Epiphanius carry a claim alone. Use him where he is a witness (naming and locating groups in his own lifetime), not where he is a historian (origins, chronology). The pre-Christian Nasaraeans at Panarion 18 are a possibility, not evidence.",
     "Don't quote Josephus on the Essenes not sacrificing (Ant. 18.1.5). The sentence is a textual crux turning on a negative particle."
   ],
-  "boardLabels": {"for": "FOR", "against": "AGAINST · READ THESE FIRST", "other": "THE OTHER STACK · the succession"},
+  "boardLabels": {
+    "for": "FROM THE ESSENE-NAZARENE STREAM · the Scrolls and the earliest Christian writings",
+    "against": "NOT AN ESSENE STREAM · READ THESE FIRST",
+    "other": "THE SUCCESSION · James, Simeon and the flight to Pella"
+  },
   "sources": [
-    {"side": "for", "tier": "Dead Sea Scrolls · excerpts", "title": "Community Rule 1QS 3:17-19, the Two Spirits", "path": "christianity/dead-sea-scrolls/Incoming/dead-sea-scrolls-selected-texts.md", "phrase": "spirits of truth and injustice", "edition": "Vermes", "note": "\"Spirit of Truth\" is not biblical Hebrew vocabulary. It then appears at John 14:17. Sectarian Second Temple vocabulary, and the earliest Christian writings are saturated with it. (T. Judah 20 has paired spirits too; cite at reference level, no primary text held.)"},
-    {"side": "for", "tier": "red text · John", "ref": "John 14:17", "phrase": "the Spirit of truth", "note": "The Community Rule's central term, in the mouth of John's Jesus. Under the how-we-read-John rule: the Johannine tradition inherited Qumran's vocabulary. That is still a significant finding about transmission."},
-    {"side": "for", "tier": "red text · John", "ref": "John 12:36", "phrase": "children of light", "note": "The Qumran community's self-designation (1QS 1:9; 3:13) appears nowhere in the Hebrew Bible, then shows up here, at Luke 16:8, 1 Thessalonians 5:5 and Ephesians 5:8."},
-    {"side": "for", "tier": "Dead Sea Scrolls · excerpts", "title": "1QS 8:12-14, the wilderness and Isaiah 40:3", "path": "christianity/dead-sea-scrolls/Incoming/dead-sea-scrolls-selected-texts.md", "phrase": "prepare the way of truth", "edition": "Wise-Abegg-Cook", "note": "Same proof text, same wilderness, same target. Mark 1:2-3 applies the identical Isaiah 40:3 to John the Baptist, who immerses in the Jordan a few miles from Qumran."},
-    {"side": "for", "tier": "red text · earliest gospel", "ref": "Mark 1:3", "phrase": "Prepare ye the way of the Lord", "note": "Isaiah 40:3 as the mission statement of a wilderness movement opposed to a Temple establishment it considered corrupt. Both groups used it that way."},
-    {"side": "for", "tier": "Dead Sea Scrolls · excerpts", "title": "4QMMT C 31, \"reckoned to you as righteousness\"", "path": "christianity/dead-sea-scrolls/Incoming/dead-sea-scrolls-selected-texts.md", "phrase": "reckoned to you as righteousness", "edition": "Qimron-Strugnell / Wise-Abegg-Cook", "note": "Genesis 15:6 applied to doing. The position James takes (2:24) and the position Paul argues against by name (Romans 3:28). Ma'ase ha-torah has no other known pre-Christian attestation; Paul's erga nomou is its exact Greek equivalent. This cuts two ways; see the New Perspective objection."},
-    {"side": "for", "tier": "Dead Sea Scrolls · excerpts", "title": "1QS 3:4-7, immersion without transformation does nothing", "path": "christianity/dead-sea-scrolls/Incoming/dead-sea-scrolls-selected-texts.md", "phrase": "neither be purified by atonement", "edition": "Vermes", "note": "\"He shall neither be purified by atonement, nor cleansed by purifying waters... it is through the spirit of true counsel... that all his sins shall be expiated.\" The same caveat Jesus's movement carried. The organizational blueprint matches point for point: twelve with an inner three (1QS 8:1), merged possessions (6:17-22), sacred meal (6:4-6), water immersion, \"New Covenant\" (CD 6:19)."},
-    {"side": "for", "tier": "Thomas · Lambdin", "title": "Gospel of Thomas 12", "path": "christianity/Incoming/gospel-of-thomas-full-text.md", "phrase": "James the righteous", "edition": "Lambdin", "note": "\"Wherever you are, you are to go to James the righteous.\" An independent sayings tradition, not a 50s-CE document; the James succession stands on Acts 15, Galatians 2:9, Hegesippus and Josephus without it."},
-    {"side": "for", "tier": "Acts", "ref": "Acts 24:5", "phrase": "sect of the Nazarenes", "note": "Paul prosecuted as \"a ringleader of the sect of the Nazarenes\": the movement already carrying that label as a known sect name in the 50s CE."},
-    {"side": "against", "tier": "red text", "ref": "Mark 2:16", "phrase": "with publicans and sinners", "note": "\"Jesus can't have been an Essene: he ate with sinners, healed on the Sabbath, drank wine.\" Correct on the facts, and we're claiming stream, not membership. Reform movements criticize their parent tradition most sharply. His vocabulary, proof texts, initiation rite, communal economics, twelve-plus-three structure and Temple break come from that milieu and no other available one."},
-    {"side": "against", "tier": "Dead Sea Scrolls · our own file says so", "title": "4QMMT and the Temple Scroll prescribe sacrifice", "path": "christianity/dead-sea-scrolls/Incoming/dead-sea-scrolls-selected-texts.md", "phrase": "4QMMT", "edition": "Wise-Abegg-Cook", "note": "\"Qumran was not anti-sacrifice.\" This objection is right. 11QT legislates a rebuilt temple; 4QMMT disputes red-heifer procedure and Gentile grain offerings. State the compatible version: boycott, not abolition. What the scrolls contribute is the break: a Torah-maximalist movement that lived two centuries without an altar and located expiation in inner transformation."},
-    {"side": "against", "tier": "what Paul taught", "ref": "1 Thessalonians 5:5", "phrase": "the children of light", "note": "\"Then Paul was an Essene too.\" Yes. Paul breathes this air as thoroughly as John does; the entire first generation was formed in this milieu. It does nothing to the Paul argument, which is about the content and source of his gospel. Justification by faith apart from works of the law is not in this library; 4QMMT C 31 is its exact negation."},
-    {"side": "against", "tier": "scholarship · the New Perspective", "title": "Dunn and Wright on erga nomou", "link": "https://en.wikipedia.org/wiki/New_Perspective_on_Paul", "note": "\"Works of the law means boundary markers, so Paul and James never contradicted each other.\" 4QMMT genuinely supports it and our own file states the reading plainly. But if works of the law are the practices that defined covenant membership, what Paul dismantled was the identity of the movement James led. The New Perspective makes Paul a smaller systematic theologian and a larger break with Jerusalem."},
-    {"side": "against", "tier": "patristic · hostile witnesses · held (Craig Wescoe's compilation)", "title": "Epiphanius, Panarion 29 and 30, on the Nazoraeans and Ebionites", "path": "christianity/the-nazarenes.md", "phrase": "Panarion", "note": "\"The Ebionites were heretics; Irenaeus and Epiphanius say so.\" They do. Irenaeus (1.26.2) describes Torah-keepers who use Matthew only and reject Paul; he never mentions Pella. Epiphanius places them around Pella (29,7,7-8; 30,2,7), and the leadership by Jesus's relatives comes from Hegesippus, in Eusebius. When hostile witnesses independently agree on details they'd have no motive to invent (vegetarian, Torah-observant, sacrifice-rejecting), those details are almost certainly real."},
-    {"side": "other", "tier": "the succession · Hegesippus held", "title": "Hegesippus on James, in Eusebius, Church History 2.23; Josephus, Antiquities 20.9.1", "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.vii.xxiv.html", "edition": "NPNF series 2 vol. 1 (McGiffert, 1890), public domain; Whiston's Josephus, public domain", "note": "James led the Jerusalem community for roughly thirty years; \"he drank no wine nor strong drink, nor did he eat flesh\" (Hegesippus, in Eusebius, Church History 2.23.5; held). His execution in 62 CE is independently in Josephus, Antiquities 20.9.1, still at reference level. Then Simeon bar Clopas, Jesus's cousin (Eusebius 3.11, 3.32).", "path": "christianity/Incoming/witnesses-on-flesh-and-sacrifice-selected-texts.md", "phrase": "nor did he eat flesh"},
-    {"side": "other", "tier": "the forwarding address · held", "title": "Eusebius, Church History 3.5.3, the flight to Pella", "path": "christianity/Incoming/eusebius-church-history-full-text.md", "phrase": "dwell in a certain town of Perea called Pella", "edition": "McGiffert, NPNF series 2 vol. 1, public domain", "note": "\"Commanded by a revelation... to leave the city and dwell in a certain town of Perea called Pella.\" Contested among scholars, and it does not stand alone: Hegesippus (c. 170) and Epiphanius's Nazarenes at Berea near Pella in his own day. Even if the revelation detail is hagiography, Jewish-Christian communities in the Trans-Jordan are attested for four centuries."},
-    {"side": "for", "tier": "Philo · the Essenes, held", "title": "Philo, Every Good Man Is Free 75", "path": "christianity/Incoming/witnesses-on-flesh-and-sacrifice-selected-texts.md", "phrase": "not sacrificing living animals", "edition": "C. D. Yonge (1854-55), public domain", "note": "Written in Jesus's lifetime: the Essenes are \"devoted to the service of God, not sacrificing living animals, but studying rather to preserve their own minds in a state of holiness and purity.\" The cleanest witness that the Essenes did not sacrifice. It says nothing about their diet."},
-    {"side": "against", "tier": "patristic · Jerome, held", "title": "Jerome, Against Jovinianus 2.14: the only ancient \"Essenes ate no flesh\"", "path": "christianity/Incoming/witnesses-on-flesh-and-sacrifice-selected-texts.md", "phrase": "perpetual abstinence from wives, wine, and flesh", "edition": "Fremantle, NPNF series 2 vol. 6 (1893), public domain", "note": "\"The Essenes abstained from meat\" has exactly one ancient witness, and this is it: Jerome (393) says Josephus praised them for \"perpetual abstinence from wives, wine, and flesh\". Josephus says no such thing, as Jerome's own NPNF editors note at the passage, and Porphyry (often quoted for it) doesn't either. Argue the Nazarene movement's abstinence, which is well attested, not the Essenes'."},
-    {"side": "for", "tier": "patristic · hostile witness · held", "title": "Epiphanius, Panarion 29,9,4, the Nazarenes' Hebrew gospel", "path": "christianity/Incoming/epiphanius-panarion-book-1-full-text.md", "phrase": "They have the Gospel according to Matthew complete, in Hebrew", "edition": "Craig Wescoe's compilation", "note": "What the community at the forwarding address read. A hostile witness, so he has no motive to give them the original Matthew. Whether it was the original is a separate question."},
-    {"side": "for", "tier": "patristic · held", "title": "Jerome, Against the Pelagians 3.2", "path": "christianity/Incoming/jerome-against-the-pelagians-full-text.md", "phrase": "is used by the Nazarenes to this day", "edition": "NPNF series 2 vol. 6, public domain", "note": "\"The Gospel according to the Apostles, or, as is generally maintained, the Gospel according to Matthew, a copy of which is in the library at Cæsarea.\" A second, non-hostile witness to the same Hebrew gospel."},
-    {"side": "other", "tier": "clementine · Jewish-Christian, held", "title": "Recognitions 1.39, kept unhurt from the war", "path": "christianity/Incoming/clementine-recognitions-full-text.md", "phrase": "kept unhurt from the destruction of war", "edition": "Thomas Smith, ANF vol. 8 (1886), public domain", "note": "An older witness to a rescue than Eusebius: the source behind Recognitions 1.27-71 is dated about 150-200 by specialists (not held). It names no place, so it supports a remembered escape, not Pella in particular."}
+    {
+      "side": "for",
+      "tier": "Dead Sea Scrolls · the Two Spirits, the term John uses",
+      "title": "Community Rule 1QS 3:17-19, the Two Spirits",
+      "path": "christianity/dead-sea-scrolls/Incoming/dead-sea-scrolls-selected-texts.md",
+      "phrase": "spirits of truth and injustice",
+      "edition": "Vermes",
+      "note": "The Community Rule, the rulebook of the Qumran community, says God \"created man to govern the world, and has appointed for him two spirits in which to walk until the time of His visitation: the spirits of truth and injustice\" (1QS 3:17-19, Vermes). \"Spirit of truth\" is not biblical Hebrew vocabulary. John's Jesus then uses it: \"the Spirit of truth; whom the world cannot receive\" (John 14:17). One caution: paired spirits of truth and deceit also turn up in the Testaments of the Twelve Patriarchs (T. Judah 20), which the library cites at reference level only; no text of it is held. Why it's here: this is sectarian vocabulary of the Second Temple period, not the Hebrew Bible's, the Pharisees' or the Sadducees', and the earliest Christian writings are full of it. Qumran is the one milieu where it was house language, and we have its library."
+    },
+    {
+      "side": "for",
+      "tier": "red text · John · the Scrolls' central term",
+      "ref": "John 14:17",
+      "phrase": "the Spirit of truth",
+      "note": "Jesus, in John, promises \"the Spirit of truth; whom the world cannot receive, because it seeth him not, neither knoweth him.\" That is the central term of the Community Rule's teaching that God gave man \"two spirits in which to walk\" (1QS 3:17-19, Vermes): \"the spirits of truth and injustice.\" The phrase is not in the Hebrew Bible. This is John, and under the library's rule for reading John its speeches aren't taken as Jesus's exact words. Why it's here: even on that rule, it shows the tradition behind John inherited Qumran's vocabulary. That is still a real finding about where the movement's language came from."
+    },
+    {
+      "side": "for",
+      "tier": "red text · John · Qumran's name for itself",
+      "ref": "John 12:36",
+      "phrase": "children of light",
+      "note": "Jesus says, \"While ye have light, believe in the light, that ye may be the children of light.\" \"Children of light\" is what the Qumran community called itself (1QS 1:9; 3:13), and it appears nowhere in the Hebrew Bible. Then it shows up across the earliest Christian writings: Luke 16:8 (\"wiser than the children of light\"), 1 Thessalonians 5:5 (\"Ye are all the children of light\") and Ephesians 5:8 (\"walk as children of light\"). Why it's here: a sect's own name for itself, missing from the Hebrew Bible, turns up in Jesus's mouth and in Paul's letters. The movement got the phrase from that milieu."
+    },
+    {
+      "side": "for",
+      "tier": "Dead Sea Scrolls · Isaiah 40:3, the verse Mark uses",
+      "title": "1QS 8:12-14, the wilderness and Isaiah 40:3",
+      "path": "christianity/dead-sea-scrolls/Incoming/dead-sea-scrolls-selected-texts.md",
+      "phrase": "prepare the way of truth",
+      "edition": "Wise-Abegg-Cook",
+      "note": "The Community Rule says its members \"shall separate from the session of perverse men to go to the wilderness, there to prepare the way of truth,\" and it quotes Isaiah 40:3 for it: \"In the wilderness prepare the way of the Lord, make straight in the desert a highway for our God\" (1QS 8:12-14, Wise-Abegg-Cook). Mark opens his gospel with the same verse for John the Baptist: \"The voice of one crying in the wilderness, Prepare ye the way of the Lord, make his paths straight\" (Mark 1:3). John immerses in the Jordan a few miles from Qumran. Why it's here: same proof text, same wilderness, same target. Both groups used Isaiah 40:3 as the mission statement of a wilderness movement set against a Temple establishment they considered corrupt."
+    },
+    {
+      "side": "for",
+      "tier": "earliest gospel · the same verse as 1QS 8:12-14",
+      "ref": "Mark 1:3",
+      "phrase": "Prepare ye the way of the Lord",
+      "note": "Mark introduces John the Baptist with Isaiah 40:3: \"The voice of one crying in the wilderness, Prepare ye the way of the Lord, make his paths straight.\" The Qumran Community Rule claims the same verse for itself: its members go \"to the wilderness, there to prepare the way of truth,\" as it is written, \"In the wilderness prepare the way of the Lord, make straight in the desert a highway for our God\" (1QS 8:12-14). Why it's here: both movements chose this one verse as their charter, for a wilderness movement opposed to a Temple establishment it considered corrupt."
+    },
+    {
+      "side": "for",
+      "tier": "Dead Sea Scrolls · the James position, the one Paul argues against",
+      "title": "4QMMT C 31, \"reckoned to you as righteousness\"",
+      "path": "christianity/dead-sea-scrolls/Incoming/dead-sea-scrolls-selected-texts.md",
+      "phrase": "reckoned to you as righteousness",
+      "edition": "Qimron-Strugnell / Wise-Abegg-Cook",
+      "note": "4QMMT is a legal letter from the Qumran leadership; its Hebrew title means Some of the Works of the Torah. It closes: \"It will be reckoned to you as righteousness, in that you have done what is right and good before Him\" (4QMMT C 31). That takes Genesis 15:6, where Abraham believed and God \"counted it to him for righteousness,\" and applies it to doing. James takes the same position: \"by works a man is justified, and not by faith only\" (James 2:24). Paul argues against it: \"a man is justified by faith without the deeds of the law\" (Romans 3:28). The Hebrew phrase ma'ase ha-torah, works of the law, has no other known pre-Christian attestation, and Paul's erga nomou is its exact Greek equivalent. Why it's here: the \"works of the law\" Paul attacked were the house doctrine of the stream Jesus came out of, the position his brother defended. It cuts two ways, though: the New Perspective pin on the other side uses this same scroll."
+    },
+    {
+      "side": "for",
+      "tier": "Dead Sea Scrolls · water alone does nothing, the same caveat Jesus's movement carried",
+      "title": "1QS 3:4-7, immersion without transformation does nothing",
+      "path": "christianity/dead-sea-scrolls/Incoming/dead-sea-scrolls-selected-texts.md",
+      "phrase": "neither be purified by atonement",
+      "edition": "Vermes",
+      "note": "Of a man who enters without turning his heart, the Community Rule says \"he shall neither be purified by atonement, nor cleansed by purifying waters,\" because \"it is through the spirit of true counsel concerning the ways of man that all his sins shall be expiated\" (1QS 3:4-7, Vermes). Immersion without inner change does nothing, the same caveat Jesus's movement carried. The rest of the blueprint (James Tabor's list, on the card) matches point for point: a council of \"twelve men and three Priests\" (1QS 8:1) against twelve apostles with Peter, James and John; all possessions merged (1QS 6:17-22; Acts 2:44-45); a sacred meal where the priest blesses \"the first-fruits of the bread and new wine\" (1QS 6:4-6); water immersion for initiation; and \"New Covenant\" as the community's name for itself (CD 6:19; Luke 22:20). Why it's here: the Pharisees and Sadducees share none of this structure. Qumran shares all of it."
+    },
+    {
+      "side": "for",
+      "tier": "Thomas · Jesus names James as leader",
+      "title": "Gospel of Thomas 12",
+      "path": "christianity/Incoming/gospel-of-thomas-full-text.md",
+      "phrase": "James the righteous",
+      "edition": "Lambdin",
+      "note": "The disciples ask who will lead them once he is gone, and Jesus answers: \"Wherever you are, you are to go to James the righteous, for whose sake heaven and earth came into being.\" Mainstream scholars date the collection as we have it to about 140 CE, with an early date a minority view, so the library cites this as a sayings tradition independent of the canonical gospels, not as a document from the 50s. Why it's here: an independent tradition remembers Jesus handing leadership to his brother James. The succession doesn't rest on it: Acts 15, Galatians 2:9 (James named first of those \"who seemed to be pillars\"), Hegesippus and Josephus establish it without Thomas."
+    },
+    {
+      "side": "for",
+      "tier": "Acts · the Nazarenes, already a named sect in the 50s",
+      "ref": "Acts 24:5",
+      "phrase": "sect of the Nazarenes",
+      "note": "Paul's accusers before the governor call him \"a pestilent fellow, and a mover of sedition among all the Jews throughout the world, and a ringleader of the sect of the Nazarenes.\" Why it's here: by the 50s CE the movement already carried a known sect name, the Nazarenes. It is the name its communities still bore in the Trans-Jordan centuries later."
+    },
+    {
+      "side": "against",
+      "tier": "red text · the objection: he ate with sinners",
+      "ref": "Mark 2:16",
+      "phrase": "with publicans and sinners",
+      "note": "The scribes and Pharisees ask his disciples, \"How is it that he eateth and drinketh with publicans and sinners?\" Why it's here: it is the other side's best evidence that Jesus was no Essene. He ate with sinners, healed on the Sabbath and drank wine, while the Essenes were rigid separatists. The library agrees on the facts; the claim is stream, not membership. Reform movements criticize their parent tradition most sharply. His vocabulary, proof texts, initiation rite, shared purse, twelve-plus-three structure and break with the Temple all come from that milieu and no other available one."
+    },
+    {
+      "side": "against",
+      "tier": "Dead Sea Scrolls · the objection is right: Qumran was not anti-sacrifice",
+      "title": "4QMMT and the Temple Scroll prescribe sacrifice",
+      "path": "christianity/dead-sea-scrolls/Incoming/dead-sea-scrolls-selected-texts.md",
+      "phrase": "4QMMT",
+      "edition": "Wise-Abegg-Cook",
+      "note": "The Temple Scroll (11QT) sets out a rebuilt temple and its offerings in detail, and 4QMMT argues over red-heifer procedure and Gentile grain offerings: rulings that only matter to people who fully mean to sacrifice, properly. The library's own scrolls file says so (§5). Why it's here: the objection is right, and the card concedes it. Qumran's position was boycott, not abolition: this priesthood was illegitimate, so they abstained, prayed in the interim and expected correct sacrifice to return. What the scrolls give us is the break: a Torah-keeping movement that lived two centuries without an altar and located forgiveness in inner change, \"through the spirit of true counsel\" (1QS 3:4-7), not in blood. The claim that God never commanded sacrifice comes from the prophets, not the scrolls."
+    },
+    {
+      "side": "against",
+      "tier": "Paul's letters · the objection: then Paul was an Essene too",
+      "ref": "1 Thessalonians 5:5",
+      "phrase": "the children of light",
+      "note": "Paul writes, \"Ye are all the children of light, and the children of the day,\" using the Qumran community's name for itself (1QS 1:9; 3:13). The objection: if this vocabulary makes Jesus's movement Essene, it makes Paul one too. Why it's here: yes, Paul breathes this air as fully as John does. The whole first generation was formed in this milieu. That doesn't touch the Paul argument, which is about what his gospel taught and where it came from, not his vocabulary. Justification by faith apart from works of the law isn't in the Qumran library; 4QMMT C 31, \"reckoned to you as righteousness, in that you have done what is right,\" is its exact opposite."
+    },
+    {
+      "side": "against",
+      "tier": "scholarship · the New Perspective, the strongest objection",
+      "title": "Dunn and Wright on erga nomou",
+      "link": "https://en.wikipedia.org/wiki/New_Perspective_on_Paul",
+      "note": "Dunn and Wright read Paul's \"works of the law\" as Jewish boundary markers, not good deeds; on that reading Paul and James never contradicted each other. 4QMMT genuinely supports this, and the library's own scrolls file says the phrase meant \"the entrance requirements and boundary markers of a particular Jewish community\" (§5). Why it's here: it is the strongest objection, and the card grants it. But see what it costs: if works of the law were the practices that marked who belonged to the covenant community, what Paul took apart was the identity of the movement James led. The New Perspective makes Paul a smaller systematic theologian and a larger break with Jerusalem. On either reading, 4QMMT shows the Jerusalem position had a pre-Christian pedigree in this stream."
+    },
+    {
+      "side": "against",
+      "tier": "church fathers · hostile witnesses who called them heretics · held (Craig Wescoe's compilation)",
+      "title": "Epiphanius, Panarion 29 and 30, on the Nazoraeans and Ebionites",
+      "path": "christianity/the-nazarenes.md",
+      "phrase": "Panarion",
+      "note": "Irenaeus (Against Heresies 1.26.2) condemns Torah-keepers who use Matthew's gospel only and reject Paul as an apostate from the law; he never mentions Pella. Epiphanius, more hostile still, places the Nazoraeans and Ebionites around Pella: \"For from there it took its beginning, after all the disciples had moved from Jerusalem and were living at Pella\" (Panarion 29,7,7-8; also 30,2,7). The leadership by Jesus's relatives comes from Hegesippus, in Eusebius. Why it's here: the objection is true as far as it goes; the fathers did call them heretics. But nearly everything we know of the Ebionites comes from writers trying to refute them. That cuts both ways. Where hostile witnesses agree on details they had no motive to invent (vegetarian, Torah-observant, rejecting sacrifice), those details are almost certainly real. The library uses Epiphanius as a witness to groups in his own day, not as a historian of origins."
+    },
+    {
+      "side": "other",
+      "tier": "the succession · James, then Simeon · Hegesippus held",
+      "title": "Hegesippus on James, in Eusebius, Church History 2.23; Josephus, Antiquities 20.9.1",
+      "link": "https://www.ccel.org/ccel/schaff/npnf201.iii.vii.xxiv.html",
+      "edition": "NPNF series 2 vol. 1 (McGiffert, 1890), public domain; Whiston's Josephus, public domain",
+      "note": "Hegesippus (c. 170), quoted by Eusebius, says of James: \"He was holy from his mother's womb; and he drank no wine nor strong drink, nor did he eat flesh\" (Church History 2.23.5). James led the Jerusalem community for roughly thirty years. His execution in 62 CE is independently in Josephus (Antiquities 20.9.1), still cited at reference level. Leadership then passed to Simeon bar Clopas, Jesus's cousin (Eusebius 3.11, 3.32). Why it's here: after Jesus, the line of succession runs through his own family, attested around 170 CE, much closer to the events than Eusebius or Epiphanius.",
+      "path": "christianity/Incoming/witnesses-on-flesh-and-sacrifice-selected-texts.md",
+      "phrase": "nor did he eat flesh"
+    },
+    {
+      "side": "other",
+      "tier": "the forwarding address · Eusebius on the flight to Pella · held",
+      "title": "Eusebius, Church History 3.5.3, the flight to Pella",
+      "path": "christianity/Incoming/eusebius-church-history-full-text.md",
+      "phrase": "dwell in a certain town of Perea called Pella",
+      "edition": "McGiffert, NPNF series 2 vol. 1, public domain",
+      "note": "Eusebius writes that the Jerusalem church \"had been commanded by a revelation, vouchsafed to approved men there before the war, to leave the city and to dwell in a certain town of Perea called Pella.\" He wrote around 325 about the war of 66-70, and the Pella tradition is contested among scholars. Why it's here: it gives the movement's forwarding address, and it doesn't stand alone. Hegesippus (c. 170) carries the family succession, and Epiphanius, writing separately in 374, found Nazarene communities at Berea near Pella in his own day. Even if the revelation detail is pious legend, Jewish-Christian communities in the Trans-Jordan are attested for four centuries."
+    },
+    {
+      "side": "for",
+      "tier": "Philo · the Essenes did not sacrifice animals · held",
+      "title": "Philo, Every Good Man Is Free 75",
+      "path": "christianity/Incoming/witnesses-on-flesh-and-sacrifice-selected-texts.md",
+      "phrase": "not sacrificing living animals",
+      "edition": "C. D. Yonge (1854-55), public domain",
+      "note": "Philo, writing in Jesus's lifetime, says the Essenes are \"above all men devoted to the service of God, not sacrificing living animals, but studying rather to preserve their own minds in a state of holiness and purity\" (Every Good Man Is Free 75). Why it's here: a witness from Jesus's own time that the Essenes did not sacrifice animals, the same break with the altar the scrolls show. It says nothing about what they ate, so it is no evidence for an Essene diet without meat (see the Jerome pin)."
+    },
+    {
+      "side": "against",
+      "tier": "church fathers · the one ancient witness to a meatless Essene diet, and it fails · held",
+      "title": "Jerome, Against Jovinianus 2.14: the only ancient \"Essenes ate no flesh\"",
+      "path": "christianity/Incoming/witnesses-on-flesh-and-sacrifice-selected-texts.md",
+      "phrase": "perpetual abstinence from wives, wine, and flesh",
+      "edition": "Fremantle, NPNF series 2 vol. 6 (1893), public domain",
+      "note": "Jerome (393) says Josephus praised the Essenes \"because they practised perpetual abstinence from wives, wine, and flesh.\" This is the only ancient text found that says outright the Essenes ate no flesh. Josephus says no such thing, as the editors of this very translation note at the passage, and Porphyry, often quoted for it, doesn't say it either. Why it's here: it costs us, so we put it up ourselves. The claim that the Essenes were vegetarian rests on this one witness, and it doesn't hold. Argue the Nazarene movement's abstinence from flesh, which is well attested, not the Essenes'."
+    },
+    {
+      "side": "for",
+      "tier": "church fathers · a hostile witness to the Nazarenes' Hebrew gospel · held",
+      "title": "Epiphanius, Panarion 29,9,4, the Nazarenes' Hebrew gospel",
+      "path": "christianity/Incoming/epiphanius-panarion-book-1-full-text.md",
+      "phrase": "They have the Gospel according to Matthew complete, in Hebrew",
+      "edition": "Craig Wescoe's compilation",
+      "note": "Epiphanius, who wrote against the Nazarenes, says of them: \"They have the Gospel according to Matthew complete, in Hebrew.\" Jerome, who was not hostile, says the same (Against the Pelagians 3.2). Why it's here: it tells us what the community at the forwarding address read. A hostile witness has no motive to credit his opponents with Matthew's gospel in Hebrew. Whether it was the original Matthew is a separate question the card doesn't settle."
+    },
+    {
+      "side": "for",
+      "tier": "church fathers · a second, friendly witness to the Hebrew gospel · held",
+      "title": "Jerome, Against the Pelagians 3.2",
+      "path": "christianity/Incoming/jerome-against-the-pelagians-full-text.md",
+      "phrase": "is used by the Nazarenes to this day",
+      "edition": "NPNF series 2 vol. 6, public domain",
+      "note": "Jerome describes the Gospel according to the Hebrews, \"written in the Chaldee and Syrian language, but in Hebrew characters,\" which \"is used by the Nazarenes to this day (I mean the Gospel according to the Apostles, or, as is generally maintained, the Gospel according to Matthew, a copy of which is in the library at Cæsarea).\" Epiphanius, hostile, says the Nazarenes \"have the Gospel according to Matthew complete, in Hebrew\" (Panarion 29,9,4). Why it's here: two writers, one an enemy and one not, say the Nazarenes read a Hebrew gospel the fathers called Matthew's. Whether it was the original Matthew is a separate question."
+    },
+    {
+      "side": "other",
+      "tier": "Clementine · Jewish-Christian · an older memory of the escape · held",
+      "title": "Recognitions 1.39, kept unhurt from the war",
+      "path": "christianity/Incoming/clementine-recognitions-full-text.md",
+      "phrase": "kept unhurt from the destruction of war",
+      "edition": "Thomas Smith, ANF vol. 8 (1886), public domain",
+      "note": "The Recognitions say that everyone who believes in the Prophet and \"is baptized in His name, shall be kept unhurt from the destruction of war which impends over the unbelieving nation\" (1.39). Specialists date the source behind Recognitions 1.27-71 to about 150-200 (that dating is not held). Why it's here: it is an older witness than Eusebius (c. 325) to a remembered rescue from the war. It names no place, so it supports an escape, not Pella in particular."
+    }
   ],
   "goDeeper": [
-    {"title": "Tabor's 12 shared characteristics in one table, plus the 4QMMT material", "path": "jesus-site-reference/source/docs/the-evidence.md"},
-    {"title": "Qumran, the Teacher of Righteousness, John the Baptist, and what the debate is actually about", "path": "christianity/dead-sea-scrolls/00-overview.md"},
-    {"title": "The primary passages with translator attributions; §5 has 4QMMT and the New Perspective statement", "path": "christianity/dead-sea-scrolls/Incoming/dead-sea-scrolls-selected-texts.md"},
-    {"title": "The three-stage lineage and why the Ebionites lost politically rather than theologically", "path": "christianity/2026-02-25-essene-nazarene-ebionite-lineage.md"},
-    {"title": "The Nazarenes: 102 patristic passages compiled with critical editions (Craig Wescoe)", "path": "christianity/the-nazarenes.md"},
-    {"title": "Panarion 18 and the pre-Christian Nazarene case; read with the Epiphanius caveats", "path": "christianity/nazarene-sect-predated-jesus.md"},
-    {"title": "The Eusebius/Epiphanius/Hegesippus chain and the succession through Jesus's family", "path": "christianity/flight-to-pella-golden-thread.md"}
+    {
+      "title": "Tabor's 12 shared characteristics in one table, plus the 4QMMT material",
+      "path": "jesus-site-reference/source/docs/the-evidence.md"
+    },
+    {
+      "title": "Qumran, the Teacher of Righteousness, John the Baptist, and what the debate is actually about",
+      "path": "christianity/dead-sea-scrolls/00-overview.md"
+    },
+    {
+      "title": "The primary passages with translator attributions; §5 has 4QMMT and the New Perspective statement",
+      "path": "christianity/dead-sea-scrolls/Incoming/dead-sea-scrolls-selected-texts.md"
+    },
+    {
+      "title": "The three-stage lineage and why the Ebionites lost politically rather than theologically",
+      "path": "christianity/2026-02-25-essene-nazarene-ebionite-lineage.md"
+    },
+    {
+      "title": "The Nazarenes: 102 patristic passages compiled with critical editions (Craig Wescoe)",
+      "path": "christianity/the-nazarenes.md"
+    },
+    {
+      "title": "Panarion 18 and the pre-Christian Nazarene case; read with the Epiphanius caveats",
+      "path": "christianity/nazarene-sect-predated-jesus.md"
+    },
+    {
+      "title": "The Eusebius/Epiphanius/Hegesippus chain and the succession through Jesus's family",
+      "path": "christianity/flight-to-pella-golden-thread.md"
+    }
   ],
-  "next": ["pauls-legitimacy", "sacrifice-culture-vegetarian-jesus", "two-ways-kingdom-within"]
+  "next": [
+    "pauls-legitimacy",
+    "sacrifice-culture-vegetarian-jesus",
+    "two-ways-kingdom-within"
+  ]
 }

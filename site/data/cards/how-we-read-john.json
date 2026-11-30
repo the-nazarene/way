@@ -5,13 +5,48 @@
   "question": "How do we read the Gospel of John?",
   "subtitle": "The belief-condition verses all live here",
   "card": "questions/how-we-read-john.md",
-  "aliases": ["John 3:16", "is John reliable", "you cite John when it helps", "eat my flesh and drink my blood", "John 6:53", "whoever believes in me", "I am the way the truth and the life", "is the Gospel of John historical", "John vs the Synoptics", "the Lamb of God"],
+  "aliases": [
+    "John 3:16",
+    "is John reliable",
+    "you cite John when it helps",
+    "eat my flesh and drink my blood",
+    "John 6:53",
+    "whoever believes in me",
+    "I am the way the truth and the life",
+    "is the Gospel of John historical",
+    "John vs the Synoptics",
+    "the Lamb of God"
+  ],
   "finding": "We read John the way critical scholarship reads it: a theologically developed interpretive gospel, c. 90-110 CE, by an author who tells you his purpose out loud, \"these are written so that you may believe.\" That verdict cuts against us as hard as for us, and we apply it both ways. John's long discourses are the least likely material in the gospels to be verbatim, because they most perfectly serve the author's stated program. So we don't build a positive case on John's discourses where a Synoptic or Thomas parallel exists; where we cite John, it's because the line runs against John's own theological interest; and the belief-condition material is exactly where John's interest is strongest, which makes it the weakest candidate for the historical Jesus in the corpus. That's the rule. It costs us several verses we like, and we list them.",
   "findingLinks": [
-    {"words": "these are written so that you may believe", "sources": ["John 20:31"]},
-    {"words": "the line runs against John's own theological interest", "sources": ["John 14:28", "John 5:29"]},
-    {"words": "the belief-condition material", "sources": ["John 3:16", "John 14:6"]},
-    {"words": "It costs us several verses we like", "sources": ["John 2:15", "John 20:23", "John 14:17"]}
+    {
+      "words": "these are written so that you may believe",
+      "sources": [
+        "John 20:31"
+      ]
+    },
+    {
+      "words": "the line runs against John's own theological interest",
+      "sources": [
+        "John 14:28",
+        "John 5:29"
+      ]
+    },
+    {
+      "words": "the belief-condition material",
+      "sources": [
+        "John 3:16",
+        "John 14:6"
+      ]
+    },
+    {
+      "words": "It costs us several verses we like",
+      "sources": [
+        "John 2:15",
+        "John 20:23",
+        "John 14:17"
+      ]
+    }
   ],
   "oneLiners": [
     "John tells you why he wrote it: \"so that you may believe.\" Chapter 20, verse 31. That's the author, not us.",
@@ -27,34 +62,170 @@
     "Don't present Bultmann's John 6:51b-58 insertion as fact. A named minority hypothesis; the literary seam is real.",
     "Don't overclaim the exact pisteuein counts out loud: around a hundred in John, roughly a dozen in each Synoptic, the noun pistis never in John. Keep it at that level."
   ],
-  "boardLabels": {"for": "THE RULE, AND WHAT SURVIVES IT", "against": "THE BELIEF VERSES · READ THESE FIRST", "other": "THE HONEST COST · what the rule takes from us"},
+  "boardLabels": {
+    "for": "THE RULE, AND WHAT SURVIVES IT",
+    "against": "THE BELIEF VERSES · READ THESE FIRST",
+    "other": "THE HONEST COST · what the rule takes from us"
+  },
   "sources": [
-    {"side": "for", "tier": "John · the author's own purpose", "ref": "John 20:31", "phrase": "that ye might believe that Jesus is the Christ", "note": "No Synoptic gospel does this. An author who announces a conversion aim is an author whose selection and shaping serve that aim. Not an accusation; what the text says about itself."},
-    {"side": "for", "tier": "John · composes rather than transcribes", "ref": "John 19:14", "phrase": "the preparation of the passover", "note": "In Mark the supper is the Passover meal (14:12, \"when they killed the passover\"); in John the supper is before the feast (13:1) and Jesus dies on the day of preparation, the hour the lambs are slaughtered. John put his thesis in chapter one: \"Behold the Lamb of God\" (1:29). The chronology was adjusted to fit the christology."},
-    {"side": "for", "tier": "red text · earliest gospel · the control", "ref": "Mark 8:30", "phrase": "tell no man of him", "note": "Mark's Jesus silences messianic confession, refuses a sign, teaches in aphorisms, deflects a compliment. John's delivers multi-chapter monologues around seven signs and seven \"I am\" declarations with no Synoptic parallel. Both cannot be verbatim; the direction of development is not ambiguous."},
-    {"side": "for", "tier": "John · against interest, kept", "ref": "John 14:28", "phrase": "my Father is greater than I", "note": "A redactor adds what helps; he does not invent what hurts. The most exalted gospel preserves this, 17:3 (\"the only true God\"), 10:34 (\"Ye are gods\"), 14:12 (greater works), 5:29 (judgment by deeds), 20:17 (\"my God\"). Even the highest-Christology community did not hold co-equality, did not hold belief-alone, and preserved a Jesus who worshipped God."},
-    {"side": "for", "tier": "John · against interest, kept", "ref": "John 5:29", "phrase": "they that have done good", "note": "Five verses after \"whoever believes has eternal life\" (5:24), the dead come out of the tombs sorted by whether they have done good or evil. John contradicts belief-alone inside John."},
-    {"side": "for", "tier": "John · obedience conditions", "ref": "John 15:10", "phrase": "If ye keep my commandments", "note": "\"If you love me, keep my commandments\" (14:15), \"if ye keep my commandments, ye shall abide in my love\" (15:10), \"ye are my friends, if ye do whatsoever I command you\" (15:14). The belief-condition list is a cherry-pick from a gospel that also has a works judgment and an obedience condition in the same discourses."},
-    {"side": "for", "tier": "red text · the Synoptic control", "ref": "Matthew 7:21", "phrase": "Lord, Lord", "note": "Asked how to be saved four times in the Synoptics: keep the commandments (Mark 10:17-19; Matthew 19:16-19), love God and neighbor (Luke 10:25-28), fed and clothed and visited (Matthew 25). And 7:21-23 disqualifies confession-only."},
-    {"side": "against", "tier": "John · the belief conditions", "ref": "John 3:16", "phrase": "whosoever believeth in him", "note": "3:16, 3:18, 3:36, 5:24, 6:40, 6:47, 8:24, 11:25-26, 14:6. Every one is in John. Not one is in Mark, Matthew, Luke, Q, Thomas or the Didache. A doctrine presented as the center of Christianity, confined to one late gospel whose author says he wrote it to produce belief: the strongest possible candidate for a community's theology rather than a teacher's words."},
-    {"side": "against", "tier": "John · the belief conditions", "ref": "John 14:6", "phrase": "no man cometh unto the Father", "note": "Same list, same answer. Note what the chapter also says: \"If ye love me, keep my commandments\" (14:15) and \"greater works than these shall he do\" (14:12)."},
-    {"side": "against", "tier": "John · the hardest verse in the collection", "ref": "John 6:53", "phrase": "eat the flesh of the Son of man", "note": "\"Unless you eat the flesh and drink the blood you have no life.\" Take it in order. John de-literalizes it himself ten verses later (6:63). The chapter's refrain is coming and believing, not eating (6:35, 40, 47). And the stated result of eating is \"dwelleth in me, and I in him\" (6:56): mutual indwelling, the same as 17:21-23. Nowhere does blood pay a debt. A participation text, on our side of the ledger. Then: Leviticus 17 forbids blood; \"many of his disciples went back\" (6:66); the Didache's prayers show no trace of it."},
-    {"side": "against", "tier": "John · the de-literalizing verse", "ref": "John 6:63", "phrase": "the flesh profiteth nothing", "note": "\"It is the spirit that quickeneth; the flesh profiteth nothing.\" Same chapter, same mouth. Any reading of 6:53 that survives 6:63 has to explain why the author immediately undercut it."},
-    {"side": "against", "tier": "John · the stated result", "ref": "John 6:56", "phrase": "dwelleth in me, and I in him", "note": "The part that usually goes unread. The verse quoted against us is a participation text."},
-    {"side": "against", "tier": "John · the climax", "ref": "John 20:28", "phrase": "My Lord and my God", "note": "Concede the datum. Then apply our own rule honestly: the climax of a book written \"so that you may believe,\" three verses before the purpose statement, is the single weakest candidate in the gospel for historical tradition. We don't exempt it because it's famous. Its controlling verse is 20:17, eleven lines earlier."},
-    {"side": "against", "tier": "John · \"pick one\"", "ref": "John 10:18", "phrase": "I lay it down of myself", "note": "\"Your sacrifice card quotes John 10 approvingly.\" The preposition is hyper (on behalf of), not anti (in place of), with none of the Levitical machinery: no altar, no priest, no debt discharged. What it has is agency. A shepherd choosing to stand between the flock and the wolf is not a victim handed to a creditor. And we accept the demotion: John 10 is a discourse."},
-    {"side": "other", "tier": "demoted · sacrifice card", "ref": "John 2:15", "phrase": "the sheep, and the oxen", "note": "The animals-released detail is unique to John, and John relocated the Temple action to the start of the ministry. The anti-sacrifice reading survives on Mark 11:15-18 plus Jeremiah 7:22; the vivid detail is John's, and we say so."},
-    {"side": "other", "tier": "demoted · atonement card", "ref": "John 20:23", "phrase": "Whose soever sins ye remit", "note": "Demoted. Matthew 18:18 and 6:14-15 carry the reciprocal-forgiveness argument without it."},
-    {"side": "other", "tier": "demoted · origins card", "ref": "John 14:17", "phrase": "the Spirit of truth", "note": "\"Essene vocabulary verbatim in the mouth of Jesus\" (12:36 \"children of light\"; 14:17 \"Spirit of truth\") becomes: the Johannine tradition inherited Qumran's vocabulary. Still a significant finding about transmission; not evidence that Jesus said those words."},
-    {"side": "other", "tier": "the external control", "title": "Didache 9-10", "path": "christianity/Incoming/didache-full-text.md", "phrase": "holy vine of David", "edition": "Richardson (1953)", "note": "The oldest communion liturgy has no body, no blood, no death. If John 6:53-56 reflected primitive practice, the primitive prayers would show it. They don't."}
+    {
+      "side": "for",
+      "tier": "John · the author's own purpose",
+      "ref": "John 20:31",
+      "phrase": "that ye might believe that Jesus is the Christ",
+      "note": "John tells you why he wrote: \"But these are written, that ye might believe that Jesus is the Christ, the Son of God; and that believing ye might have life through his name.\" A closing note adds: \"we know that his testimony is true\" (21:24). No other gospel states a purpose like this. An author who announces that he writes to win belief is an author whose choice and shaping of material serve that aim. That is not an accusation; it is what the text says about itself. John is usually dated c. 90-110, about two generations after the crucifixion. Why it's here: the whole rule starts here. In the author's own words, the gospel was built to produce belief, so the material that serves that aim most perfectly is the least likely to be a word-for-word record."
+    },
+    {
+      "side": "for",
+      "tier": "John · moves the date to make a point",
+      "ref": "John 19:14",
+      "phrase": "the preparation of the passover",
+      "note": "John: \"And it was the preparation of the passover, and about the sixth hour: and he saith unto the Jews, Behold your King!\" In Mark the Last Supper is the Passover meal: \"the first day of unleavened bread, when they killed the passover\" (Mark 14:12). In John the supper is \"before the feast of the passover\" (13:1), the priests still mean to \"eat the passover\" (18:28), and Jesus is condemned on the day of preparation, the hour the lambs are slaughtered. And in chapter one John has already said it: \"Behold the Lamb of God\" (1:29). Why it's here: it is the cleanest demonstration, from inside the canon, that John composes rather than transcribes: the timeline was set to fit the theology. (In fairness, many historians prefer John's dating to Mark's; what this pin shows is that John ties it to his Lamb of God thesis.)"
+    },
+    {
+      "side": "for",
+      "tier": "red text · earliest gospel · the control",
+      "ref": "Mark 8:30",
+      "phrase": "tell no man of him",
+      "note": "Peter says \"Thou art the Christ\" (8:29), and Jesus \"charged them that they should tell no man of him.\" Mark's Jesus silences messianic confession, refuses a sign (\"There shall no sign be given unto this generation,\" 8:12), teaches in short sayings and parables, and turns aside a compliment: \"there is none good but one, that is, God\" (10:18). John's Jesus gives long first-person speeches built around seven signs and seven I am declarations, with almost no parallel in the other gospels. And the speeches show their seams: Jesus says \"Arise, let us go hence\" (John 14:31) and talks for three more chapters before anyone moves (18:1); he says \"none of you asketh me, Whither goest thou?\" (16:5) after Peter asked exactly that: \"Lord, whither goest thou?\" (13:36). Why it's here: Mark is the control. Both portraits can't be word for word. Mark is earlier, shorter and rougher on Jesus; John is later, smoother and more exalted. The direction of development is not ambiguous. Even the scholars who defend John's history most strongly don't claim the speeches are verbatim."
+    },
+    {
+      "side": "for",
+      "tier": "John · against interest, kept",
+      "ref": "John 14:28",
+      "phrase": "my Father is greater than I",
+      "note": "Jesus in John: \"If ye loved me, ye would rejoice, because I said, I go unto the Father: for my Father is greater than I.\" The same gospel keeps \"thee the only true God\" (17:3), \"I said, Ye are gods\" (10:34), \"greater works than these shall he do\" (14:12), \"they that have done good\" (5:29) and \"my God, and your God\" (20:17). Why it's here: this is the one condition under which we cite John: the line runs against his own program. A redactor adds what helps; he does not invent what hurts. So the most exalted gospel keeping these lines shows that even the community with the highest Christology did not hold co-equality, did not hold belief-alone, and kept a Jesus who worshipped God. That is evidence about first-century belief, not a claim that these are his exact words."
+    },
+    {
+      "side": "for",
+      "tier": "John · against interest, kept",
+      "ref": "John 5:29",
+      "phrase": "they that have done good",
+      "note": "Jesus in John says the dead \"shall come forth; they that have done good, unto the resurrection of life; and they that have done evil, unto the resurrection of damnation.\" Five verses earlier, John 5:24: \"He that heareth my word, and believeth on him that sent me, hath everlasting life.\" Why it's here: John contradicts the belief-alone reading inside John. A judgment by what people have done, kept by the gospel most invested in belief, runs against the author's interest, which is why we count it."
+    },
+    {
+      "side": "for",
+      "tier": "John · obedience conditions",
+      "ref": "John 15:10",
+      "phrase": "If ye keep my commandments",
+      "note": "Jesus in John: \"If ye keep my commandments, ye shall abide in my love.\" The same speeches say \"If ye love me, keep my commandments\" (14:15) and \"Ye are my friends, if ye do whatsoever I command you\" (15:14). Why it's here: these obedience conditions sit in the same discourses as the belief verses on the other side of this board. Quoting only the belief verses is a cherry-pick from a gospel that also has a judgment by deeds and a condition of obedience."
+    },
+    {
+      "side": "for",
+      "tier": "red text · the Synoptic control",
+      "ref": "Matthew 7:21",
+      "phrase": "Lord, Lord",
+      "note": "Jesus: \"Not every one that saith unto me, Lord, Lord, shall enter into the kingdom of heaven; but he that doeth the will of my Father which is in heaven.\" In the other three gospels Jesus is asked how to be saved four times and never answers with belief in himself. Mark 10:17-19: \"Thou knowest the commandments.\" Matthew 19:16-19: \"keep the commandments.\" Luke 10:25-28: love God and your neighbour, \"this do, and thou shalt live.\" Matthew 25:31-46: fed, clothed, visited, judged by how the vulnerable were treated, by people who didn't recognize Jesus at all. Why it's here: it is the control from outside John. Matthew 7:21-23 goes further than silence: it disqualifies confession alone."
+    },
+    {
+      "side": "against",
+      "tier": "John · the belief conditions",
+      "ref": "John 3:16",
+      "phrase": "whosoever believeth in him",
+      "note": "\"For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.\" The belief verses: 3:16, 3:18, 3:36, 5:24, 6:40, 6:47, 8:24, 11:25-26, 14:6. Why it's here: this is the other side's best evidence, and the library answers it in three steps. First, every one of those verses is in John; not one is in Mark, Matthew, Luke, Q, Thomas or the Didache. A doctrine presented as the center of Christianity is confined to one late gospel whose author says he wrote to produce belief (20:31). Second, in the other gospels Jesus is asked how to be saved four times and answers with commandments, love and mercy (see Matthew 7:21). Third, John itself has a judgment by deeds (5:29) and obedience conditions (15:10). A footnote, not the answer: 3:16 may not be in Jesus's mouth at all. Greek manuscripts have no quotation marks, and by 3:16-21 the voice has shifted to past-tense reflection and the narrator's own word \"only begotten\" (1:14, 1:18). Raymond Brown reads 3:16-21 as the writer's commentary. Where the quote ends is contested; that the wording is John's holds either way."
+    },
+    {
+      "side": "against",
+      "tier": "John · the belief conditions",
+      "ref": "John 14:6",
+      "phrase": "no man cometh unto the Father",
+      "note": "Jesus in John: \"I am the way, the truth, and the life: no man cometh unto the Father, but by me.\" Why it's here: it is on the same list of belief verses as 3:16, and it gets the same answer: it is found only in John, the gospel written to produce belief. Notice what the same chapter also says: \"If ye love me, keep my commandments\" (14:15) and \"greater works than these shall he do\" (14:12)."
+    },
+    {
+      "side": "against",
+      "tier": "John · the hardest verse in the collection",
+      "ref": "John 6:53",
+      "phrase": "eat the flesh of the Son of man",
+      "note": "Jesus in John: \"Except ye eat the flesh of the Son of man, and drink his blood, ye have no life in you.\" Why it's here: it is the hardest verse in the collection for the anti-blood case, and the library answers it in order. Ten verses later John undercuts a literal reading himself: \"It is the spirit that quickeneth; the flesh profiteth nothing\" (6:63). The chapter's refrain is coming and believing, not eating: \"he that cometh to me shall never hunger\" (6:35), \"He that believeth on me hath everlasting life\" (6:47). The result of eating is \"dwelleth in me, and I in him\" (6:56), the same union as \"as thou, Father, art in me, and I in thee, that they also may be one in us\" (17:21). Nowhere does the blood pay a debt. Then the history: Leviticus 17:10 says of anyone \"that eateth blood,\" God \"will cut him off from among his people,\" and John records \"many of his disciples went back\" (6:66). Bultmann argued 6:51b-58 is a later insertion about the communion meal; that is a minority view, given as a named hypothesis, not a fact. And the oldest communion prayers (Didache 9-10) show no trace of it."
+    },
+    {
+      "side": "against",
+      "tier": "John · the verse that undoes the literal reading",
+      "ref": "John 6:63",
+      "phrase": "the flesh profiteth nothing",
+      "note": "Jesus in John: \"It is the spirit that quickeneth; the flesh profiteth nothing: the words that I speak unto you, they are spirit, and they are life.\" Ten verses earlier he said \"Except ye eat the flesh of the Son of man, and drink his blood, ye have no life in you\" (6:53). Same chapter, same speaker. Why it's here: it is John's own resolution of 6:53. Any literal reading of 6:53 has to explain why the author undercut it ten verses later."
+    },
+    {
+      "side": "against",
+      "tier": "John · what eating the flesh is said to do",
+      "ref": "John 6:56",
+      "phrase": "dwelleth in me, and I in him",
+      "note": "Jesus in John: \"He that eateth my flesh, and drinketh my blood, dwelleth in me, and I in him.\" This is the stated result of the eating in 6:53 (\"Except ye eat the flesh of the Son of man\"): mutual indwelling, the same union as \"as thou, Father, art in me, and I in thee, that they also may be one in us\" (17:21). Why it's here: it is the part that usually goes unread. Nothing in the passage pays a debt or buys forgiveness. The verse quoted against us is a text about union, on our side of the ledger."
+    },
+    {
+      "side": "against",
+      "tier": "John · the climax",
+      "ref": "John 20:28",
+      "phrase": "My Lord and my God",
+      "note": "\"And Thomas answered and said unto him, My LORD and my God.\" We concede the datum: the Greek has the article on both words, Jesus does not correct him, and it is the highest statement about Jesus in the gospels. Why it's here: it is the other side's strongest verse in John, and we apply our own rule to it honestly. It is the climax of the book, three verses before the purpose statement (20:31), and followed at once by \"blessed are they that have not seen, and yet have believed\" (20:29). By our rule, John's most perfectly Johannine moment is the weakest candidate in the gospel for historical tradition; we don't exempt it because it is famous. And eleven lines earlier in the same chapter Jesus says \"I ascend unto my Father, and your Father; and to my God, and your God\" (20:17). If 20:28 makes Jesus God, 20:17 makes him a worshipper of God."
+    },
+    {
+      "side": "against",
+      "tier": "John · the shepherd verse, and the \"pick one\" charge",
+      "ref": "John 10:18",
+      "phrase": "I lay it down of myself",
+      "note": "Jesus in John: \"No man taketh it from me, but I lay it down of myself. I have power to lay it down, and I have power to take it again.\" The charge: the shepherd says \"I lay down my life for the sheep\" (10:15), and our sacrifice card quotes John 10:10-11 approvingly, so pick one. Why it's here: it is the other side's consistency challenge, and the library answers both halves. On the meaning: the Greek preposition is hyper, on behalf of, not anti, in place of. There is no altar, no priest, no debt paid; there is agency, a shepherd choosing to stand between the flock and the wolf. Self-giving love is not blood payment. On consistency: we accept the demotion. John 10 is a discourse, so it is evidence about how the Johannine community spoke, not about Jesus's words. The anti-sacrifice case doesn't need it: it stands on Hosea 6:6 quoted twice in Matthew (9:13, 12:7), on Mark 11:15-18 and on Jeremiah 7:22."
+    },
+    {
+      "side": "other",
+      "tier": "demoted by our own rule · the sacrifice card",
+      "ref": "John 2:15",
+      "phrase": "the sheep, and the oxen",
+      "note": "John: Jesus \"drove them all out of the temple, and the sheep, and the oxen; and poured out the changers’ money.\" The animals detail is found only in John, and John also moved the Temple scene from the end of Jesus's ministry to the beginning. Mark's account (11:15) has him cast out \"them that sold and bought in the temple\" and overturn \"the tables of the moneychangers.\" Why it's here: this is a cost of the rule. The anti-sacrifice reading of the Temple scene survives on Mark 11:15-18 plus Jeremiah 7:22 (\"I spake not unto your fathers ... concerning burnt offerings or sacrifices\"), but the vivid detail is John's, and we say so."
+    },
+    {
+      "side": "other",
+      "tier": "demoted by our own rule · the atonement card",
+      "ref": "John 20:23",
+      "phrase": "Whose soever sins ye remit",
+      "note": "The risen Jesus in John: \"Whose soever sins ye remit, they are remitted unto them; and whose soever sins ye retain, they are retained.\" Why it's here: this is a cost of the rule: we demote it. The argument that forgiveness is passed person to person doesn't need it. Matthew carries it: \"Whatsoever ye shall bind on earth shall be bound in heaven\" (18:18) and \"if ye forgive men their trespasses, your heavenly Father will also forgive you\" (6:14-15)."
+    },
+    {
+      "side": "other",
+      "tier": "demoted by our own rule · the origins card",
+      "ref": "John 14:17",
+      "phrase": "the Spirit of truth",
+      "note": "Jesus in John speaks of \"the Spirit of truth; whom the world cannot receive,\" and in 12:36 says \"that ye may be the children of light.\" Both phrases are Qumran vocabulary. Why it's here: this is a cost of the rule. The claim that this is Essene vocabulary verbatim in the mouth of Jesus has to become: the Johannine tradition inherited Qumran's vocabulary. That is still a significant finding about how the tradition was passed on, arguably a cleaner one. It is not evidence that Jesus said those words."
+    },
+    {
+      "side": "other",
+      "tier": "the external control",
+      "title": "Didache 9-10",
+      "path": "christianity/Incoming/didache-full-text.md",
+      "phrase": "holy vine of David",
+      "edition": "Richardson (1953)",
+      "note": "The oldest surviving Christian communion prayers, Didache 9-10 (Richardson's translation). Over the cup: \"We thank you, our Father, for the holy vine of David, your child, which you have revealed through Jesus, your child.\" Over the bread: \"We thank you, our Father, for the life and knowledge which you have revealed through Jesus, your child.\" No body, no blood, no death, and no remembrance of a death. Why it's here: it is the check from outside John on 6:53-56. If eating the flesh and drinking the blood reflected the earliest practice, the earliest prayers would show it. They don't."
+    }
   ],
   "goDeeper": [
-    {"title": "Full red-text tables in both directions, Synoptic vs. Johannine", "path": "christianity/was-jesus-god-incarnate-red-text-evidence.md"},
-    {"title": "The thuō lexical argument in full, with LSJ sourcing (background)", "path": "christianity/good-shepherd-thuo-reversal.md"},
-    {"title": "Didache 9-10 against 1 Corinthians 11; the external control on John 6", "path": "christianity/didache-eucharist-vs-pauline-eucharist.md"},
-    {"title": "The Qumran-John vocabulary parallels and what they do and don't prove", "path": "christianity/dead-sea-scrolls/00-overview.md"},
-    {"title": "The sayings stratum that carries the positive case without John", "path": "christianity/Incoming/q-source-reconstruction.md"},
-    {"title": "The companion card: the same discipline applied to Thomas", "path": "questions/the-gospel-of-thomas.md"}
+    {
+      "title": "Full red-text tables in both directions, Synoptic vs. Johannine",
+      "path": "christianity/was-jesus-god-incarnate-red-text-evidence.md"
+    },
+    {
+      "title": "The thuō lexical argument in full, with LSJ sourcing (background)",
+      "path": "christianity/good-shepherd-thuo-reversal.md"
+    },
+    {
+      "title": "Didache 9-10 against 1 Corinthians 11; the external control on John 6",
+      "path": "christianity/didache-eucharist-vs-pauline-eucharist.md"
+    },
+    {
+      "title": "The Qumran-John vocabulary parallels and what they do and don't prove",
+      "path": "christianity/dead-sea-scrolls/00-overview.md"
+    },
+    {
+      "title": "The sayings stratum that carries the positive case without John",
+      "path": "christianity/Incoming/q-source-reconstruction.md"
+    },
+    {
+      "title": "The companion card: the same discipline applied to Thomas",
+      "path": "questions/the-gospel-of-thomas.md"
+    }
   ],
-  "next": ["trinity-deity-of-jesus", "method-and-criteria", "the-gospel-of-thomas"]
+  "next": [
+    "trinity-deity-of-jesus",
+    "method-and-criteria",
+    "the-gospel-of-thomas"
+  ]
 }

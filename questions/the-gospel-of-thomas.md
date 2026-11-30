@@ -108,7 +108,7 @@ Verified, and it's the most substantive criticism on this page. Across all 114 s
 
 > "Love your brother like your soul, guard him like the pupil of your eye." — Thomas 25 (Lambdin)
 
-That's in-group love. Saying 95 gives an economic ethic ("If you have money, do not lend it at interest, but give it to one from whom you will not get it back"), and 101 actually requires *hating* father and mother. There is no "love your enemies" and no "love your neighbor as yourself" anywhere in the collection.
+That's in-group love. Saying 95 gives an economic ethic ("If you have money, do not lend it at interest, but give it to one from whom you will not get it back"), and 101 says whoever does not *hate* father and mother as Jesus does cannot be his disciple, then in the next breath that whoever does not *love* them as he does cannot be either. There is no "love your enemies" and no "love your neighbor as yourself" anywhere in the collection.
 
 **So the division of labor has to be stated honestly: Thomas supplies the epistemology, the Synoptics supply the ethics.** Thomas tells you where the kingdom is and how it's perceived — within, outside, already spread out, found by self-knowledge. It does not tell you what to do once you see it. Using Thomas as the basis for the love-is-the-law argument would be a category error, and we don't.
 

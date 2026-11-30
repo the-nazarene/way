@@ -20,11 +20,38 @@
   ],
   "finding": "God does not need blood, and Jesus never taught that he did. Every time Jesus is asked directly how a person is saved, he answers with repentance, mercy, commandment-keeping, and forgiving others. Never with his own death. Penal substitution is a Levitical framework laid over a Roman execution: argued by Paul, formalized later, and read back into the gospels by redactors whose hand we can still see in the manuscripts. The prophets had already said it: God desires mercy, not sacrifice. The earliest Christian communion prayers have no blood theology in them at all. We are not minimizing the cross. We are asking who put the price tag on it.",
   "findingLinks": [
-    {"words": "commandment-keeping", "sources": ["Matthew 19:17"]},
-    {"words": "forgiving others", "sources": ["Matthew 6:14-15"]},
-    {"words": "read back into the gospels by redactors", "sources": ["Mark 14:24", "Matthew 26:28"]},
-    {"words": "God desires mercy, not sacrifice", "sources": ["Hosea 6:6", "Matthew 9:13; 12:7"]},
-    {"words": "The earliest Christian communion prayers", "sources": ["Didache 9–10"]}
+    {
+      "words": "commandment-keeping",
+      "sources": [
+        "Matthew 19:17"
+      ]
+    },
+    {
+      "words": "forgiving others",
+      "sources": [
+        "Matthew 6:14-15"
+      ]
+    },
+    {
+      "words": "read back into the gospels by redactors",
+      "sources": [
+        "Mark 14:24",
+        "Matthew 26:28"
+      ]
+    },
+    {
+      "words": "God desires mercy, not sacrifice",
+      "sources": [
+        "Hosea 6:6",
+        "Matthew 9:13; 12:7"
+      ]
+    },
+    {
+      "words": "The earliest Christian communion prayers",
+      "sources": [
+        "Didache 9–10"
+      ]
+    }
   ],
   "oneLiners": [
     "Jesus was asked how to be saved. He answered. It wasn't \"believe I'm about to die.\"",
@@ -38,45 +65,149 @@
     "\"Hebrews is anonymous, so discount it.\" So are all four gospels. Don't hand them a criterion that cuts our own case.",
     "\"Jeremiah 7 is the one chapter where God denies ever asking for sacrifice.\" Say instead: 7:22-23 says the covenant coming out of Egypt wasn't founded on sacrifice but on \"obey my voice.\""
   ],
-  "boardLabels": {"for": "FOR", "against": "AGAINST · READ THESE FIRST", "other": "THE OTHER STACK"},
+  "boardLabels": {
+    "for": "NO BLOOD NEEDED · what Jesus did and said",
+    "against": "BLOOD IS NEEDED · READ THESE FIRST",
+    "other": "THE OTHER STACK · Paul, and the theologians after him"
+  },
   "sources": [
-    {"side": "for", "tier": "red text", "ref": "Matthew 19:17", "phrase": "keep the commandments",
-     "note": "Asked point-blank how to inherit eternal life, Jesus names the commandments. Also in Mark 10:19 and Luke 18:20, so not single-source. Know verses 21–31 before you quote 17: the next answer is harder, still an instruction to act, and Peter is promised a hundredfold for doing it."},
-    {"side": "for", "tier": "red text", "ref": "Matthew 6:14-15", "phrase": "if ye forgive men their trespasses",
-     "note": "Forgiveness is reciprocal and ongoing, not a finished purchase. Also Mark 11:25 and Luke 11:4. The Unforgiving Servant (Matthew 18:21-35) has the king revoke forgiveness already granted; a finished transaction cannot be revoked."},
-    {"side": "for", "tier": "red text", "ref": "Matthew 9:13; 12:7", "phrase": "I will have mercy, and not sacrifice",
-     "note": "Jesus quotes Hosea 6:6 twice, both times as a rebuke to the men running the cult. He is not reforming sacrifice; he is overruling them."},
-    {"side": "for", "tier": "prophets", "ref": "Hosea 6:6", "phrase": "more than burnt offerings",
-     "note": "The verse he is quoting, with its second line. Say the Hebrew carefully: 6:6a is a flat \"not\"; 6:6b is \"more than\". Prophetic idiom that subordinates cult to mercy, in the company of Jeremiah 7:22-23, Isaiah 1:11-17, Amos 5:21-25, Psalm 51:16-17 and Micah 6:6-8."},
-    {"side": "for", "tier": "red text", "ref": "Mark 14:24", "phrase": "shed for many",
-     "note": "Mark's cup saying has no atonement clause. Matthew 26:28 adds \"for the remission of sins\" to his Markan source; Luke 22:20, 1 Corinthians 11:25 and the Didache lack it too. Strip the addition and what remains echoes Exodus 24:8: Sinai blood seals a covenant, it does not pay for sins."},
-    {"side": "for", "tier": "early church", "title": "Didache 9–10", "path": "christianity/Incoming/didache-full-text.md", "phrase": "holy vine of David", "edition": "Richardson (1953); Roberts-Donaldson 1886 is public domain and equivalent",
-     "note": "The oldest Christian communion prayers thank God for what Jesus revealed, \"life and knowledge\", not for what he paid. Chapters 9–10 contain no body, blood or death. Chapter 14 does use \"sacrifice\", of the assembly's own offering; say it that precisely."},
-    {"side": "for", "tier": "Jerusalem church", "ref": "James 2:24", "phrase": "not by faith only",
-     "note": "Jesus's brother, head of the Jerusalem church, states it plainly. \"Faith alone\" occurs once in the New Testament, here, as the thing being denied. Same verb as Romans 4:2, same patriarch, opposite verdicts."},
-    {"side": "against", "tier": "red text", "ref": "Mark 10:45", "phrase": "a ransom for many",
-     "note": "Expect this first. It is the strongest verse against us and it has no redaction escape hatch. Concede the text. Then: lytron is a release-payment to a captor, not sacrificial vocabulary; Leviticus never uses it for sin offerings. And the paragraph (10:42-45) is about status, not atonement: \"whosoever will be great among you, shall be your minister.\""},
-    {"side": "against", "tier": "red text", "ref": "Matthew 26:28", "phrase": "for the remission of sins",
-     "note": "\"Jesus himself said his blood was shed for the forgiveness of sins.\" In exactly one source: Matthew, editing Mark toward his own program (compare 1:21, also his addition). Direction of editing, not source-counting, is the criterion, and the card runs it on our own texts too."},
-    {"side": "against", "tier": "early church · not Jesus, not Paul", "ref": "Hebrews 9:22", "phrase": "without shedding of blood is no remission",
-     "note": "A first-century theologian's reading of Leviticus applied to the crucifixion after the fact, which is exactly what is in dispute. Set it beside Jesus quoting Hosea 6:6 twice and choose which stack you build on. Don't argue \"it's anonymous\": so are the gospels."},
-    {"side": "against", "tier": "prophets", "ref": "Jeremiah 33:18", "phrase": "to offer burnt offerings",
-     "note": "The known counterpunch to Jeremiah 7:22. Concede it without hedging. Then: 7:22-23 is about what the covenant was founded on (\"obey my voice\"); 33:14-26 is absent from the Septuagint Jeremiah entirely; and the prophetic case survives both."},
-    {"side": "against", "tier": "red text", "ref": "Luke 22:37", "phrase": "reckoned among the transgressors",
-     "note": "Isaiah 53 in Jesus's own mouth. Concede it, then look at which clause he quotes: \"reckoned among the transgressors\", about his arrest, not a payment mechanism. Luke 24:47 names the outcome: repentance and remission proclaimed. Luke drops Mark's ransom clause at 22:27."},
-    {"side": "other", "tier": "what Paul taught", "ref": "Romans 3:20", "phrase": "by the deeds of the law there shall no flesh be justified",
-     "note": "\"Nobody can keep the commandments, which is the whole point.\" That argument is Paul's, not Jesus's. Jesus says \"my yoke is easy\" (Matthew 11:30) and \"this do, and thou shalt live\" (Luke 10:28). Paul answers a different question: what Paul taught."},
-    {"side": "other", "tier": "scholarship · 1098", "title": "Anselm, Cur Deus Homo, Book I", "link": "https://www.ccel.org/ccel/anselm/basic_works.vi.html", "edition": "Sidney Norton Deane (1903), public domain",
-     "note": "Satisfaction theory: sin is a debt to God's honor that only a God-man can pay. The courtroom logic most churches teach today is this book's, not the gospels'. Calvin (Institutes II.16, 1536) turns satisfaction into penal substitution."},
-    {"side": "for", "tier": "red text · Luke (Q)", "ref": "Luke 14:27", "phrase": "whosoever doth not bear his cross, and come after me", "note": "Q's one cross saying is about the follower's cross. The double tradition has no sentence calling his death a sacrifice, a ransom or a payment. That doesn't mean the compilers denied the crucifixion; they didn't build on it."}
+    {
+      "side": "for",
+      "tier": "red text · asked how to be saved",
+      "ref": "Matthew 19:17",
+      "phrase": "keep the commandments",
+      "note": "A man asks Jesus, \"what good thing shall I do, that I may have eternal life?\" Jesus answers: \"if thou wilt enter into life, keep the commandments.\" The same answer is in Mark 10:19 and Luke 18:20, so it is not Matthew alone. Know the rest of the passage before you quote verse 17: the next answer, \"go and sell that thou hast, and give to the poor\" (19:21), is harder and still an instruction to act, and when Peter says they have left everything, Jesus promises \"an hundredfold\" (19:29). Why it's here: asked point-blank how to have eternal life, Jesus names the commandments. He never mentions his coming death."
+    },
+    {
+      "side": "for",
+      "tier": "red text · forgiveness that can be taken back",
+      "ref": "Matthew 6:14-15",
+      "phrase": "if ye forgive men their trespasses",
+      "note": "Jesus: \"For if ye forgive men their trespasses, your heavenly Father will also forgive you: But if ye forgive not men their trespasses, neither will your Father forgive your trespasses.\" The same teaching is in Mark 11:25 and the Lord's Prayer in Luke 11:4. In the parable of the Unforgiving Servant (Matthew 18:21-35) the king forgives a debt, then takes it back when the servant won't forgive someone else: he \"delivered him to the tormentors, till he should pay all that was due unto him\" (18:34). Why it's here: Jesus describes forgiveness as two-way and ongoing. A finished transaction can't be revoked, so these are two different models of how forgiveness works."
+    },
+    {
+      "side": "for",
+      "tier": "red text · Jesus quotes Hosea, twice",
+      "ref": "Matthew 9:13; 12:7",
+      "phrase": "I will have mercy, and not sacrifice",
+      "note": "Twice Jesus quotes Hosea 6:6, \"I will have mercy, and not sacrifice.\" At 9:13 he says it to Pharisees objecting to who he eats with: \"go ye and learn what that meaneth.\" At 12:7 he says it to Pharisees objecting to his disciples picking grain on the Sabbath. Hosea's own line reads: \"For I desired mercy, and not sacrifice; and the knowledge of God more than burnt offerings.\" Why it's here: both times, Jesus uses the prophets' words as a rebuke to the men running the sacrifices. He is not reforming sacrifice; he is overruling them."
+    },
+    {
+      "side": "for",
+      "tier": "prophets · the verse Jesus quotes",
+      "ref": "Hosea 6:6",
+      "phrase": "more than burnt offerings",
+      "note": "Hosea: \"For I desired mercy, and not sacrifice; and the knowledge of God more than burnt offerings.\" This is the line Jesus quotes at Matthew 9:13 and 12:7. Say the Hebrew carefully: the first half is a flat \"not\"; the second half says \"more than.\" So don't claim it isn't a comparison. It is prophetic idiom that puts mercy above sacrifice, and other prophets make the same move: Jeremiah 7:22-23, Isaiah 1:11-17, Amos 5:21-25, Psalm 51:16-17 and Micah 6:6-8. Why it's here: centuries before Jesus, the prophets already ranked mercy above sacrifice, and this is the verse he chose to quote."
+    },
+    {
+      "side": "for",
+      "tier": "Mark and Matthew differ · the cup saying",
+      "ref": "Mark 14:24",
+      "phrase": "shed for many",
+      "note": "Mark's cup saying, the earliest: \"This is my blood of the new testament, which is shed for many.\" Matthew 26:28, copying Mark, adds a clause: \"which is shed for many for the remission of sins.\" Luke 22:20 (\"which is shed for you\"), Paul at 1 Corinthians 11:25 and the Didache don't have that clause either. Without it, what's left echoes Exodus 24:8, where Moses says \"Behold the blood of the covenant\": blood that seals an agreement at Sinai, not a payment for sins. Why it's here: the oldest version of the cup saying has no forgiveness-of-sins clause. Matthew added it."
+    },
+    {
+      "side": "for",
+      "tier": "early church · the oldest communion prayers",
+      "title": "Didache 9–10",
+      "path": "christianity/Incoming/didache-full-text.md",
+      "phrase": "holy vine of David",
+      "edition": "Richardson (1953); Roberts-Donaldson 1886 is public domain and equivalent",
+      "note": "The Didache's prayers over the cup and the bread thank God \"for the holy vine of David, your child, which you have revealed through Jesus, your child,\" and \"for the life and knowledge which you have revealed through Jesus.\" Chapters 9-10 have no body, no blood, no death and no remembrance of a death in them. Say it precisely: chapter 14 does use the word sacrifice, but of the assembly's own offering (\"first confessing your sins so that your sacrifice may be pure\"), not of Jesus's death. Why it's here: the oldest Christian communion prayers we have thank God for what Jesus revealed, not for what he paid."
+    },
+    {
+      "side": "for",
+      "tier": "Jerusalem church · James and Paul disagree",
+      "ref": "James 2:24",
+      "phrase": "not by faith only",
+      "note": "James, Jesus's brother and head of the Jerusalem church: \"Ye see then how that by works a man is justified, and not by faith only.\" It is the one place in the New Testament the phrase faith alone appears, and it appears as the thing being denied. James 2:21 asks, \"Was not Abraham our father justified by works\"; Paul at Romans 4:2 says, \"if Abraham were justified by works, he hath whereof to glory; but not before God.\" Same verb, same patriarch, opposite verdicts. (The usual reply, that James only attacks dead faith, is answered on the card.) Why it's here: the man who led the first church after Jesus says what you do counts, and rejects faith alone by name."
+    },
+    {
+      "side": "against",
+      "tier": "red text · the strongest verse for blood",
+      "ref": "Mark 10:45",
+      "phrase": "a ransom for many",
+      "note": "Jesus: \"For even the Son of man came not to be ministered unto, but to minister, and to give his life a ransom for many.\" This is Mark, the earliest gospel, so there is no editing argument to make. Concede the verse. Then two things. The word for ransom, lytron, is a release-payment to free a captive, and the money goes to the captor, never to God; it is not sacrificial vocabulary, and Leviticus doesn't use it for sin offerings. And the paragraph (10:42-45) is about status: the disciples are arguing over rank, and verse 43 says \"whosoever will be great among you, shall be your minister.\" Why it's here: it's the other side's strongest verse, and the library takes it as written. Even granted in full, it describes freeing captives, not God needing blood before he can forgive."
+    },
+    {
+      "side": "against",
+      "tier": "red text · Matthew's addition to Mark",
+      "ref": "Matthew 26:28",
+      "phrase": "for the remission of sins",
+      "note": "Matthew's cup saying: \"For this is my blood of the new testament, which is shed for many for the remission of sins.\" The objection: Jesus himself said his blood was shed for the forgiveness of sins. He says it in one source. Mark 14:24, which Matthew is copying, reads only \"which is shed for many\"; Luke 22:20 and Paul at 1 Corinthians 11:25 lack the clause too. Matthew is the gospel most invested in the idea: \"he shall save his people from their sins\" (1:21), also his own, absent from Mark. The words are secure in Matthew's manuscripts; the point is about Matthew's pen, not a copyist. Why it's here: it's the verse quoted most for blood atonement. The library's test isn't counting gospels; it's which way the editor's hand moves, and here Matthew moves Mark toward his own theology. The card runs the same test on the library's own texts."
+    },
+    {
+      "side": "against",
+      "tier": "early church · Hebrews, not Jesus, not Paul",
+      "ref": "Hebrews 9:22",
+      "phrase": "without shedding of blood is no remission",
+      "note": "Hebrews: \"And almost all things are by the law purged with blood; and without shedding of blood is no remission.\" This is a first-century theologian reading Leviticus and applying it to the crucifixion after the fact, which is exactly what is in dispute. Set it beside Jesus quoting Hosea, \"I will have mercy, and not sacrifice\" (Matthew 9:13; 12:7), and beside Jeremiah 7:22, where God says he gave no command \"concerning burnt offerings or sacrifices\" when he brought Israel out of Egypt. Why it's here: it's the plainest statement of the other side, and you have to choose which stack to build on. The library builds on the red text. Don't argue that Hebrews is anonymous: so are all four gospels."
+    },
+    {
+      "side": "against",
+      "tier": "Jeremiah against Jeremiah",
+      "ref": "Jeremiah 33:18",
+      "phrase": "to offer burnt offerings",
+      "note": "Jeremiah 33:18: \"Neither shall the priests the Levites want a man before me to offer burnt offerings, and to kindle meat offerings, and to do sacrifice continually.\" The library leans on Jeremiah 7:22-23, where God says he did not command the fathers \"concerning burnt offerings or sacrifices\" when he brought them out of Egypt, but \"Obey my voice, and I will be your God.\" Here the same book promises sacrifice forever. Concede it without hedging. Then three answers: 7:22-23 is about what the covenant was founded on, and 33:18 doesn't touch that; the whole unit 33:14-26 is missing from the Greek (Septuagint) Jeremiah, widely read as a later addition; and even taking both at face value, the prophets' case still stands. Why it's here: it's the known counterpunch to Jeremiah 7:22, and the honest answer starts by granting it."
+    },
+    {
+      "side": "against",
+      "tier": "red text · Jesus quotes Isaiah 53",
+      "ref": "Luke 22:37",
+      "phrase": "reckoned among the transgressors",
+      "note": "Jesus at the Last Supper: \"this that is written must yet be accomplished in me, And he was reckoned among the transgressors.\" Isaiah 53 does use sacrificial language, and Jesus applies the chapter to himself. Concede it. Then look at which line he quotes: out of a chapter that says \"he bare the sin of many\" (Isaiah 53:12), he picks being counted among criminals, the night of his arrest. It is the only place in the gospels he quotes Isaiah 53 directly, in a passage found only in Luke. Luke names the outcome: \"that repentance and remission of sins should be preached in his name\" (24:47). And Luke's version of Mark's ransom saying has no ransom in it: \"I am among you as he that serveth\" (22:27). Why it's here: it's the most-preached atonement chapter, in Jesus's own mouth. He uses it to explain his arrest, not a payment."
+    },
+    {
+      "side": "other",
+      "tier": "what Paul taught · not Jesus",
+      "ref": "Romans 3:20",
+      "phrase": "by the deeds of the law there shall no flesh be justified",
+      "note": "Paul: \"Therefore by the deeds of the law there shall no flesh be justified in his sight.\" The objection: nobody can keep the commandments, which is the whole point. That argument is Paul's, not Jesus's. Jesus says \"my yoke is easy, and my burden is light\" (Matthew 11:30) and \"this do, and thou shalt live\" (Luke 10:28). Why it's here: this is where the idea that the commandments can't be kept comes from. Paul is answering a different question, and this stack is what Paul taught, not what Jesus said."
+    },
+    {
+      "side": "other",
+      "tier": "scholarship · 1098 · where the payment theory comes from",
+      "title": "Anselm, Cur Deus Homo, Book I",
+      "link": "https://www.ccel.org/ccel/anselm/basic_works.vi.html",
+      "edition": "Sidney Norton Deane (1903), public domain",
+      "note": "Anselm's Cur Deus Homo sets out satisfaction theory: sin is a debt to God's honor that only a God-man can pay. Calvin (Institutes II.16, 1536) turns satisfaction into penal substitution. Why it's here: the courtroom logic most churches teach today comes from this book, written in 1098, not from the gospels."
+    },
+    {
+      "side": "for",
+      "tier": "red text · the cross in Q",
+      "ref": "Luke 14:27",
+      "phrase": "whosoever doth not bear his cross, and come after me",
+      "note": "Jesus: \"And whosoever doth not bear his cross, and come after me, cannot be my disciple.\" The sayings Matthew and Luke share beyond Mark (scholars call the source Q) have one cross saying, and it is about the follower's cross. They have no sentence calling his death a sacrifice, a ransom or a payment. That doesn't mean the compilers denied the crucifixion; they didn't build their teaching on it. Why it's here: the earliest layer we can reach treats the cross as something you carry, not a price paid for you."
+    }
   ],
   "goDeeper": [
-    {"title": "The omnipotence argument plus the full table of Jesus's forgiveness sayings", "path": "christianity/blood-atonement-logical-incoherence.md"},
-    {"title": "Four-layer reconstruction of the cup saying, source by source", "path": "christianity/matt-26-28-textual-layers.md"},
-    {"title": "Every major anti-sacrifice passage in the Hebrew Bible, by century", "path": "christianity/prophetic-tradition-against-sacrifice.md"},
-    {"title": "4QMMT and the pre-Christian referent of \"works of the law\"", "path": "christianity/dead-sea-scrolls/00-overview.md"},
-    {"title": "The Didache, primary source: chapters 1–6 and 9–10", "path": "christianity/Incoming/didache-full-text.md"},
-    {"title": "The Jesus / Paul / Modern Church table, one page", "path": "jesus-site-reference/source/docs/3-questions.md"}
+    {
+      "title": "The omnipotence argument plus the full table of Jesus's forgiveness sayings",
+      "path": "christianity/blood-atonement-logical-incoherence.md"
+    },
+    {
+      "title": "Four-layer reconstruction of the cup saying, source by source",
+      "path": "christianity/matt-26-28-textual-layers.md"
+    },
+    {
+      "title": "Every major anti-sacrifice passage in the Hebrew Bible, by century",
+      "path": "christianity/prophetic-tradition-against-sacrifice.md"
+    },
+    {
+      "title": "4QMMT and the pre-Christian referent of \"works of the law\"",
+      "path": "christianity/dead-sea-scrolls/00-overview.md"
+    },
+    {
+      "title": "The Didache, primary source: chapters 1–6 and 9–10",
+      "path": "christianity/Incoming/didache-full-text.md"
+    },
+    {
+      "title": "The Jesus / Paul / Modern Church table, one page",
+      "path": "jesus-site-reference/source/docs/3-questions.md"
+    }
   ],
-  "next": ["what-we-actually-offer", "pauls-legitimacy"]
+  "next": [
+    "what-we-actually-offer",
+    "pauls-legitimacy"
+  ]
 }
