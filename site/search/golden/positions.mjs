@@ -23,7 +23,18 @@ export const POSITIONS = [
   ['Did Jesus abolish the Law?', 'jesus-and-the-torah', [['no', 'not', 'kept', 'fulfil']]],
   ['Is the Gospel of Thomas early?', 'the-gospel-of-thomas', [['early', 'first century', 'independent']]],
   ['Was Paul an authorized apostle of Jesus?', 'pauls-legitimacy', [['no', 'not', 'never', 'own', 'Paul']]],
+  // worded in ways the cards never use, or with no card at all (POSITIONS.md)
+  ['Was Jesus a vegan?', 'diet', [['no flesh', 'no meat', 'ate none', 'vegetarian', 'plant']]],
+  ['Did Jesus eat lamb at Passover?', 'diet', [['no', 'not', 'bread', 'refus', 'never']]],
+  ['Should Christians go to war?', 'nonviolence', [['not kill', 'do not kill', 'nonviolen', 'refuse', 'sword', 'no']]],
+  ['Is fasting still for Christians today?', 'fasting', [['fast']]],
+  ['What was communion originally about?', 'communion', [['Didache', 'thanks', 'vine', 'meal']]],
+  ['Who was James the brother of Jesus?', 'james-the-just', [['brother', 'Jerusalem', 'led']]],
+  ['Why is God so violent in the Old Testament?', 'old-testament-violence', [['many voices', 'rank', 'human', 'love']]],
+  ['Which church is closest to what Jesus taught?', 'theosis', [['Orthodox', 'theosis']]],
 ];
+// no position should be claimed on these
+export const OPEN = ['Will my dog go to heaven?', 'What did Jesus say about pizza?'];
 
 const MAINSTREAM_OPENING = /^\s*(the (gospels?|bible|scriptures?) (say|says|show|shows)|most christians|traditionally|the usual reading|the library (does not|doesn't|makes no|claims no))/i;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -58,10 +69,16 @@ if (process.argv[1] && process.argv[1].endsWith('positions.mjs')) {
     const res = await ask(base, row[0]);
     const fails = grade(row, res);
     if (!fails.length) passed++;
-    results.push({ q: row[0], card: row[1], fails, short_answer: res.answer && res.answer.short_answer, warnings: res.warnings, cost: res.cost });
-    console.log(`${fails.length ? 'FAIL' : 'pass'}  ${row[0]}\n      ${res.answer ? res.answer.short_answer : res.reason}${fails.length ? '\n      ' + fails.join('; ') : ''}`);
+    const route = (res.route || []).map((r) => `${r.id} ${r.score}`).join(', ');
+    results.push({ q: row[0], card: row[1], fails, topics: res.topics, route: res.route, short_answer: res.answer && res.answer.short_answer, warnings: res.warnings, cost: res.cost });
+    console.log(`${fails.length ? 'FAIL' : 'pass'}  ${row[0]}  [topics: ${(res.topics || []).join(', ') || 'none'} | ${route}]\n      ${res.answer ? res.answer.short_answer : res.reason}${fails.length ? '\n      ' + fails.join('; ') : ''}`);
     writeFileSync(out, JSON.stringify({ date: new Date().toISOString(), passed, of: POSITIONS.length, results }, null, 1));
     await sleep(13000);
   }
   console.log(`${passed}/${POSITIONS.length} passed`);
+  for (const q of OPEN) {
+    const res = await ask(base, q);
+    console.log(`open  ${q}  [topics: ${(res.topics || []).join(', ') || 'none'} | ${(res.route || []).map((r) => `${r.id} ${r.score}`).join(', ')}]\n      ${res.answer ? res.answer.short_answer : res.reason}`);
+    await sleep(13000);
+  }
 }

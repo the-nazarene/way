@@ -23,6 +23,7 @@
 
 import { findReferences, lookupVerses } from './kjv.js';
 import { LENS, LENS_IDS, LENS_POINTS } from './lens.js';
+import { POSITIONS } from './positions.js';
 
 const MODEL = 'claude-opus-5-5';    // overridden by env.ANSWER_MODEL (Opus won the Nov 25 trial: 2 failed checks in 25, Sonnet 8)
 const EMBED = '@cf/baai/bge-m3';
@@ -43,6 +44,9 @@ const SOFT_WORDS = 160;             // prose length asked for
 const HARD_WORDS = 340;             // prose length past which the answer is not shown
 const MAX_QUESTION = 300;
 const CASE_PINS = 8;                // held texts from the matched card's case file given to the model
+const ROUTE_MIN = 0.55;             // cosine (plus word bonus) a topic needs before its position goes to the model
+const ROUTE_NEAR = 0.04;            // a second topic goes too when this close to the first
+const WORD_BONUS = 0.08;            // a topic's ask phrase appearing in the question
 const SITE_DATA = 'https://nazareneway.com/data.json';
 const REPO = 'https://github.com/the-nazarene/way/blob/main/';
 
@@ -58,9 +62,10 @@ Rules:
 - Any other quotation (Gospel of Thomas, Dead Sea Scrolls, church fathers, a card) goes in a quote field as an EXACT, contiguous span copied from one passage, with that passage's number.
 - Prose fields must contain NO quotation marks at all.
 - Lead with Jesus's own words when the passages contain them. Supporting passages are other evidence; never repeat a verse already given as Jesus's words.
-- Lead with the library's position. When the closest card or a lens point holds a position on the question, short_answer opens with that position, at the strength the card or lens argues it (no stronger), with its main reason. The mainstream reading goes in the mainstream field, fairly, in a sentence or two; the strongest text against goes in against. Never open short_answer with the mainstream reading, with what the gospels or most Christians say, or with what the library does not know or claim. Where the library holds a case but stops short of proof, state the case first and the limit after, in not_settled.
+- Lead with the library's position. When the closest card, a topic position or a lens point holds a position on the question, short_answer opens with that position, at the strength the card or lens argues it (no stronger), with its main reason. The mainstream reading goes in the mainstream field, fairly, in a sentence or two; the strongest text against goes in against. Never open short_answer with the mainstream reading, with what the gospels or most Christians say, or with what the library does not know or claim. Where the library holds a case but stops short of proof, state the case first and the limit after, in not_settled.
 - Always give the strongest passage on the other side: a Bible verse by reference, or an exact quote from a held source passage. Never a line from a card or from our research.
 - Cite passages in prose as [n].
+- A topic position, when one is given above the passages, is the library's own summary of where it stands on the question's topic. Treat it like a card's position: lead with it, at its strength, and build library_view on the evidence passages given for it. It is a summary, not a source: never quote it; cite the passages.
 - Passages marked case file are the held texts the card's authors pinned as the evidence for this question. When the closest card answers the question, build the library's view on what they show, by name, not on the card's caveats alone. A caveat (the library stops short of certainty) qualifies the case; it never replaces it.
 - Cards are the library's checked positions; prefer them. Set card_match true only if the closest card [1] directly answers this question. Our-research passages are the team's notes, not sources: never quote them as evidence of what Jesus said.
 - If the passages don't actually answer the question, set answerable=false and say in one or two sentences what the library does and doesn't hold.
@@ -420,9 +425,60 @@ async function addCaseFile(pack, cases) {
   pack.passages = [...cards, ...fresh, ...rest].map((p, i) => ({ ...p, n: i + 1 }));
 }
 
-function prompt(q, passages) {
+function prompt(q, passages, topics = []) {
   const body = passages.map((p) => `[${p.n}] (${KIND[p.kind]}) ${p.title} — ${p.header} — ${p.file}:${p.line}\n${p.text}`).join('\n\n');
-  return `Passages:\n\n${body}\n\nQuestion: ${q}\n\nReply only by calling the answer tool.`;
+  const pos = topics.map((t) => [
+    `Topic position: ${t.title}${t.status === 'draft' ? ' (a working position, not yet signed off)' : ''}`,
+    `The library's position: ${t.position}`,
+    `The strongest case against: ${t.against}`,
+    `What it stops short of: ${t.limit}`,
+    t.research.length ? `Research behind it: ${t.research.map((r) => `${r.file} (${r.heading})`).join('; ')}` : '',
+  ].filter(Boolean).join('\n')).join('\n\n');
+  return `${pos ? pos + '\n\n' : ''}Passages:\n\n${body}\n\nQuestion: ${q}\n\nReply only by calling the answer tool.`;
+}
+
+// ── Routing to a topic ──────────────────────────────────────────────────────
+
+// Every question goes to its topic in POSITIONS.md by meaning (the topic's
+// title and the ways people ask it), with a bonus when one of those ways is in
+// the question word for word. The topics' vectors are made once per isolate.
+let topicVectors = null;
+async function topicVecs(env) {
+  if (!topicVectors) {
+    const emb = await env.AI.run(EMBED, { text: POSITIONS.map((t) => `${t.title}. ${t.asks}`) });
+    topicVectors = emb.data || emb.response;
+  }
+  return topicVectors;
+}
+
+export function routeScores(q, vector, vecs, positions = POSITIONS) {
+  const text = ` ${normQuestion(q)} `;
+  return positions.map((t, i) => {
+    const words = t.asks.split(',').map((w) => normQuestion(w)).filter((w) => w.length > 2);
+    const hit = words.some((w) => text.includes(` ${w} `));
+    return { t, score: cosine(vector, vecs[i]) + (hit ? WORD_BONUS : 0) };
+  }).sort((a, b) => b.score - a.score);
+}
+
+export function pickTopics(scored) {
+  const [a, b] = scored;
+  if (!a || a.score < ROUTE_MIN) return [];
+  return b && b.score >= ROUTE_MIN && a.score - b.score <= ROUTE_NEAR ? [a, b] : [a];
+}
+
+// The held texts behind a topic, as passages the model may quote.
+export function topicPassages(topics) {
+  return topics.flatMap(({ t }) => t.evidence.map((e) => ({
+    kind: 'source', title: e.what, header: `position evidence · ${t.title}`, file: e.file, line: e.phrase, url: REPO + e.file, text: e.text,
+  })));
+}
+
+function addTopics(pack, picked) {
+  const seen = new Set(pack.passages.map((p) => `${p.file}:${p.line}`));
+  const fresh = topicPassages(picked).filter((p) => !seen.has(`${p.file}:${p.line}`) && seen.add(`${p.file}:${p.line}`));
+  const cards = pack.passages.filter((p) => p.kind === 'card');
+  const rest = pack.passages.filter((p) => p.kind !== 'card');
+  pack.passages = [...cards, ...fresh, ...rest].map((p, i) => ({ ...p, n: i + 1 }));
 }
 
 // Whether an error means this key's account can't pay: its credit is used up
@@ -441,9 +497,9 @@ export function outOfMoney(status, body) {
 // (ANTHROPIC_API_KEY_2) once Matt's account can't pay.
 const keysOf = (env) => [env.ANTHROPIC_API_KEY, env.ANTHROPIC_API_KEY_2].filter(Boolean);
 
-export async function callModel(env, q, passages, fetcher = fetch) {
+export async function callModel(env, q, passages, fetcher = fetch, topics = []) {
   // This model refuses a forced tool_choice, so the tool is offered and asked for.
-  return post(env, { system: SYSTEM, tools: [TOOL], messages: [{ role: 'user', content: prompt(q, passages) }] }, fetcher);
+  return post(env, { system: SYSTEM, tools: [TOOL], messages: [{ role: 'user', content: prompt(q, passages, topics) }] }, fetcher);
 }
 
 async function post(env, request, fetcher = fetch) {
@@ -532,13 +588,23 @@ async function compose(env, question, { search, lookup = lookupVerses, now = new
   ]);
   const pack = packFor(r1, r2);
   await addCaseFile(pack, cases);
+  let picked = [];
+  let route = [];
+  try {
+    route = routeScores(q, vector, await topicVecs(env));
+    picked = pickTopics(route);
+  } catch (err) {
+    console.error(err);
+  }
+  addTopics(pack, picked);
+  const topics = picked.map((p) => p.t);
   if (!pack.passages.length) return fallback('nothing in the library is close enough', pack);
   if (!env.ANTHROPIC_API_KEY) return fallback('written answers are switched off', pack);
   if (!trial && !(await canSpend(db, env, now))) return fallback("today's share of the answer budget is spent", pack);
 
   let raw, cost, model;
   try {
-    ({ raw, cost, model } = await callModel(env, q, pack.passages));
+    ({ raw, cost, model } = await callModel(env, q, pack.passages, fetch, topics));
   } catch (err) {
     console.error(err);
     return fallback('the answer service is unavailable', pack);
@@ -561,9 +627,10 @@ async function compose(env, question, { search, lookup = lookupVerses, now = new
     answer: ans,
     passages: publicPassages(pack.passages),
     talks: pack.talks,
+    topics: picked.map((p) => p.t.id),
     warnings,
   };
-  if (trial) return { ...out, model, cost };
+  if (trial) return { ...out, model, cost, route: route.slice(0, 3).map((r) => ({ id: r.t.id, score: Math.round(r.score * 1000) / 1000 })) };
   const { meta } = await db.prepare(
     'INSERT INTO answers (created, question, norm, answer, passages, cost, embedding) VALUES (?, ?, ?, ?, ?, ?, ?)',
   ).bind(now.toISOString(), q, normed, JSON.stringify(out), JSON.stringify(pack.passages.map(({ text, ...p }) => p)), cost, JSON.stringify(vector)).run();
