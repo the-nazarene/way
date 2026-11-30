@@ -456,8 +456,9 @@
     return DATA.cards.slice(0, 4).map(function (c) { return { card: c, score: 1 }; });
   }
 
+  /* The bar keeps the reader's own words; the card that matched is named in
+     the hint instead of replacing what they typed. */
   function go(card) {
-    $('q').value = card.question;
     /* When the library panel is open the results are the point of the search;
        scrolling to the card would throw the reader straight past them. The
        card is open below either way. */
@@ -465,7 +466,7 @@
       $('hint').textContent = '';
       scrollToCard();
     } else {
-      $('hint').textContent = 'The card for this is open below the library results.';
+      $('hint').textContent = 'Nearest card: ' + card.question + ' It is open below the library results.';
     }
     if (location.hash !== '#/' + card.slug) location.hash = '#/' + card.slug; else renderCard(card);
   }
