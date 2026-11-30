@@ -945,3 +945,10 @@ body.phone-walk .phone-body { touch-action: pan-y; }
   50%      { transform: translateX(4px); box-shadow: 0 0 0 6px rgba(255, 214, 10, .55); }
 }
 @media (prefers-reduced-motion: reduce) { .pres-arrow.is-hint { animation: none; outline: 3px solid #ffd60a; } }
+
+/* READ ON under a passage in the reader: the next verses from the held KJV. */
+.reader-body .read-on { display: block; margin-top: 12px; min-height: 44px; padding: 8px 14px; font-family: var(--type); font-size: 12px; letter-spacing: 1px;
+  background: transparent; color: var(--ink); border: 2px solid var(--ink); cursor: pointer; }
+.reader-body .read-on:hover, .reader-body .read-on:focus { background: var(--pad); }
+.reader-body .read-on[disabled] { opacity: .6; cursor: progress; }
+.reader-body .read-on-ch { margin: 10px 0 2px; }
