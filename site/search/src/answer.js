@@ -58,7 +58,7 @@ Rules:
 - Any other quotation (Gospel of Thomas, Dead Sea Scrolls, church fathers, a card) goes in a quote field as an EXACT, contiguous span copied from one passage, with that passage's number.
 - Prose fields must contain NO quotation marks at all.
 - Lead with Jesus's own words when the passages contain them. Supporting passages are other evidence; never repeat a verse already given as Jesus's words.
-- State the mainstream Christian reading fairly, in a sentence or two, before the library's view.
+- Lead with the library's position. When the closest card or a lens point holds a position on the question, short_answer opens with that position, at the strength the card or lens argues it (no stronger), with its main reason. The mainstream reading goes in the mainstream field, fairly, in a sentence or two; the strongest text against goes in against. Never open short_answer with the mainstream reading, with what the gospels or most Christians say, or with what the library does not know or claim. Where the library holds a case but stops short of proof, state the case first and the limit after, in not_settled.
 - Always give the strongest passage on the other side: a Bible verse by reference, or an exact quote from a held source passage. Never a line from a card or from our research.
 - Cite passages in prose as [n].
 - Passages marked case file are the held texts the card's authors pinned as the evidence for this question. When the closest card answers the question, build the library's view on what they show, by name, not on the card's caveats alone. A caveat (the library stops short of certainty) qualifies the case; it never replaces it.
@@ -87,7 +87,7 @@ const TOOL = {
     properties: {
       answerable: { type: 'boolean' },
       card_match: { type: 'boolean', description: 'True only if the closest card [1] directly answers this question.' },
-      short_answer: { type: 'string', description: 'One or two sentences. No quotation marks.' },
+      short_answer: { type: 'string', description: "One or two sentences: the library's position first, at the strength its card or lens argues it. No quotation marks." },
       jesus_words: { type: 'array', items: ITEM },
       mainstream: { type: 'string', description: 'The mainstream Christian reading, fairly. No quotation marks.' },
       library_view: { type: 'string', description: 'What the library concludes and why, with [n] citations. No quotation marks.' },
@@ -188,6 +188,10 @@ export async function check(raw, passages, lookup = lookupVerses) {
   // still shows, flagged for the weekly review.
   if (ans.answerable && ans.against && (ans.against.ref || ans.against.quote)) ans.against = (await resolve(ans.against, 'against')) || ans.against;
   else if (ans.answerable) warnings.push('no passage on the other side');
+
+  // The headline speaks for the library; flagged for the weekly review when it
+  // opens with the mainstream reading or with what the library doesn't claim.
+  if (ans.card_match && MAINSTREAM_OPENING.test(ans.short_answer || '')) warnings.push('headline opens with the mainstream reading');
 
   for (const f of PROSE) {
     if (QUOTE_MARKS.test(ans[f] || '')) problems.push(`quotation marks in ${f}`);
@@ -467,6 +471,8 @@ async function post(env, request, fetcher = fetch) {
 }
 
 const cardOf = (c) => (c ? { title: c.title, url: c.url, file: c.file } : null);
+const MAINSTREAM_OPENING = /^\s*(the (gospels?|bible|scriptures?) (say|says|show|shows)|most christians|traditionally|the usual reading|the library (does not|doesn't|makes no|claims no))/i;
+
 const publicPassages = (passages) => passages.map(({ n, kind, title, header, url }) => ({ n, kind, title, header, url }));
 
 // What the reader gets when there is no written answer: the closest card, if
