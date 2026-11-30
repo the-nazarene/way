@@ -732,7 +732,18 @@
     if (res.length && res[0].score <= 0.55) go(res[0].card); else noCard(q);
   }
 
+  // Home is a clean slate: the search, its results and any answer still
+  // being drafted (libSeq) are put away.
+  function clearSearch() {
+    libSeq++;
+    $('libsearch').hidden = true;
+    $('libAnswer').hidden = true;
+    $('q').value = '';
+    $('hint').textContent = '';
+  }
+
   function renderHome() {
+    clearSearch();
     current = null;
     onObjPage = false;
     document.title = 'The Way \u00b7 What did Jesus actually teach?';
@@ -952,6 +963,15 @@
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !$('reader').hidden) closeReader(); });
     var pullBtn = document.querySelector('.welcome-btn');
     if (pullBtn) pullBtn.addEventListener('click', function (e) { e.preventDefault(); $('drawer-cabinet').scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+    /* The logo goes home even when the address is already home (after a
+       search with no card), where setting the hash would change nothing. */
+    var brand = document.querySelector('.brand');
+    if (brand) brand.addEventListener('click', function (e) {
+      if (location.hash && location.hash !== '#/') return;
+      e.preventDefault();
+      renderHome();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
     window.addEventListener('hashchange', route);
     window.addEventListener('resize', drawStrings);
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(drawStrings);
