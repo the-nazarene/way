@@ -602,14 +602,16 @@
     (lens.verses || []).forEach(function (w) { d.appendChild(quoted(w)); });
   }
 
+  /* With no short lens section (the passages answered it), the block is just
+     the button: the reader can still ask for the library's reasoning. */
   function lensBlock(lens, label, id) {
     var d = el('div', 'ans-lens');
     d.appendChild(el('p', 'ans-label', label || 'The library’s method applied, not a settled position.'));
     var body = el('div');
-    lensProse(body, lens);
+    if (lens) lensProse(body, lens);
     d.appendChild(body);
-    if (!id) return d;
-    var b = el('button', 'ans-expand', 'Expand this section ↓');
+    if (!id) return lens ? d : null;
+    var b = el('button', 'ans-expand', lens ? 'Expand this section ↓' : 'Go deeper: the library’s reasoning ↓');
     b.type = 'button';
     b.addEventListener('click', function () {
       b.disabled = true;
@@ -674,7 +676,7 @@
         box.appendChild(labelled('The other side:', a.against.note, ps));
       }
       if (a.not_settled) box.appendChild(labelled('Not settled:', a.not_settled, ps));
-      if (a.lens) box.appendChild(lensBlock(a.lens, res.lensLabel, res.id));
+      if (a.lens || res.id) box.appendChild(lensBlock(a.lens, res.lensLabel, res.id));
     }
     if (res.talks && res.talks.length) {
       var tp = el('p', 'ans-talks');
