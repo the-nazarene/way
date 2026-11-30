@@ -29,6 +29,7 @@ Most cards cover a topic. This one takes a single contested sentence apart and c
 | Card | Question |
 |---|---|
 | `blood-atonement-and-salvation.md` | Does God need blood to forgive? What actually saves? |
+| `is-the-bible-inerrant.md` | Is the Bible inerrant? How did Jesus read scripture, and what does it mean that the canon disagrees with itself? |
 | `pauls-legitimacy.md` | Is Paul a reliable source for what Jesus taught? |
 | `trinity-deity-of-jesus.md` | Did Jesus claim to be God? |
 | `rapture-end-times.md` | Is the rapture biblical? |

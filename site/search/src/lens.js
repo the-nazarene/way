@@ -34,6 +34,7 @@ export const LENS_POINTS = {
   L20: 'The resurrection: something convinced a shattered group their teacher was alive and vindicated; the sources describe appearances, inconsistently and more physically as they get later. Nothing in Jesus\'s own words makes standing with God depend on believing a historical event.',
   L21: 'Jesus came out of the Essene-Nazarene reform stream of Second Temple Judaism; leadership passed to his brother James, and the community survived east of the Jordan as the Nazarenes and Ebionites, later called heretics by the church that claimed his authority.',
   L22: 'The kingdom of God is present and coming, within and among people, a reality most people walk past without seeing (Luke 17:21, Thomas 113). Love is the law: love of God, of neighbour, and of enemies.',
+  L23: 'Scripture is inspired and not inerrant in the modern sense. Jesus ranked it (on two commandments hang all the law and the prophets), called one of Moses\'s laws a concession to hard hearts (Mark 10:5), and set his own teaching against eye for an eye. The canon revises itself (Samuel and Chronicles on the census) and its copies were edited. Augustine already held the canonical authors free from error; the hardened form, every detail of history and science as a test of orthodoxy, dates from Warfield and Hodge (1881) and the Chicago Statement (1978). Faith rests on the voice of Jesus in the book, not on a flawless book.',
 };
 
 // Rendered for the model, after the system prompt.

@@ -182,6 +182,20 @@ Mirror of the same page inside the research tree: `christianity/what-jesus-actua
 | Life or death — what matters? | `christianity/cliff-notes-quick-reference.md` → `## The Jesus vs. Paul Divergence -- The Core Thesis` | the comparison row |
 | The red-text position, compact | `christianity/what-jesus-actually-said.md` → `## Three Discoveries That Changed Everything` | quotable framing |
 
+## 10. Scripture & inerrancy
+
+| If they claim / ask | Go to | What's there |
+|---|---|---|
+| "Is the Bible inerrant / infallible / without error?" | `questions/is-the-bible-inerrant.md` → `## Strongest Evidence` | the position + seven lines of evidence |
+| How did Jesus himself read scripture? | same file → `### 1. Jesus ranked scripture, and in places overrode it` | Mark 10:5, Matthew 5:38-39, Matthew 22:40 |
+| "There are no contradictions in the Bible" | same file → `### 2. The canon disagrees with itself, and later writers corrected earlier ones` | Samuel/Chronicles census, Judas |
+| Abiathar (Mark 2:26) | same file → `### 3. Even Jesus's words, as recorded, carry a slip that Matthew and Luke quietly fixed` | 1 Samuel 21, Matthew and Luke drop the name |
+| "The scripture cannot be broken" / "one jot or one tittle" | same file → `## Questions People Raise` | the answer, keeping both verses |
+| "Inerrancy only applies to the originals" | same file → `## Questions People Raise` | the Chicago form, conceded and answered |
+| 2 Timothy 3:16 | same file → `## Questions People Raise` | inspired, not error-free; the Paul stack |
+| "The church always believed this" | same file → `## Questions People Raise` | Augustine conceded; Jerome Letter 27; 1881/1978 |
+| Which manuscripts were edited, and where? | `questions/method-and-criteria.md` → `## Questions People Raise` | the seams, with the witness list |
+
 ---
 
 ## Primary Texts (verify a quote fast)
