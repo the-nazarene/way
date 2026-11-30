@@ -34,6 +34,7 @@ const PRICES = {
 };
 const RESERVE = 0.12;               // the most one answer is expected to cost (Opus, measured 6-10 cents); kept free before calling
 const LENS_WORDS = 150;             // the lens section's length past which the answer is not shown
+const DEEP_WORDS = 520;             // the same for the expanded lens section (asked for: 250-450)
 const MONTHLY_USD = 10;             // overridden by env.ANSWER_MONTHLY_USD
 const CARD_SCORE = 0.55;            // closest card shown first in a fallback at or above this (golden set)
 const BANK_MATCH = 0.9;             // cosine to an approved question; paraphrases score 0.88-0.96, near misses up to 0.86
@@ -201,26 +202,38 @@ export async function check(raw, passages, lookup = lookupVerses) {
   if (ans.lens && typeof ans.lens === 'string') ans.lens = { text: ans.lens };
   if (ans.lens && !String(ans.lens.text || '').trim()) delete ans.lens;
   if (ans.lens) {
-    const t = String(ans.lens.text);
-    if (QUOTE_MARKS.test(t)) problems.push('quotation marks in the lens section');
-    if (VERSE_NUMBER.test(t.replace(LENS_TAG, ''))) problems.push('a verse number in the lens section');
-    const tags = [...t.matchAll(LENS_TAG)].map((m) => m[1]);
-    if (!tags.length) problems.push('the lens section names no lens point');
-    for (const id of tags) if (!LENS_IDS.includes(id)) problems.push(`the lens section names ${id}, which does not exist`);
-    if (/\[\d+\]/.test(t)) warnings.push('a passage number in the lens section');
-    if (words(t) > LENS_WORDS) problems.push(`lens section too long (${words(t)} words)`);
-    const verses = [];
-    for (const v of Array.isArray(ans.lens.verses) ? ans.lens.verses : []) {
-      const pasted = await pasteVerses(typeof v === 'string' ? v : v && v.ref, lookup);
-      if (pasted) verses.push(pasted);
-      else warnings.push(`lens verse not found in the held KJV: ${typeof v === 'string' ? v : v && v.ref}`);
-    }
-    ans.lens = { text: t, verses, points: Object.fromEntries(tags.filter((id) => LENS_POINTS[id]).map((id) => [id, LENS_POINTS[id]])) };
+    const c = await checkLens(ans.lens, lookup, LENS_WORDS);
+    problems.push(...c.problems);
+    warnings.push(...c.warnings);
+    ans.lens = c.lens;
   }
   const n = PROSE.reduce((t, f) => t + words(ans[f]), 0) + words(ans.against && ans.against.note);
   if (n > HARD_WORDS) problems.push(`too long (${n} words)`);
   else if (n > SOFT_WORDS + 40) warnings.push(`long (${n} words)`);
   return { answer: ans, problems, warnings };
+}
+
+// The lens section's own checks, for the short one in an answer and the
+// expanded one (expand, below): every claim tagged with a lens point that
+// exists, no quotation marks, no verse numbers, verses pasted from the KJV.
+export async function checkLens(lens, lookup = lookupVerses, maxWords = LENS_WORDS) {
+  const problems = [];
+  const warnings = [];
+  const t = String(lens.text).trim();
+  if (QUOTE_MARKS.test(t)) problems.push('quotation marks in the lens section');
+  if (VERSE_NUMBER.test(t.replace(LENS_TAG, ''))) problems.push('a verse number in the lens section');
+  const tags = [...t.matchAll(LENS_TAG)].map((m) => m[1]);
+  if (!tags.length) problems.push('the lens section names no lens point');
+  for (const id of tags) if (!LENS_IDS.includes(id)) problems.push(`the lens section names ${id}, which does not exist`);
+  if (/\[\d+\]/.test(t)) warnings.push('a passage number in the lens section');
+  if (words(t) > maxWords) problems.push(`lens section too long (${words(t)} words)`);
+  const verses = [];
+  for (const v of Array.isArray(lens.verses) ? lens.verses : []) {
+    const pasted = await pasteVerses(typeof v === 'string' ? v : v && v.ref, lookup);
+    if (pasted) verses.push(pasted);
+    else warnings.push(`lens verse not found in the held KJV: ${typeof v === 'string' ? v : v && v.ref}`);
+  }
+  return { lens: { text: t, verses, points: Object.fromEntries(tags.filter((id) => LENS_POINTS[id]).map((id) => [id, LENS_POINTS[id]])) }, problems, warnings };
 }
 
 // ── Budget ──────────────────────────────────────────────────────────────────
@@ -252,6 +265,11 @@ const SCHEMA = [
      answer_id INTEGER,
      cost REAL NOT NULL DEFAULT 0)`,
   'CREATE INDEX IF NOT EXISTS answer_log_created ON answer_log (created)',
+  `CREATE TABLE IF NOT EXISTS answer_deep (
+     answer_id INTEGER PRIMARY KEY,
+     created TEXT NOT NULL,
+     lens TEXT NOT NULL,
+     cost REAL NOT NULL DEFAULT 0)`,
 ];
 const ready = new WeakSet();   // per database binding, once per isolate
 
@@ -370,9 +388,13 @@ export function outOfMoney(status, body) {
 const keysOf = (env) => [env.ANTHROPIC_API_KEY, env.ANTHROPIC_API_KEY_2].filter(Boolean);
 
 export async function callModel(env, q, passages, fetcher = fetch) {
-  const model = modelOf(env);
   // This model refuses a forced tool_choice, so the tool is offered and asked for.
-  const body = JSON.stringify({ model, max_tokens: 2000, system: SYSTEM, tools: [TOOL], messages: [{ role: 'user', content: prompt(q, passages) }] });
+  return post(env, { system: SYSTEM, tools: [TOOL], messages: [{ role: 'user', content: prompt(q, passages) }] }, fetcher);
+}
+
+async function post(env, request, fetcher = fetch) {
+  const model = modelOf(env);
+  const body = JSON.stringify({ model, max_tokens: 2000, ...request });
   let r;
   for (const key of keysOf(env)) {
     r = await fetcher(API, {
@@ -489,4 +511,75 @@ async function compose(env, question, { search, lookup = lookupVerses, now = new
     'INSERT INTO answers (created, question, norm, answer, passages, cost, embedding) VALUES (?, ?, ?, ?, ?, ?, ?)',
   ).bind(now.toISOString(), q, normed, JSON.stringify(out), JSON.stringify(pack.passages.map(({ text, ...p }) => p)), cost, JSON.stringify(vector)).run();
   return { ...out, id: meta && meta.last_row_id, cost };
+}
+
+// ── Expanding the lens section ──────────────────────────────────────────────
+
+// POST /answer/expand {id}: the reader asked for more of a kept answer's lens
+// section. The same rules and checks, room for 250-450 words instead of five
+// sentences. Kept in `answer_deep`, so the next reader to expand the same
+// answer gets it free.
+const DEEP_SYSTEM = `You expand one section of an answer on nazareneway.com, a library on what Jesus actually taught, read mostly by Christians who know their Bibles. The section is the library's lens applied: the question thought through the library's method and conclusions (given below) using your own knowledge of scripture, history and scholarship. The reader saw a short version and asked for more. Write the full version.
+
+Rules:
+- 250 to 450 words, in three to five short paragraphs separated by a blank line. Plain, warm and direct; recovering, not debunking; never preachy or sarcastic. Never the first person (no I, me, my, we, our); say the library.
+- Cover, as the question needs: how most Christians read it, fairly and in its best form; what the library's method does with it and why; the strongest point on the other side and what the library concedes; what stays open.
+- Tag every sentence with the lens point it applies, like [L3] or [L11].
+- No quotation marks. No verse numbers in the text: name the verses the reasoning leans on in verses, by reference only (the site pastes the King James text), at most six. For a passage longer than a few verses, name the verse that carries its point, not its first verse.
+- No invented specifics: no dates, figures, names of scholars or claims of consensus you are not sure of. No claim that the library has settled it.
+- Stay consistent with the short answer and the short section you are given; go deeper, don't change the conclusion.
+
+The library's lens:
+${LENS}`;
+
+const DEEP_TOOL = {
+  name: 'expand',
+  description: 'Return the expanded lens section.',
+  input_schema: {
+    type: 'object',
+    properties: {
+      text: { type: 'string', description: '250-450 words in short paragraphs separated by a blank line; every sentence tagged like [L11]. No quotation marks, no verse numbers.' },
+      verses: { type: 'array', items: { type: 'object', properties: { ref: { type: 'string' } }, required: ['ref'] }, description: 'Verses the reasoning leans on, by reference only.' },
+    },
+    required: ['text'],
+  },
+};
+
+function deepPrompt(question, a) {
+  const parts = [`Question: ${question}`, `Short answer: ${a.short_answer || ''}`];
+  if (a.library_view) parts.push(`What the library finds: ${a.library_view}`);
+  if (a.not_settled) parts.push(`Not settled: ${a.not_settled}`);
+  parts.push(`The short lens section, to expand: ${a.lens.text}`);
+  if (a.lens.verses && a.lens.verses.length) parts.push(`Its verses: ${a.lens.verses.map((v) => v.ref).join('; ')}`);
+  return `${parts.join('\n\n')}\n\nReply only by calling the expand tool.`;
+}
+
+export async function expand(env, id, { lookup = lookupVerses, now = new Date(), fetcher = fetch } = {}) {
+  const db = env.TEXT;
+  await ensureTables(db);
+  const row = await db.prepare("SELECT question, answer FROM answers WHERE id = ? AND status != 'struck'").bind(Number(id) || 0).first();
+  const kept = row && JSON.parse(row.answer);
+  const a = kept && kept.answer;
+  if (!a || !a.lens) return { mode: 'none', reason: 'nothing to expand' };
+  const done = await db.prepare('SELECT lens FROM answer_deep WHERE answer_id = ?').bind(Number(id)).first();
+  if (done) return { mode: 'bank', lens: JSON.parse(done.lens), lensLabel: LABEL_LENS, cost: 0 };
+  if (!(await canSpend(db, env, now))) return { mode: 'none', reason: "today's share of the answer budget is spent" };
+
+  let raw, cost;
+  try {
+    ({ raw, cost } = await post(env, { system: DEEP_SYSTEM, tools: [DEEP_TOOL], messages: [{ role: 'user', content: deepPrompt(row.question, a) }] }, fetcher));
+  } catch (err) {
+    console.error(err);
+    return { mode: 'none', reason: 'the answer service is unavailable' };
+  }
+  await spend(db, cost, now);
+  if (!raw || !String(raw.text || '').trim()) return { mode: 'none', reason: 'nothing came back', cost };
+  const { lens, problems, warnings } = await checkLens(raw, lookup, DEEP_WORDS);
+  if (problems.length) {
+    console.log(JSON.stringify({ expand_rejected: Number(id), problems }));
+    return { mode: 'none', reason: 'the longer version failed its checks', problems, cost };
+  }
+  await db.prepare('INSERT OR REPLACE INTO answer_deep (answer_id, created, lens, cost) VALUES (?, ?, ?, ?)')
+    .bind(Number(id), now.toISOString(), JSON.stringify(lens), cost).run();
+  return { mode: 'written', lens, lensLabel: LABEL_LENS, warnings, cost };
 }

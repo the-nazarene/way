@@ -6,7 +6,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { check, norm, canSpend, costOf, normQuestion, cosine, packFor, answer, outOfMoney, callModel } from '../src/answer.js';
+import { check, norm, canSpend, costOf, normQuestion, cosine, packFor, answer, outOfMoney, callModel, expand } from '../src/answer.js';
 import worker from '../src/index.js';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..', '..', '..');
@@ -183,6 +183,44 @@ test("the second key is used only when the first account can't pay", async () =>
   await assert.rejects(callModel({ ANTHROPIC_API_KEY: 'matt', ANTHROPIC_API_KEY_2: 'rex' }, 'q', [], fetcher), /529/);
   assert.deepEqual(used, ['matt']);                                  // busy is not broke: Rex's key untouched
   await assert.rejects(callModel({ ANTHROPIC_API_KEY: 'matt' }, 'q', [], async () => reply(400, broke)), /out of credit/);
+});
+
+test('expand: the longer lens section is checked, kept, and served free the second time', async () => {
+  const kept = { answer: { short_answer: 'Yes.', lens: { text: 'Mercy outranks ritual [L15].', verses: [{ ref: 'Matthew 23:23' }] } } };
+  const deep = new Map();
+  const db = {
+    batch: async () => [],
+    prepare: (sql) => ({
+      bind: (...args) => ({
+        first: async () => {
+          if (/FROM answers/.test(sql)) return args[0] === 7 ? { question: 'Do I have to tithe?', answer: JSON.stringify(kept) } : null;
+          if (/FROM answer_deep/.test(sql)) return deep.get(args[0]) || null;
+          return { usd: 0 };
+        },
+        run: async () => { if (/answer_deep/.test(sql)) deep.set(args[0], { lens: args[2] }); return {}; },
+      }),
+    }),
+  };
+  const long = 'Most Christians read the tithe as a standing duty [L9]. Jesus ranked the Law by its weightier matters [L15].\n\nSo the library reads giving through mercy first [L1].';
+  const reply = (input) => async () => ({ ok: true, status: 200, json: async () => ({ content: [{ type: 'tool_use', input }], usage: { input_tokens: 2000, output_tokens: 600 } }) });
+  const env = { TEXT: db, ANTHROPIC_API_KEY: 'k', ANSWER_MONTHLY_USD: '100' };
+
+  let res = await expand(env, 7, { lookup, fetcher: reply({ text: long, verses: [{ ref: 'Matthew 23:23' }] }) });
+  assert.equal(res.mode, 'written');
+  assert.match(res.lens.text, /\n\nSo the library/);
+  assert.match(res.lens.verses[0].text, /tithe of mint/);
+  assert.equal(res.lens.points.L15.length > 0, true);
+  res = await expand(env, 7, { lookup, fetcher: async () => { throw new Error('should not be called'); } });
+  assert.equal(res.mode, 'bank');
+  assert.equal(res.cost, 0);
+
+  res = await expand(env, 8, { lookup });
+  assert.equal(res.mode, 'none');
+  deep.clear();
+  res = await expand(env, 7, { lookup, fetcher: reply({ text: 'He said "tithe" [L15].' }) });
+  assert.equal(res.mode, 'none');
+  assert.ok(res.problems.some((p) => /quotation marks/.test(p)));
+  assert.equal(deep.size, 0);                                         // a failed version is never kept
 });
 
 test('the bank: question normalising and closeness', () => {

@@ -55,6 +55,8 @@ How an answer is made, and why it can't misquote:
 
 **The lens** (`src/lens.js`): the library's method and conclusions as numbered points (L1 to L22), read by the model before every answer. When the passages don't fully answer a question, the answer adds a tinted section, *The library's method applied, not a settled position*, reasoned from the model's own knowledge through the lens. Every sentence there names its lens point, it carries no quotation marks or verse numbers, and its verses are named by reference and pasted from the KJV, so the checks that hold everywhere else hold there too. Matt and Rex sign off on every change to the lens.
 
+**Expand** (`POST /answer/expand {"id": n}`, the button under a kept answer's lens section): the same section written out at 250 to 450 words, under the same checks (`checkLens`, 520-word ceiling). It costs about 4 cents the first time; it is kept in `answer_deep`, so every later reader gets it free. A struck answer can't be expanded, and a version that fails its checks is never kept (the button says so and the short section stays).
+
 **Comparing models:** `ANSWER_MODEL` picks the model (`claude-sonnet-5-5` by default, or `claude-opus-5-5`). Run one `wrangler dev --remote --var ANSWER_TRIAL:1 --var ANSWER_MODEL:…` per model on its own port; trial mode skips the bank, the log and the daily share, so nothing is kept. Then `node site/search/golden/trial.mjs out.json sonnet=http://localhost:8789 opus=http://localhost:8788` runs the 25 questions in `golden/trial.mjs` through each one (about $3 for both).
 
 ## The answers dashboard (Matt and Rex)

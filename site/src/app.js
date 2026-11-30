@@ -582,21 +582,48 @@
 
   // The tinted section: the question thought through the library's lens.
   // Each [L#] tag shows the lens point it applies when hovered or tapped.
-  function lensBlock(lens, label) {
+  // A kept answer (res.id) offers Expand, which swaps in the longer version
+  // from /answer/expand; the first reader to ask pays for it, the rest get it free.
+  function lensProse(d, lens) {
+    String(lens.text || '').split(/\n\s*\n/).forEach(function (para) {
+      var p = el('p', 'ans-prose');
+      para.split(/(\[L\d+\])/).forEach(function (part) {
+        var m = /^\[(L\d+)\]$/.exec(part);
+        var point = m && lens.points && lens.points[m[1]];
+        if (!point) { if (!m) p.appendChild(document.createTextNode(part)); return; }
+        var t = el('abbr', 'ans-lens-tag', m[1]);
+        t.title = point;
+        t.tabIndex = 0;
+        p.appendChild(t);
+      });
+      d.appendChild(p);
+    });
+    (lens.verses || []).forEach(function (w) { d.appendChild(quoted(w)); });
+  }
+
+  function lensBlock(lens, label, id) {
     var d = el('div', 'ans-lens');
     d.appendChild(el('p', 'ans-label', label || 'The library’s method applied, not a settled position.'));
-    var p = el('p', 'ans-prose');
-    String(lens.text || '').split(/(\[L\d+\])/).forEach(function (part) {
-      var m = /^\[(L\d+)\]$/.exec(part);
-      var point = m && lens.points && lens.points[m[1]];
-      if (!point) { if (!m) p.appendChild(document.createTextNode(part)); return; }
-      var t = el('abbr', 'ans-lens-tag', m[1]);
-      t.title = point;
-      t.tabIndex = 0;
-      p.appendChild(t);
+    var body = el('div');
+    lensProse(body, lens);
+    d.appendChild(body);
+    if (!id) return d;
+    var b = el('button', 'ans-expand', 'Expand this section ↓');
+    b.type = 'button';
+    b.addEventListener('click', function () {
+      b.disabled = true;
+      b.textContent = 'Writing the longer version…';
+      fetch(ANSWER_API + '/expand', { method: 'POST', headers: askToken ? { 'Content-Type': 'application/json', 'X-Ask-Token': askToken } : { 'Content-Type': 'application/json' }, body: JSON.stringify({ id: id }) })
+        .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+        .then(function (res) {
+          if (!res.lens) throw new Error(res.reason || 'none');
+          body.innerHTML = '';
+          lensProse(body, res.lens);
+          b.remove();
+        })
+        .catch(function () { b.textContent = 'No longer version this time'; });
     });
-    d.appendChild(p);
-    (lens.verses || []).forEach(function (w) { d.appendChild(quoted(w)); });
+    d.appendChild(b);
     return d;
   }
 
@@ -627,7 +654,7 @@
         bg.appendChild(el('p', 'ans-prose', a.background));
         box.appendChild(bg);
       }
-      if (a.lens) box.appendChild(lensBlock(a.lens, res.lensLabel));
+      if (a.lens) box.appendChild(lensBlock(a.lens, res.lensLabel, res.id));
       var ask = el('a', 'ans-ask', 'Ask for a card on this →');
       ask.href = 'https://github.com/the-nazarene/way/issues/new?title=' + encodeURIComponent('Card request: ' + q);
       box.appendChild(external(ask));
@@ -646,7 +673,7 @@
         box.appendChild(labelled('The other side:', a.against.note, ps));
       }
       if (a.not_settled) box.appendChild(labelled('Not settled:', a.not_settled, ps));
-      if (a.lens) box.appendChild(lensBlock(a.lens, res.lensLabel));
+      if (a.lens) box.appendChild(lensBlock(a.lens, res.lensLabel, res.id));
     }
     if (res.talks && res.talks.length) {
       var tp = el('p', 'ans-talks');

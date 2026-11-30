@@ -10,7 +10,7 @@
 // are merged by reciprocal rank fusion.
 
 import { findReferences, lookupVerses, stripReferences } from './kjv.js';
-import { answer } from './answer.js';
+import { answer, expand } from './answer.js';
 import { handleDashboard } from './dashboard.js';
 
 const MODEL = '@cf/baai/bge-m3';
@@ -305,7 +305,7 @@ function json(body, status, headers) {
 // to whoever holds ASK_TOKEN, and with neither the door doesn't exist. Its own
 // limit sits on top of the search limit, because each answer can cost money,
 // and the monthly budget caps the rest.
-async function handleAnswer(req, env, h) {
+async function handleAnswer(req, env, h, deep = false) {
   const open = env.ANSWERS_PUBLIC === '1' || (env.ASK_TOKEN && req.headers.get('X-Ask-Token') === env.ASK_TOKEN);
   if (!open) return json({ error: 'not found' }, 404, h);
   if (req.method !== 'POST') return json({ error: 'POST {"q": "your question"} to /answer' }, 405, { ...h, Allow: 'POST' });
@@ -317,6 +317,8 @@ async function handleAnswer(req, env, h) {
   let body;
   try { body = await req.json(); } catch { return json({ error: 'POST {"q": "your question"}' }, 400, h); }
   try {
+    // /answer/expand {id}: the longer lens section for a kept answer.
+    if (deep) return json(await expand(env, body && body.id), 200, { ...h, 'Cache-Control': 'no-store' });
     return json(await answer(env, body && body.q, { search }), 200, { ...h, 'Cache-Control': 'no-store' });
   } catch (err) {
     console.error(err);
@@ -340,6 +342,7 @@ export default {
     }
 
     if (url.pathname === '/answer') return handleAnswer(req, env, h);
+    if (url.pathname === '/answer/expand') return handleAnswer(req, env, h, true);
     if (url.pathname === '/dashboard' || url.pathname.startsWith('/dashboard/')) return handleDashboard(req, env, url);
 
     const isSearch = url.pathname === '/search' && req.method === 'GET';
