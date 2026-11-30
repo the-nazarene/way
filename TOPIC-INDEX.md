@@ -186,9 +186,10 @@ Mirror of the same page inside the research tree: `christianity/what-jesus-actua
 
 | If they claim / ask | Go to | What's there |
 |---|---|---|
-| "Is the Bible inerrant / infallible / without error?" | `questions/is-the-bible-inerrant.md` → `## Strongest Evidence` | the position + seven lines of evidence |
+| "Is the Bible inerrant / infallible / without error?" | `questions/is-the-bible-inerrant.md` → `## Strongest Evidence` | the position + eight lines of evidence |
 | How did Jesus himself read scripture? | same file → `### 1. Jesus ranked scripture, and in places overrode it` | Mark 10:5, Matthew 5:38-39, Matthew 22:40 |
 | "There are no contradictions in the Bible" | same file → `### 2. The canon disagrees with itself, and later writers corrected earlier ones` | Samuel/Chronicles census, Judas |
+| "The gospels were written by eyewitnesses and never changed" / Borg's pre- and post-Easter Jesus | `questions/is-the-bible-inerrant.md` → `### 4. The gospels grew, and you can watch it happen` | Mark 10:18 and Matthew 19:17, John, the resurrection accounts |
 | Abiathar (Mark 2:26) | same file → `### 3. Even Jesus's words, as recorded, carry a slip that Matthew and Luke quietly fixed` | 1 Samuel 21, Matthew and Luke drop the name |
 | "The scripture cannot be broken" / "one jot or one tittle" | same file → `## Questions People Raise` | the answer, keeping both verses |
 | "Inerrancy only applies to the originals" | same file → `## Questions People Raise` | the Chicago form, conceded and answered |

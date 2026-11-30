@@ -20,9 +20,13 @@
     "can I trust the Bible",
     "who decided what books are in the Bible",
     "Abiathar",
-    "is the Bible literally true"
+    "is the Bible literally true",
+    "did the gospels change over time",
+    "Marcus Borg",
+    "pre-Easter Jesus",
+    "why callest thou me good"
   ],
-  "finding": "The Bible is inspired, and it is not inerrant in the modern sense. It is a faithful witness and an uneven one: a library of books by many hands across a thousand years, faithful enough to trust and uneven enough to need discernment. The strongest reason to read it that way is Jesus himself. He ranked scripture, called one of Moses's laws a concession to hard hearts, and overrode others with \"but I say unto you.\" The canon disagrees with itself in places, later writers revised earlier ones, and copyists edited the text in places your own Bible footnotes. The belief that scripture's authors were free from error is old; its hardening into a test of orthodoxy covering every detail of history and science is modern. It matters because a flat book lets any verse outvote Jesus, and because a faith that needs a book with no errors ends the day a reader finds one. The library holds scripture high enough to read every word of it, including the seams.",
+  "finding": "The Bible is inspired, and it is not inerrant in the modern sense. It is a faithful witness and an uneven one: a library of books by many hands across a thousand years, faithful enough to trust and uneven enough to need discernment. The strongest reason to read it that way is Jesus himself. He ranked scripture, called one of Moses's laws a concession to hard hearts, and overrode others with \"but I say unto you.\" The canon disagrees with itself in places, later writers revised earlier ones, the gospels grew as each community's belief about Jesus grew, and copyists edited the text in places your own Bible footnotes. The belief that scripture's authors were free from error is old; its hardening into a test of orthodoxy covering every detail of history and science is modern. It matters because a flat book lets any verse outvote Jesus, and because a faith that needs a book with no errors ends the day a reader finds one. The library holds scripture high enough to read every word of it, including the seams.",
   "findingLinks": [
     {
       "words": "called one of Moses's laws a concession to hard hearts",
@@ -56,6 +60,12 @@
         "Mark 1:2",
         "Jerome, Letter 27, to Marcella"
       ]
+    },
+    {
+      "words": "the gospels grew as each community's belief about Jesus grew",
+      "sources": [
+        "Mark 10:18"
+      ]
     }
   ],
   "oneLiners": [
@@ -64,6 +74,7 @@
     "If your faith needs a book with no errors, one error ends it. Ours rests on the voice in the book.",
     "Samuel says the LORD moved David to take the census. Chronicles says Satan did. A later writer changed it, and both are in your Bible.",
     "Matthew and Luke both copied Mark's Abiathar story and both left the name out. The first readers noticed.",
+    "In Mark, Jesus says \"Why callest thou me good?\" Matthew, copying Mark, took the deflection out. The gospels grew, and you can watch it happen.",
     "Jerome called the Lord's words inspired and the manuscripts faulty, in the same sentence. So do we.",
     "The originals might be perfect. Nobody has them. The Bible you hold has seams, and its own footnotes point to them.",
     "We're not saying the Bible is less than inspired. We're saying it's more than a monolith."
@@ -73,6 +84,7 @@
     "Don't say the early church had no high view of scripture. Augustine believed the canonical authors were completely free from error. What's modern is the hardened form: every detail of history and science, as a test of orthodoxy.",
     "Don't call the hundreds of thousands of manuscript variants \"errors.\" Most are spelling, word order and slips, and both Ehrman and his conservative critics agree.",
     "Don't say 2 Timothy is certainly not by Paul. Say its authorship is disputed, and that it belongs in the Paul stack either way.",
+    "Don't quote Matthew 19:17's older reading from the KJV. The KJV prints the harmonized \"Why callest thou me good?\"; Matthew's softer wording is in the older manuscripts (critical text, not held).",
     "Don't present Mark 1:2's older reading (\"in Isaiah the prophet\") as visible in the KJV. The KJV has the scribe's correction; the older reading is from the critical Greek text, not held.",
     "Don't say inerrancy causes the rapture, eternal torment or penal substitution by itself. It removes the tool that would rank them."
   ],
@@ -137,6 +149,20 @@
       "ref": "1 Samuel 21:1",
       "phrase": "Ahimelech the priest",
       "note": "Whom David actually met at Nob."
+    },
+    {
+      "side": "for",
+      "tier": "red text · the earliest form",
+      "ref": "Mark 10:18",
+      "phrase": "Why callest thou me good",
+      "note": "Mark, the earliest gospel: Jesus turns away the compliment. In the oldest manuscripts of Matthew (19:16-17), the man no longer says \"good\" and Jesus asks why he is asking about what is good: Matthew softened a saying that sounded too low for his community's belief about Jesus. Later copyists harmonized Matthew back to Mark, which is what the KJV prints there (older reading: critical text, not held). The gospels grew, and you can watch it happen."
+    },
+    {
+      "side": "for",
+      "tier": "red text · the independent parallel",
+      "ref": "Luke 18:19",
+      "phrase": "Why callest thou me good",
+      "note": "Luke keeps Mark's wording. Mark and Luke agree; Matthew's older text is the one that moved, toward a higher view of Jesus."
     },
     {
       "side": "for",

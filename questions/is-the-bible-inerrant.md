@@ -35,14 +35,23 @@ Bart Ehrman tells how this verse ended his belief in inerrancy as a seminary stu
 
 Matthew has another: "Then was fulfilled that which was spoken by Jeremy the prophet... And they took the thirty pieces of silver" (Matthew 27:9, KJV). The thirty pieces of silver cast to the potter are Zechariah 11:13. The fair defence is that Matthew blends Zechariah with Jeremiah's potter and field passages and names the greater prophet; take that answer seriously. It is still a reading that has to be defended, not one the text gives you.
 
-### 4. The copies were edited, and the editing is printed in your Bible
+### 4. The gospels grew, and you can watch it happen
+> "Why callest thou me good? there is none good but one, that is, God." — Mark 10:18 (KJV)
+
+Mark is the earliest gospel, and here Jesus turns away a compliment. Matthew copied this story from Mark, and in the oldest manuscripts of Matthew the line is different: the man no longer calls Jesus good, and Jesus asks why he is asking about what is good. The deflection is gone. Matthew softened a saying that had come to sound too low for what his community believed about Jesus. Then a second layer: later copyists changed Matthew back to match Mark and Luke, and that harmonized text is what the KJV prints at Matthew 19:16-17. (The older reading of Matthew is from the critical Greek text, not held; Mark 10:18 and Luke 18:19 are.) The atonement card makes the same point about the same verse.
+
+That is not a copying slip. It is a gospel writer reshaping Jesus's words to fit a belief about Jesus, inside the text that inerrancy calls error-free. The pattern runs through the four gospels in order. Mark's Jesus is short-spoken, hides his identity and says no one is good but God; John's Jesus, a generation later, speaks in long first-person discourses about who he is (John card). Mark's earliest manuscripts end at an empty tomb; the later gospels add appearances that grow more physical and more detailed (resurrection card). Matthew adds "for the remission of sins" to Mark's cup saying (method card).
+
+The plainest way to say it: each gospel is a community's memory of Jesus, shaped by what that community had come to believe about him. Marcus Borg built his work on that distinction, between the Jesus remembered from before Easter and the Jesus proclaimed after it (*Meeting Jesus Again for the First Time*, 1994; not held). The library doesn't need Borg's framework to see it; the columns side by side are enough. What it gives the library is the reason the earliest layer weighs most: it is the one least shaped by what came after.
+
+### 5. The copies were edited, and the editing is printed in your Bible
 The method card lists the seams that textual scholars of every persuasion mark: the longer ending of Mark (16:9-20), the woman caught in adultery (John 7:53-8:11), the Trinitarian line in 1 John 5:7, the doxology at the end of the Lord's Prayer (Matthew 6:13b). Most modern Bibles bracket or footnote them.
 
 One small example shows a scribe fixing a problem in real time. The KJV reads "As it is written in the prophets, Behold, I send my messenger before thy face" (Mark 1:2, KJV). The oldest manuscripts, Sinaiticus and Vaticanus among them, read "in Isaiah the prophet," but the first line quoted is Malachi 3:1, not Isaiah. Later copyists changed "Isaiah" to "the prophets," and the KJV was translated from those later copies. **The King James text you hold contains the correction.** (The older reading is from the critical Greek text, not held; the KJV verse is.)
 
 Scripture saw this coming. "How do ye say, We are wise, and the law of the LORD is with us? Lo, certainly in vain made he it; the pen of the scribes is in vain" (Jeremiah 8:8, KJV). And "Add thou not unto his words, lest he reprove thee, and thou be found a liar" (Proverbs 30:6, KJV): a warning against adding to God's words only makes sense if people did.
 
-### 5. The ancients knew the copies were faulty, and said so while calling scripture inspired
+### 6. The ancients knew the copies were faulty, and said so while calling scripture inspired
 Jerome, translating the Latin Bible in the 380s, answered critics who accused him of correcting the gospels:
 
 > "I am not... so ignorant as to suppose that any of the Lord's words is either in need of correction or is not divinely inspired; but the Latin manuscripts of the Scriptures are proved to be faulty by the variations which all of them exhibit, and my object has been to restore them to the form of the Greek original." — Jerome, Letter 27, to Marcella (NPNF 2nd series vol. 6, Fremantle)
@@ -51,14 +60,14 @@ Both halves in one sentence: the Lord's words are inspired, and the manuscripts 
 
 The Jewish-Christian tradition went further. The Clementine Homilies, a second-century text claiming Peter's authority, teach that "the Scriptures have had joined to them many falsehoods against God" (Homilies 2.38, Smith, ANF vol. 8), and Peter adds, "If, therefore, some of the Scriptures are true and some false, with good reason said our Master, Be ye good money-changers" (2.51). The library does not adopt the Clementine conclusions wholesale; it notes that the earliest followers of James did not read scripture as a flat, error-free whole either.
 
-### 6. The canon itself is wider and less settled than the doctrine assumes
+### 7. The canon itself is wider and less settled than the doctrine assumes
 > "And Enoch also, the seventh from Adam, prophesied of these, saying, Behold, the Lord cometh with ten thousands of his saints, To execute judgment upon all..." — Jude 14-15 (KJV)
 
 Jude quotes 1 Enoch 1:9 as prophecy: "And behold! He cometh with ten thousands of His holy ones To execute judgement upon all" (1 Enoch 1:9, Charles 1917). 1 Enoch is scripture in the Ethiopian Orthodox canon and is outside the Protestant one. Protestant, Catholic, Orthodox and Ethiopian Bibles contain different books. A doctrine that every word of "the Bible" is without error has to decide first which Bible, and that decision was made by councils and churches over centuries, not by the text.
 
 Luke, for his part, tells you how his gospel was made: "many have taken in hand to set forth in order a declaration of those things," and "it seemed good to me also, having had perfect understanding of all things from the very first, to write unto thee in order" (Luke 1:1-3, KJV). That is a careful researcher working from earlier accounts. Luke claims diligence, not dictation.
 
-### 7. Why it matters: a flat book lets any verse outvote Jesus
+### 8. Why it matters: a flat book lets any verse outvote Jesus
 Read as a monolith, scripture has no way to rank its witnesses, so the loudest proof-text wins. That is how several doctrines on these cards were built: eternal torment from Revelation's imagery read over Jesus's Gehenna sayings (hell card); the rapture from 1 Thessalonians read into Jesus's parables of sorting (rapture card); penal substitution from Leviticus and Hebrews read over Jesus's forgiving on the spot (atonement card); Paul's gospel read as if it were Jesus's (Paul card). **Inerrancy doesn't create those doctrines on its own; many who hold them aren't inerrantists, and many inerrantists reject some of them.** What it does is take away the tool that would weigh them: the instruction, from Jesus himself, that some words carry the rest.
 
 And it makes faith brittle. If a book with no errors is the foundation, one error is a crack in the foundation, and Abiathar is in every Bible. Many people who leave the faith describe exactly that sequence. The library's answer is that faith was never meant to rest on a flawless book. It rests on the voice in the book, and that voice comes through the seams clearly enough to follow.
@@ -98,6 +107,7 @@ The library is doing the opposite: reading every word, including the ones that c
 - Don't say the early church had no high view of scripture. Augustine believed the canonical authors were completely free from error. What's modern is the hardened form: every detail of history and science, as a test of orthodoxy.
 - Don't call the hundreds of thousands of manuscript variants "errors." Most are spelling, word order and slips, and both Ehrman and his conservative critics agree on that.
 - Don't say 2 Timothy is certainly not by Paul. Say its authorship is disputed, and that it belongs in the Paul stack either way.
+- Don't quote Matthew 19:17's older reading from the KJV. The KJV prints the harmonized "Why callest thou me good?"; Matthew's softer wording is in the older manuscripts (critical text, not held).
 - Don't present Mark 1:2's older reading as visible in the KJV. The KJV has the scribe's correction; the older reading is from the critical Greek text, which isn't held.
 - Don't say inerrancy causes the rapture, eternal torment or penal substitution by itself. It removes the tool that would rank them.
 
@@ -108,6 +118,7 @@ The library is doing the opposite: reading every word, including the ones that c
 - If your faith needs a book with no errors, one error ends it. Ours rests on the voice in the book.
 - Samuel says the LORD moved David to take the census. Chronicles says Satan did. A later writer changed it, and both are in your Bible.
 - Matthew and Luke both copied Mark's Abiathar story and both left the name out. The first readers noticed.
+- In Mark, Jesus says "Why callest thou me good?" Matthew, copying Mark, took the deflection out. The gospels grew, and you can watch it happen.
 - Jerome called the Lord's words inspired and the manuscripts faulty, in the same sentence. So do we.
 - The originals might be perfect. Nobody has them. The Bible you hold has seams, and your Bible's own footnotes point to them.
 - We're not saying the Bible is less than inspired. We're saying it's more than a monolith.
