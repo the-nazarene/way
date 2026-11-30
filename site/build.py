@@ -171,7 +171,9 @@ def build_card(card, problems):
         elif "path" in src:
             s.update(resolve_repo(src, problems))
         else:
-            s.update({"status": "not-held", "statusText": "NOT YET HELD · public domain", "passages": []})
+            # A work whose edition says "copyrighted" can be cited but never held here.
+            free = "copyrighted" not in src.get("edition", "").lower()
+            s.update({"status": "not-held", "statusText": "NOT YET HELD · " + ("public domain" if free else "copyrighted"), "passages": []})
         out["sources"].append(s)
     # Words in the finding that open the sources behind them. Each link names
     # sources on this card (a scripture ref, or a file source's title); the build

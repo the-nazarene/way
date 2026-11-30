@@ -90,8 +90,8 @@
     "Don't say inerrancy causes the rapture, eternal torment or penal substitution by itself. It removes the tool that would rank them."
   ],
   "boardLabels": {
-    "for": "HOW JESUS READ SCRIPTURE · AND WHAT'S IN IT",
-    "against": "THE CASE FOR INERRANCY · READ THESE FIRST",
+    "for": "AGAINST INERRANCY · how Jesus read scripture, and what's in it",
+    "against": "FOR INERRANCY · READ THESE FIRST",
     "other": "THE WITNESSES · ancient readers who saw the seams"
   },
   "sources": [
@@ -107,7 +107,7 @@
       "tier": "red text · the parallel",
       "ref": "Matthew 19:8",
       "phrase": "from the beginning it was not so",
-      "note": "Matthew's version adds the contrast outright: Moses suffered it, \"but from the beginning it was not so.\""
+      "note": "Matthew's telling of Mark 10:5 makes the contrast explicit: Moses suffered divorce because of hard hearts, \"but from the beginning it was not so.\" A law in the Torah that Jesus says was not God's intent from the beginning."
     },
     {
       "side": "for",
@@ -128,14 +128,14 @@
       "tier": "the canon disagrees with itself",
       "ref": "2 Samuel 24:1",
       "phrase": "he moved David against them",
-      "note": "The LORD incites David to take the census."
+      "note": "Read this beside 1 Chronicles 21:1. Here it is the LORD who moves David to take the census. When the Chronicler retold the same story, he changed the actor to Satan: a later writer revising an earlier text because of what it said about God."
     },
     {
       "side": "for",
       "tier": "the canon disagrees with itself",
       "ref": "1 Chronicles 21:1",
       "phrase": "Satan stood up against Israel",
-      "note": "The Chronicler, rewriting Samuel, makes the inciter Satan. A later writer uncomfortable with an earlier text revised it for theological reasons. The same books give 700 chariots (2 Samuel 10:18) and 7,000 (1 Chronicles 19:18)."
+      "note": "The Chronicler, rewriting 2 Samuel 24:1, makes the inciter Satan instead of the LORD. A later writer uncomfortable with an earlier text revised it for theological reasons. The same two books also differ on David's Syrian battle: 700 chariots (2 Samuel 10:18) against 7,000 (1 Chronicles 19:18)."
     },
     {
       "side": "for",
@@ -149,7 +149,7 @@
       "tier": "the scripture Jesus cites",
       "ref": "1 Samuel 21:1",
       "phrase": "Ahimelech the priest",
-      "note": "Whom David actually met at Nob."
+      "note": "The story Jesus cites in Mark 2:26. The priest who met David at Nob is Ahimelech, not Abiathar, as Mark has it. Matthew and Luke, copying Mark, both drop the name."
     },
     {
       "side": "for",
@@ -178,14 +178,14 @@
       "tier": "the gospels disagree",
       "ref": "Matthew 27:5",
       "phrase": "went and hanged himself",
-      "note": "Judas returns the silver, hangs himself, and the priests buy the potter's field (27:7)."
+      "note": "Read this beside Acts 1:18. In Matthew, Judas throws the silver into the temple and hangs himself, and the priests buy the potter's field with it (27:7). In Acts, Judas buys the field himself and dies by falling headlong. Two accounts of the same death that agree on the core and not the details: what independent witnesses look like, and not what an error-free text looks like."
     },
     {
       "side": "for",
       "tier": "the gospels disagree",
       "ref": "Acts 1:18",
       "phrase": "falling headlong, he burst asunder",
-      "note": "Here Judas buys the field himself and dies by falling. Two accounts that agree on the core and not the details: what independent witnesses look like, and not what an error-free text looks like."
+      "note": "Read this beside Matthew 27:5-7. Here Judas buys the field himself and dies by falling, where Matthew has him hang himself and the priests buy the field. Harmonizations exist (the rope broke); the plain reading is two traditions."
     },
     {
       "side": "for",
@@ -255,7 +255,7 @@
       "tier": "the autographs answer · not held",
       "title": "The Chicago Statement on Biblical Inerrancy (1978)",
       "link": "https://library.dts.edu/Pages/TL/Special/ICBI_1.pdf",
-      "edition": "International Council on Biblical Inerrancy, 1978; not held",
+      "edition": "International Council on Biblical Inerrancy, 1978; copyrighted, freely reprinted; not held",
       "note": "The careful form: inerrancy belongs to the original manuscripts (Article X), in history and science as well as faith (Article XII). Coherent; concede it. But nobody has the originals, and Abiathar, the census and the two Judas accounts are in every manuscript, so they aren't copying errors."
     },
     {
