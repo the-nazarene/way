@@ -606,8 +606,12 @@ function deepPrompt(question, a) {
   const parts = [`Question: ${question}`, `Short answer: ${a.short_answer || ''}`];
   if (a.library_view) parts.push(`What the library finds: ${a.library_view}`);
   if (a.not_settled) parts.push(`Not settled: ${a.not_settled}`);
-  parts.push(`The short lens section, to expand: ${a.lens.text}`);
-  if (a.lens.verses && a.lens.verses.length) parts.push(`Its verses: ${a.lens.verses.map((v) => v.ref).join('; ')}`);
+  if (a.lens) {
+    parts.push(`The short lens section, to expand: ${a.lens.text}`);
+    if (a.lens.verses && a.lens.verses.length) parts.push(`Its verses: ${a.lens.verses.map((v) => v.ref).join('; ')}`);
+  } else {
+    parts.push('There is no short lens section: the passages answered the question. Write the section from the answer above: the reasoning behind the library\'s position, through its lens.');
+  }
   return `${parts.join('\n\n')}\n\nReply only by calling the expand tool.`;
 }
 
@@ -617,7 +621,7 @@ export async function expand(env, id, { lookup = lookupVerses, now = new Date(),
   const row = await db.prepare("SELECT question, answer FROM answers WHERE id = ? AND status != 'struck'").bind(Number(id) || 0).first();
   const kept = row && JSON.parse(row.answer);
   const a = kept && kept.answer;
-  if (!a || !a.lens) return { mode: 'none', reason: 'nothing to expand' };
+  if (!a || a.answerable === false && !a.lens) return { mode: 'none', reason: 'nothing to expand' };
   const done = await db.prepare('SELECT lens FROM answer_deep WHERE answer_id = ?').bind(Number(id)).first();
   if (done) return { mode: 'bank', lens: JSON.parse(done.lens), lensLabel: LABEL_LENS, cost: 0 };
   if (!(await canSpend(db, env, now))) return { mode: 'none', reason: "today's share of the answer budget is spent" };

@@ -221,6 +221,13 @@ test('expand: the longer lens section is checked, kept, and served free the seco
   assert.equal(res.mode, 'none');
   assert.ok(res.problems.some((p) => /quotation marks/.test(p)));
   assert.equal(deep.size, 0);                                         // a failed version is never kept
+
+  // An answer with no short lens section can still be taken deeper.
+  delete kept.answer.lens;
+  let asked;
+  res = await expand(env, 7, { lookup, fetcher: async (url, init) => { asked = init.body; return reply({ text: long })(); } });
+  assert.equal(res.mode, 'written');
+  assert.match(asked, /no short lens section/);
 });
 
 test('the bank: question normalising and closeness', () => {
