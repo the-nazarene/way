@@ -1,0 +1,328 @@
+{
+  "slug": "is-the-bible-inerrant",
+  "call": "Q 220.13",
+  "drawer": "THE BIBLE ITSELF",
+  "question": "Is the Bible inerrant?",
+  "subtitle": "",
+  "card": "questions/is-the-bible-inerrant.md",
+  "aliases": [
+    "is the Bible without error",
+    "biblical inerrancy",
+    "is the Bible infallible",
+    "is the Bible the word of God",
+    "are there contradictions in the Bible",
+    "is every word of the Bible true",
+    "Chicago Statement",
+    "original autographs",
+    "2 Timothy 3:16",
+    "all scripture is inspired",
+    "the scripture cannot be broken",
+    "can I trust the Bible",
+    "who decided what books are in the Bible",
+    "Abiathar",
+    "is the Bible literally true",
+    "did the gospels change over time",
+    "Marcus Borg",
+    "pre-Easter Jesus",
+    "why callest thou me good"
+  ],
+  "finding": "The Bible is inspired, and it is not inerrant in the modern sense. It is a faithful witness and an uneven one: a library of books by many hands across a thousand years, faithful enough to trust and uneven enough to need discernment. The strongest reason to read it that way is Jesus himself. He ranked scripture, called one of Moses's laws a concession to hard hearts, and overrode others with \"but I say unto you.\" The canon disagrees with itself in places, later writers revised earlier ones, the gospels grew as each community's belief about Jesus grew, and copyists edited the text in places your own Bible footnotes. The belief that scripture's authors were free from error is old; its hardening into a test of orthodoxy covering every detail of history and science is modern. It matters because a flat book lets any verse outvote Jesus, and because a faith that needs a book with no errors ends the day a reader finds one. The library holds scripture high enough to read every word of it, including the seams.",
+  "findingLinks": [
+    {
+      "words": "called one of Moses's laws a concession to hard hearts",
+      "sources": [
+        "Mark 10:5",
+        "Matthew 19:8"
+      ]
+    },
+    {
+      "words": "overrode others with \"but I say unto you.\"",
+      "sources": [
+        "Matthew 5:38-39"
+      ]
+    },
+    {
+      "words": "He ranked scripture",
+      "sources": [
+        "Matthew 22:40"
+      ]
+    },
+    {
+      "words": "later writers revised earlier ones",
+      "sources": [
+        "2 Samuel 24:1",
+        "1 Chronicles 21:1"
+      ]
+    },
+    {
+      "words": "copyists edited the text",
+      "sources": [
+        "Mark 1:2",
+        "Jerome, Letter 27, to Marcella"
+      ]
+    },
+    {
+      "words": "the gospels grew as each community's belief about Jesus grew",
+      "sources": [
+        "Mark 10:18"
+      ]
+    }
+  ],
+  "oneLiners": [
+    "Jesus said Moses wrote a law \"for the hardness of your heart.\" He didn't read scripture as flat, so we don't either.",
+    "\"On these two commandments hang all the law and the prophets.\" That's a ranking, in his own mouth.",
+    "If your faith needs a book with no errors, one error ends it. Ours rests on the voice in the book.",
+    "Samuel says the LORD moved David to take the census. Chronicles says Satan did. A later writer changed it, and both are in your Bible.",
+    "Matthew and Luke both copied Mark's Abiathar story and both left the name out. The first readers noticed.",
+    "In Mark, Jesus says \"Why callest thou me good?\" Matthew, copying Mark, took the deflection out. The gospels grew, and you can watch it happen.",
+    "Jerome called the Lord's words inspired and the manuscripts faulty, in the same sentence. So do we.",
+    "The originals might be perfect. Nobody has them. The Bible you hold has seams, and its own footnotes point to them.",
+    "We're not saying the Bible is less than inspired. We're saying it's more than a monolith."
+  ],
+  "doNotSay": [
+    "Don't say the Bible is \"corrupted\" or \"full of errors.\" It was edited in specific, nameable places, and most of it is well preserved.",
+    "Don't say the early church had no high view of scripture. Augustine believed the canonical authors were completely free from error. What's modern is the hardened form: every detail of history and science, as a test of orthodoxy.",
+    "Don't call the hundreds of thousands of manuscript variants \"errors.\" Most are spelling, word order and slips, and both Ehrman and his conservative critics agree.",
+    "Don't say 2 Timothy is certainly not by Paul. Say its authorship is disputed, and that it belongs in the Paul stack either way.",
+    "Don't quote Matthew 19:17's older reading from the KJV. The KJV prints the harmonized \"Why callest thou me good?\"; Matthew's softer wording is in the older manuscripts (critical text, not held).",
+    "Don't present Mark 1:2's older reading (\"in Isaiah the prophet\") as visible in the KJV. The KJV has the scribe's correction; the older reading is from the critical Greek text, not held.",
+    "Don't say inerrancy causes the rapture, eternal torment or penal substitution by itself. It removes the tool that would rank them."
+  ],
+  "boardLabels": {
+    "for": "HOW JESUS READ SCRIPTURE · AND WHAT'S IN IT",
+    "against": "THE CASE FOR INERRANCY · READ THESE FIRST",
+    "other": "THE WITNESSES · ancient readers who saw the seams"
+  },
+  "sources": [
+    {
+      "side": "for",
+      "tier": "red text",
+      "ref": "Mark 10:5",
+      "phrase": "hardness of your heart he wrote you this precept",
+      "note": "Asked about divorce, Jesus says Moses wrote the permission because of hardness of heart: a text in the Torah is, in his words, a concession, not God's will from the beginning. An inerrantist reading has to say Jesus called part of inerrant scripture a concession to sin."
+    },
+    {
+      "side": "for",
+      "tier": "red text · the parallel",
+      "ref": "Matthew 19:8",
+      "phrase": "from the beginning it was not so",
+      "note": "Matthew's version adds the contrast outright: Moses suffered it, \"but from the beginning it was not so.\""
+    },
+    {
+      "side": "for",
+      "tier": "red text",
+      "ref": "Matthew 5:38-39",
+      "phrase": "But I say unto you",
+      "note": "\"An eye for an eye\" is Exodus 21:24, word for word. Jesus quotes it and sets his own teaching against it. The same sermon does it with oaths (5:34 against Numbers 30:2). Ranking and overriding, inside a sermon that also keeps every jot and tittle (5:18)."
+    },
+    {
+      "side": "for",
+      "tier": "red text",
+      "ref": "Matthew 22:40",
+      "phrase": "hang all the law and the prophets",
+      "note": "The ranking principle in one sentence: some commandments hold the others up. The opposite of a flat book where every line weighs the same."
+    },
+    {
+      "side": "for",
+      "tier": "the canon disagrees with itself",
+      "ref": "2 Samuel 24:1",
+      "phrase": "he moved David against them",
+      "note": "The LORD incites David to take the census."
+    },
+    {
+      "side": "for",
+      "tier": "the canon disagrees with itself",
+      "ref": "1 Chronicles 21:1",
+      "phrase": "Satan stood up against Israel",
+      "note": "The Chronicler, rewriting Samuel, makes the inciter Satan. A later writer uncomfortable with an earlier text revised it for theological reasons. The same books give 700 chariots (2 Samuel 10:18) and 7,000 (1 Chronicles 19:18)."
+    },
+    {
+      "side": "for",
+      "tier": "red text · a slip the first readers fixed",
+      "ref": "Mark 2:26",
+      "phrase": "in the days of Abiathar the high priest",
+      "note": "The priest in 1 Samuel 21:1 is Ahimelech, Abiathar's father. Matthew (12:4) and Luke (6:4) copy this story from Mark and both drop the name. The verse that ended Bart Ehrman's belief in inerrancy (Misquoting Jesus, 2005; not held)."
+    },
+    {
+      "side": "for",
+      "tier": "the scripture Jesus cites",
+      "ref": "1 Samuel 21:1",
+      "phrase": "Ahimelech the priest",
+      "note": "Whom David actually met at Nob."
+    },
+    {
+      "side": "for",
+      "tier": "red text · the earliest form",
+      "ref": "Mark 10:18",
+      "phrase": "Why callest thou me good",
+      "note": "Mark, the earliest gospel: Jesus turns away the compliment. In the oldest manuscripts of Matthew (19:16-17), the man no longer says \"good\" and Jesus asks why he is asking about what is good: Matthew softened a saying that sounded too low for his community's belief about Jesus. Later copyists harmonized Matthew back to Mark, which is what the KJV prints there (older reading: critical text, not held). The gospels grew, and you can watch it happen."
+    },
+    {
+      "side": "for",
+      "tier": "red text · the independent parallel",
+      "ref": "Luke 18:19",
+      "phrase": "Why callest thou me good",
+      "note": "Luke keeps Mark's wording. Mark and Luke agree; Matthew's older text is the one that moved, toward a higher view of Jesus."
+    },
+    {
+      "side": "for",
+      "tier": "the gospels disagree",
+      "ref": "Matthew 27:5",
+      "phrase": "went and hanged himself",
+      "note": "Judas returns the silver, hangs himself, and the priests buy the potter's field (27:7)."
+    },
+    {
+      "side": "for",
+      "tier": "the gospels disagree",
+      "ref": "Acts 1:18",
+      "phrase": "falling headlong, he burst asunder",
+      "note": "Here Judas buys the field himself and dies by falling. Two accounts that agree on the core and not the details: what independent witnesses look like, and not what an error-free text looks like."
+    },
+    {
+      "side": "for",
+      "tier": "a scribe's fix, printed in the KJV",
+      "ref": "Mark 1:2",
+      "phrase": "As it is written in the prophets",
+      "note": "The oldest manuscripts read \"in Isaiah the prophet,\" but the first line quoted is Malachi 3:1. Later copyists changed it to \"the prophets,\" and the KJV was translated from those copies. The older reading is in the critical Greek text (not held); the KJV verse you hold carries the correction."
+    },
+    {
+      "side": "for",
+      "tier": "prophets · from inside the canon",
+      "ref": "Jeremiah 8:8",
+      "phrase": "the pen of the scribes is in vain",
+      "note": "A canonical prophet accusing the scribal class over the written law. The Hebrew is debated; what it shows beyond dispute is that scripture itself anticipated scribes handling the text badly."
+    },
+    {
+      "side": "for",
+      "tier": "the canon is wider than one Bible",
+      "ref": "Jude 1:14-15",
+      "phrase": "the seventh from Adam, prophesied",
+      "note": "Jude quotes 1 Enoch 1:9 as prophecy. 1 Enoch is scripture in the Ethiopian canon and outside the Protestant one. A doctrine that every word of \"the Bible\" is inerrant must first decide which Bible."
+    },
+    {
+      "side": "for",
+      "tier": "how a gospel was made",
+      "ref": "Luke 1:1-3",
+      "phrase": "many have taken in hand",
+      "note": "Luke works from earlier accounts and claims diligence: a careful researcher, not dictation."
+    },
+    {
+      "side": "against",
+      "tier": "red text · the strongest verse",
+      "ref": "John 10:35",
+      "phrase": "the scripture cannot be broken",
+      "note": "Jesus's strongest word for scripture. It comes in an argument about the word \"gods\" in Psalm 82, where he insists the word stands. The library agrees scripture must be taken seriously; the same Jesus ranked it and called part of it a concession. Read with the John card's caution about John's long discourses."
+    },
+    {
+      "side": "against",
+      "tier": "red text · Q · costs us",
+      "ref": "Matthew 5:18",
+      "phrase": "one jot or one tittle",
+      "note": "In Q (Luke 16:17 too). We keep it, and build the Torah card on it. Jesus held the Law permanent and ranked it in the same sermon; this verse is about the Law's permanence, not about every line of every book weighing the same."
+    },
+    {
+      "side": "against",
+      "tier": "Paul's stack · the proof-text",
+      "ref": "2 Timothy 3:16",
+      "phrase": "given by inspiration of God",
+      "note": "The library agrees scripture is inspired. The verse says God-breathed and profitable; it does not say error-free. Its \"scripture\" is what Timothy knew \"from a child\" (3:15), the Jewish scriptures. Pauline authorship of the Pastorals is disputed; it belongs in the Paul stack either way."
+    },
+    {
+      "side": "against",
+      "tier": "the Psalms",
+      "ref": "Psalm 12:6",
+      "phrase": "pure words",
+      "note": "God's words are pure. Agreed. The question is which words in our copies are his, which is what Jeremiah 8:8 and Proverbs 30:6 assume someone has to ask."
+    },
+    {
+      "side": "against",
+      "tier": "wisdom · cuts both ways",
+      "ref": "Proverbs 30:5-6",
+      "phrase": "Add thou not unto his words",
+      "note": "\"Every word of God is pure\" and, in the next breath, a warning against adding to his words. A warning against adding only makes sense if people did."
+    },
+    {
+      "side": "against",
+      "tier": "the autographs answer · not held",
+      "title": "The Chicago Statement on Biblical Inerrancy (1978)",
+      "link": "https://library.dts.edu/Pages/TL/Special/ICBI_1.pdf",
+      "edition": "International Council on Biblical Inerrancy, 1978; not held",
+      "note": "The careful form: inerrancy belongs to the original manuscripts (Article X), in history and science as well as faith (Article XII). Coherent; concede it. But nobody has the originals, and Abiathar, the census and the two Judas accounts are in every manuscript, so they aren't copying errors."
+    },
+    {
+      "side": "other",
+      "tier": "Jerome · both halves in one sentence",
+      "title": "Jerome, Letter 27, to Marcella",
+      "path": "christianity/Incoming/jerome-letters-full-text.md",
+      "phrase": "the Latin manuscripts of the Scriptures are proved to be faulty",
+      "edition": "W. H. Fremantle, NPNF 2nd series vol. 6 (1893), public domain",
+      "note": "The Vulgate's translator: the Lord's words need no correction and are divinely inspired, and the Latin manuscripts are faulty, which is why he corrected them against the Greek. The library's position, sixteen centuries early."
+    },
+    {
+      "side": "other",
+      "tier": "Clementine Homilies · the Jewish-Christian reading",
+      "title": "Homilies 2.38, corruption of the law",
+      "path": "christianity/Incoming/clementine-homilies-full-text.md",
+      "phrase": "many falsehoods against God",
+      "edition": "Thomas Smith, ANF vol. 8 (1886), public domain",
+      "note": "A second-century text claiming Peter's authority: falsehoods were joined to the scriptures. The library doesn't adopt the Clementine conclusions wholesale; it notes that the earliest followers of James didn't read scripture as a flat, error-free whole."
+    },
+    {
+      "side": "other",
+      "tier": "Clementine Homilies",
+      "title": "Homilies 2.51, weigh in the balance",
+      "path": "christianity/Incoming/clementine-homilies-full-text.md",
+      "phrase": "Be ye good money-changers",
+      "edition": "Thomas Smith, ANF vol. 8 (1886), public domain",
+      "note": "Peter: some scriptures are true and some false, so the Master said, be good money-changers. A test, not a flat acceptance."
+    },
+    {
+      "side": "other",
+      "tier": "1 Enoch · the book Jude quotes",
+      "title": "1 Enoch 1:9",
+      "path": "christianity/Incoming/book-of-enoch-charles-1917-full-text.md",
+      "phrase": "To execute judgement upon all",
+      "edition": "R. H. Charles, The Book of Enoch (SPCK, 1917), public domain (US)",
+      "note": "The line Jude 14-15 quotes as prophecy. Scripture in the Ethiopian Orthodox canon."
+    },
+    {
+      "side": "other",
+      "tier": "Augustine · the old high view · not held",
+      "title": "Augustine, Letter 82, to Jerome",
+      "link": "https://www.newadvent.org/fathers/1102082.htm",
+      "edition": "NPNF 1st series vol. 1; not held",
+      "note": "Augustine says he believes the authors of the canonical books were completely free from error, and puts any apparent error down to a faulty manuscript, a translator, or his own misunderstanding. The original-manuscripts view in early form: concede it. What is modern is the hardened form (Warfield and Hodge, 1881; Chicago, 1978), and the library's reason for disagreeing is how Jesus read scripture."
+    }
+  ],
+  "goDeeper": [
+    {
+      "title": "The criterion, run both ways; what the library holds about scripture; the seams in the manuscripts",
+      "path": "questions/method-and-criteria.md"
+    },
+    {
+      "title": "Why John 10:35 and the long discourses are weighed as they are",
+      "path": "questions/how-we-read-john.md"
+    },
+    {
+      "title": "One verse's editing traced through four layers (Matthew 26:28)",
+      "path": "christianity/matt-26-28-textual-layers.md"
+    },
+    {
+      "title": "\"And fasting\": an edit in the manuscripts (Mark 9:29, Matthew 17:21)",
+      "path": "christianity/fasting-removed-from-bible.md"
+    },
+    {
+      "title": "The Ethiopian canon, with 1 Enoch and Jubilees",
+      "path": "christianity/ethiopian-bible/00-overview.md"
+    },
+    {
+      "title": "Jerome's letters, primary source: Letter 27",
+      "path": "christianity/Incoming/jerome-letters-full-text.md"
+    }
+  ],
+  "next": [
+    "method-and-criteria",
+    "jesus-and-the-torah",
+    "how-we-read-john"
+  ]
+}
