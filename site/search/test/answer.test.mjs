@@ -6,7 +6,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { check, norm, canSpend, costOf, normQuestion, cosine, packFor, answer, outOfMoney, callModel, expand } from '../src/answer.js';
+import { check, norm, canSpend, costOf, normQuestion, cosine, packFor, casePassages, answer, outOfMoney, callModel, expand } from '../src/answer.js';
 import worker from '../src/index.js';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..', '..', '..');
@@ -241,6 +241,21 @@ test('the pack: talks never go to the model, and repeat talks show once', () => 
   assert.deepEqual(p.map((x) => x.kind), ['card', 'card', 'source', 'source', 'research']);
   assert.deepEqual(p.map((x) => x.n), [1, 2, 3, 4, 5]);
   assert.deepEqual(talks.map((t) => t.title), ['Ep 1', 'Ep 2']);
+});
+
+test("the card's case file: held texts only, supporting and witness pins first", () => {
+  const pin = (side, path, status = 'held') => ({ side, tier: side, title: path, path, phrase: 'p', status, snippet: `\u2026text of ${path}\u2026` });
+  const got = casePassages([
+    pin('against', 'christianity/Incoming/a.md'),
+    pin('other', 'christianity/the-nazarenes.md'),
+    pin('other', 'christianity/Incoming/w.md'),
+    pin('for', 'gnosticism/thomas.md'),
+    pin('for', 'christianity/Incoming/x.md', 'not held'),
+    { side: 'for', ref: 'Matthew 9:13' },
+  ]);
+  assert.deepEqual(got.map((p) => p.file), ['gnosticism/thomas.md', 'christianity/Incoming/w.md', 'christianity/Incoming/a.md']);
+  assert.equal(got[0].text, 'text of gnosticism/thomas.md');
+  assert.ok(got.every((p) => p.kind === 'source' && p.header.startsWith('case file')));
 });
 
 test('/answer does not exist without the token', async () => {
