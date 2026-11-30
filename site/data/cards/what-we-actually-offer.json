@@ -22,10 +22,32 @@
   ],
   "finding": "Everything, and it arrives faster than the transaction model allows. Jesus forgave people on the spot, repeatedly, before any restitution, without an altar, without a priest, and without a drop of blood, and he did it for the worst-positioned people in his society. Our position has never been that you earn God's welcome by accumulating good deeds. It is that the welcome is free and the life that follows is real. Repentance is metanoia, a turn, and it is available in a second to anyone still breathing. A man dying on a cross beside him cleared the threshold with nothing left to give. What we do not offer is a mechanism that makes the turning optional. The father runs the whole distance, and the son still gets up and walks home.",
   "findingLinks": [
-    {"words": "Jesus forgave people on the spot", "sources": ["Mark 2:5", "Luke 18:13-14"]},
-    {"words": "the worst-positioned people in his society", "sources": ["Luke 19:5-9", "Luke 18:13-14"]},
-    {"words": "A man dying on a cross beside him", "sources": ["Luke 23:43"]},
-    {"words": "The father runs the whole distance", "sources": ["Luke 15:20"]}
+    {
+      "words": "Jesus forgave people on the spot",
+      "sources": [
+        "Mark 2:5",
+        "Luke 18:13-14"
+      ]
+    },
+    {
+      "words": "the worst-positioned people in his society",
+      "sources": [
+        "Luke 19:5-9",
+        "Luke 18:13-14"
+      ]
+    },
+    {
+      "words": "A man dying on a cross beside him",
+      "sources": [
+        "Luke 23:43"
+      ]
+    },
+    {
+      "words": "The father runs the whole distance",
+      "sources": [
+        "Luke 15:20"
+      ]
+    }
   ],
   "oneLiners": [
     "\"What do you offer the man who failed?\" The same thing Jesus offered the man dying next to him. Everything, immediately, for nothing.",
@@ -39,42 +61,134 @@
     "Don't run the calculation at a funeral. Asked for the headcount, Jesus declined and told the asker to mind his own door (Luke 13:23-24).",
     "Don't read \"be perfect\" as flawless. Teleios means complete; the context (Matthew 5:43-48) is loving without excluding anyone, the way the sun doesn't."
   ],
-  "boardLabels": {"for": "WHAT HE DID", "against": "THE HARD QUESTIONS", "other": "THE OTHER STACK"},
+  "boardLabels": {
+    "for": "EVERYTHING, FOR NOTHING · what Jesus offered people who failed",
+    "against": "THE HARD QUESTIONS · READ THESE FIRST",
+    "other": "THE OTHER STACK"
+  },
   "sources": [
-    {"side": "for", "tier": "red text", "ref": "Luke 23:43", "phrase": "shalt thou be with me in paradise",
-     "note": "A condemned man, hours to live, no works possible, no creed, no sacrifice, no baptism. One sentence, and a promise with \"today\" in it. The floor of our position: whatever the threshold is, he cleared it with nails through his hands."},
-    {"side": "for", "tier": "red text", "ref": "Luke 15:20", "phrase": "when he was yet a great way off",
-     "note": "The father sees him far off, runs, and the embrace lands before the prepared speech. No ledger, no penalty, no third party absorbing the debt. The father simply eats the loss."},
-    {"side": "for", "tier": "red text", "ref": "Luke 18:13-14", "phrase": "God be merciful to me a sinner",
-     "note": "Seven words, and Jesus uses the justification word, dedikaiōmenos, of the collaborator with nothing to show. Not of the man with the compliance record, who is in the story specifically because he had one."},
-    {"side": "for", "tier": "red text", "ref": "Mark 2:5", "phrase": "thy sins be forgiven thee",
-     "note": "Direct forgiveness, no altar, no priest, before Golgotha. Also Luke 7:48. If blood were the mechanism these scenes are impossible. The cross did not open a door Mark 2 shows already open."},
-    {"side": "for", "tier": "red text", "ref": "Luke 19:5-9", "phrase": "This day is salvation come to this house",
-     "note": "Jesus invites himself to dinner first. Zacchaeus's restitution is his response, not his admission fee. Welcome, then transformation, then the verdict: our entire soteriology acted out in nine verses."},
-    {"side": "for", "tier": "red text", "ref": "Matthew 18:33", "phrase": "Shouldest not thou also have had compassion",
-     "note": "Forgiveness is received by participating in it (also Matthew 6:14). Forgiving someone is a thing you can do today, from anywhere, owning nothing. The servant is condemned for refusing to pass on what he had already been given free (18:27)."},
-    {"side": "for", "tier": "red text", "ref": "Matthew 25:37", "phrase": "when saw we thee an hungred",
-     "note": "Both groups ask the same stunned question; neither had a tally. The currency is food, water, a coat, a visit: the smallest denominations of mercy. Nobody is priced out."},
-    {"side": "for", "tier": "early church", "title": "Didache 6:2", "path": "christianity/Incoming/didache-full-text.md", "phrase": "then do what you can", "edition": "Richardson (1953)",
-     "note": "The oldest surviving pastoral instruction in Christianity. Not \"meet the standard.\" \"If you cannot bear the Lord's full yoke, then do what you can.\""},
-    {"side": "for", "tier": "red text", "ref": "Mark 12:43-44", "phrase": "this poor widow hath cast more in",
-     "note": "Two coins outscored the large gifts. The measure is proportional, not absolute. A sick person is not a disqualified person; they are usually the one Jesus is standing next to in the story."},
-    {"side": "against", "tier": "red text", "ref": "Matthew 5:48", "phrase": "Be ye therefore perfect",
-     "note": "\"An impossible standard, which is exactly why you need substitution.\" Take it seriously. Teleios means complete, brought to its intended end, and the context is loving enemies because the sun rises on the evil and the good. A horizon, not a bar. The earliest Christians read it and immediately added: if you cannot, do what you can."},
-    {"side": "against", "tier": "red text · textual status flagged", "ref": "John 8:11", "phrase": "Neither do I condemn thee",
-     "note": "Say the textual status out loud before someone else does: John 7:53-8:11 is absent from the earliest manuscripts and floats between locations in later ones. We cite it as early, treasured tradition, not bedrock. Luke 23:43 and 15:20 are not in doubt by anyone."},
-    {"side": "against", "tier": "red text", "ref": "John 14:12", "phrase": "the works that I do shall he do also",
-     "note": "\"Then what is Jesus to you? You've emptied him out.\" The opposite: a mechanism is a smaller thing than what he is. He shows what a human fully aligned with God looks like under maximum pressure, and says that was the point. Theosis: \"partakers of the divine nature\" (2 Peter 1:4), \"that they all may be one\" (John 17:21). Not a payment we bank; a pattern we join."},
-    {"side": "against", "tier": "red text", "ref": "Luke 13:23-24", "phrase": "are there few that be saved",
-     "note": "\"What do you say at a funeral?\" We say the person is held, that God \"is not the God of the dead, but of the living\" (Mark 12:27), and that the measure was mercy. We don't run the calculation; asked for the headcount, Jesus declined and told the asker to mind his own door."}
+    {
+      "side": "for",
+      "tier": "red text · the man on the next cross",
+      "ref": "Luke 23:43",
+      "phrase": "shalt thou be with me in paradise",
+      "note": "A condemned man says, \"Lord, remember me when thou comest into thy kingdom\" (23:42), and Jesus answers: \"Verily I say unto thee, To day shalt thou be with me in paradise.\" He has hours to live. No works are possible, and there is no creed, no sacrifice, no baptism, no restitution. Why it's here: it's the floor of the library's position. Whatever the threshold is, that man cleared it with nails through his hands, so this view can't mean you earn God's welcome by performing."
+    },
+    {
+      "side": "for",
+      "tier": "red text · the father runs first",
+      "ref": "Luke 15:20",
+      "phrase": "when he was yet a great way off",
+      "note": "The prodigal son comes home: \"when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him.\" The son starts his speech, \"Father, I have sinned\" (15:21), and the father cuts in with orders for the best robe and a ring (15:22). No ledger, no penalty, no third party absorbing the debt. Why it's here: in the most famous forgiveness story Jesus told, the father simply eats the loss. Nobody pays so the son can be received."
+    },
+    {
+      "side": "for",
+      "tier": "red text · the tax collector goes home justified",
+      "ref": "Luke 18:13-14",
+      "phrase": "God be merciful to me a sinner",
+      "note": "The tax collector (the KJV says publican) stands far off and prays, \"God be merciful to me a sinner,\" and Jesus says, \"this man went down to his house justified rather than the other.\" The other man is the Pharisee, who thanked God \"that I am not as other men are\" (18:11). Jesus uses the justification word, dedikaiōmenos, of the collaborator with nothing to show, not of the man with the compliance record, who is in the story because he had one. Why it's here: seven words from a man with nothing to show, and Jesus calls him justified. That's Jesus's word, not ours."
+    },
+    {
+      "side": "for",
+      "tier": "red text · forgiven before the cross",
+      "ref": "Mark 2:5",
+      "phrase": "thy sins be forgiven thee",
+      "note": "Jesus to a paralyzed man: \"Son, thy sins be forgiven thee.\" And to a woman in Luke 7:48: \"Thy sins are forgiven.\" Both before Golgotha, with no altar, no priest, no Temple and no waiting period. Why it's here: if blood were the mechanism, these scenes would be impossible. Forgiveness was always God's to give, and the cross did not open a door Mark 2 shows already open."
+    },
+    {
+      "side": "for",
+      "tier": "red text · welcome first, then change",
+      "ref": "Luke 19:5-9",
+      "phrase": "This day is salvation come to this house",
+      "note": "Jesus calls Zacchaeus down from the tree: \"for to day I must abide at thy house\" (19:5). Then Zacchaeus says, \"the half of my goods I give to the poor,\" and promises to restore fourfold anything he took by false accusation (19:8). Then Jesus says, \"This day is salvation come to this house\" (19:9). Why it's here: the order. Jesus invites himself to dinner first; the restitution is Zacchaeus's response, not his admission fee. Welcome, then transformation, then the verdict: the library's whole view of salvation in nine verses."
+    },
+    {
+      "side": "for",
+      "tier": "red text · forgiveness you pass on",
+      "ref": "Matthew 18:33",
+      "phrase": "Shouldest not thou also have had compassion",
+      "note": "In the parable, the king forgives a servant's whole debt first: he \"forgave him the debt\" (18:27). The servant then refuses to forgive a fellow servant, and the king says: \"Shouldest not thou also have had compassion on thy fellowservant, even as I had pity on thee?\" Matthew 6:14 says it plainly: \"if ye forgive men their trespasses, your heavenly Father will also forgive you.\" Why it's here: forgiveness is received by taking part in it, and forgiving someone is a thing you can do today, from anywhere, owning nothing. The servant isn't condemned for missing a quota; he's condemned for refusing to pass on what he'd been given free."
+    },
+    {
+      "side": "for",
+      "tier": "red text · nobody kept score",
+      "ref": "Matthew 25:37",
+      "phrase": "when saw we thee an hungred",
+      "note": "At the judgment, the righteous ask, \"Lord, when saw we thee an hungred, and fed thee?\" The others ask the same stunned question (25:44). Neither group had a tally. What counted was food, drink, a welcome, clothes, a visit to the sick or the prisoner (25:35-36). Why it's here: the currency is the smallest denominations of mercy. Jesus set it low enough that nobody is priced out, and nobody was keeping score."
+    },
+    {
+      "side": "for",
+      "tier": "early church · the first pastoral word",
+      "title": "Didache 6:2",
+      "path": "christianity/Incoming/didache-full-text.md",
+      "phrase": "then do what you can",
+      "edition": "Richardson (1953)",
+      "note": "The Didache, the oldest Christian church manual we have: \"If you can bear the Lord's full yoke, you will be perfect. But if you cannot, then do what you can.\" Why it's here: the oldest surviving pastoral instruction in Christianity doesn't say meet the standard. It says do what you can, which is the answer for the dying, the sick, the imprisoned and the exhausted."
+    },
+    {
+      "side": "for",
+      "tier": "red text · two coins",
+      "ref": "Mark 12:43-44",
+      "phrase": "this poor widow hath cast more in",
+      "note": "Jesus, watching the temple treasury: \"this poor widow hath cast more in, than all they which have cast into the treasury: For all they did cast in of their abundance; but she of her want did cast in all that she had.\" Why it's here: two coins outscored the large gifts. The measure is proportional, not absolute. A sick person is not a disqualified person; they are usually the one Jesus is standing next to in the story."
+    },
+    {
+      "side": "against",
+      "tier": "red text · an impossible standard?",
+      "ref": "Matthew 5:48",
+      "phrase": "Be ye therefore perfect",
+      "note": "Jesus: \"Be ye therefore perfect, even as your Father which is in heaven is perfect.\" The objection: that's an impossible standard, which is exactly why you need a substitute. Take it seriously. The Greek word, teleios, means complete, brought to its intended end. And the verses before it fix the meaning: love your enemies, because God \"maketh his sun to rise on the evil and on the good\" (5:45). Why it's here: it's where the payment model wins arguments. The answer: it's a horizon, not a bar, and the earliest Christians heard it that way, adding \"if you cannot, then do what you can\" (Didache 6:2)."
+    },
+    {
+      "side": "against",
+      "tier": "red text · a treasured story, not in the oldest copies",
+      "ref": "John 8:11",
+      "phrase": "Neither do I condemn thee",
+      "note": "The woman caught in adultery: \"Neither do I condemn thee: go, and sin no more.\" Say its textual status out loud before someone else does: John 7:53-8:11 is missing from the earliest copies of John and turns up in different places in later ones, some of them in Luke. Eusebius reports that Papias knew a story of a woman accused of many sins before the Lord. Why it's here: the library cites it as early, treasured tradition, not as bedrock, because the case doesn't need it. Luke 23:43 and Luke 15:20 are not in doubt by anyone."
+    },
+    {
+      "side": "against",
+      "tier": "red text · then what is Jesus to you?",
+      "ref": "John 14:12",
+      "phrase": "the works that I do shall he do also",
+      "note": "The objection: you've emptied him out. The library says the opposite: a mechanism is a smaller thing than what he is. He shows what a human fully aligned with God looks like under maximum pressure, and says that was the point: \"He that believeth on me, the works that I do shall he do also.\" Early Christian language for it is \"partakers of the divine nature\" (2 Peter 1:4); Jesus's own is \"That they all may be one; as thou, Father, art in me, and I in thee\" (John 17:21). The Eastern church calls it theosis. Why it's here: it answers the charge that this view leaves no room for Jesus. He isn't a payment we bank; he's a pattern we join, and he went first."
+    },
+    {
+      "side": "against",
+      "tier": "red text · asked for the headcount",
+      "ref": "Luke 13:23-24",
+      "phrase": "are there few that be saved",
+      "note": "Someone asks, \"Lord, are there few that be saved?\" Jesus gives no number. He answers, \"Strive to enter in at the strait gate.\" The hard question it answers: what do you say at a funeral? The library says the person is held, that God \"is not the God of the dead, but the God of the living\" (Mark 12:27), and that the measure was mercy. Why it's here: asked for the headcount, Jesus declined and told the asker to mind his own door, so the library won't run the calculation either."
+    }
   ],
   "goDeeper": [
-    {"title": "The full table of Jesus forgiving sins directly, scene by scene, with no sacrifice involved", "path": "christianity/blood-atonement-logical-incoherence.md"},
-    {"title": "Theosis: Athanasius, Irenaeus, Maximus, and why the Eastern church kept participation instead of substitution", "path": "christianity/eastern-orthodox-theosis-closest-to-original.md"},
-    {"title": "The daily, specific version: what any of this asks of a person on a Tuesday", "path": "christianity/the-practice.md"},
-    {"title": "The pre-Pauline Two Ways: behavioral, participatory, taught to converts before baptism", "path": "christianity/two-ways-oldest-christian-doctrine.md"},
-    {"title": "The Didache, primary source: chapter 6 and chapters 1–5", "path": "christianity/Incoming/didache-full-text.md"},
-    {"title": "The plain-language version to point an audience member toward afterward", "path": "jesus-site-reference/source/docs/what-jesus-taught.md"}
+    {
+      "title": "The full table of Jesus forgiving sins directly, scene by scene, with no sacrifice involved",
+      "path": "christianity/blood-atonement-logical-incoherence.md"
+    },
+    {
+      "title": "Theosis: Athanasius, Irenaeus, Maximus, and why the Eastern church kept participation instead of substitution",
+      "path": "christianity/eastern-orthodox-theosis-closest-to-original.md"
+    },
+    {
+      "title": "The daily, specific version: what any of this asks of a person on a Tuesday",
+      "path": "christianity/the-practice.md"
+    },
+    {
+      "title": "The pre-Pauline Two Ways: behavioral, participatory, taught to converts before baptism",
+      "path": "christianity/two-ways-oldest-christian-doctrine.md"
+    },
+    {
+      "title": "The Didache, primary source: chapter 6 and chapters 1–5",
+      "path": "christianity/Incoming/didache-full-text.md"
+    },
+    {
+      "title": "The plain-language version to point an audience member toward afterward",
+      "path": "jesus-site-reference/source/docs/what-jesus-taught.md"
+    }
   ],
-  "next": ["blood-atonement-and-salvation", "pauls-legitimacy"]
+  "next": [
+    "blood-atonement-and-salvation",
+    "pauls-legitimacy"
+  ]
 }

@@ -5,13 +5,49 @@
   "question": "What's your criterion? How do you decide what Jesus actually said?",
   "subtitle": "Also the Marcion charge",
   "card": "questions/method-and-criteria.md",
-  "aliases": ["you pick and choose", "canon within a canon", "is the Bible corrupted", "Marcion", "redaction criticism", "criterion of embarrassment", "multiple attestation", "which parts of the Bible do you trust", "Jesus Seminar", "Jefferson Bible", "what would change your mind"],
+  "aliases": [
+    "you pick and choose",
+    "canon within a canon",
+    "is the Bible corrupted",
+    "Marcion",
+    "redaction criticism",
+    "criterion of embarrassment",
+    "multiple attestation",
+    "which parts of the Bible do you trust",
+    "Jesus Seminar",
+    "Jefferson Bible",
+    "what would change your mind"
+  ],
   "finding": "We have a stated method, it is public, and it is applied the same way to passages we like and passages we don't. Four tools: multiple independent attestation; the direction of redaction (we distrust an editorial change that moves toward the editor's known theology and away from his own written source); the criterion of embarrassment (we trust material preserved against the preserver's interest); and the manuscript record itself, which is physical evidence. We are not claiming the Bible is corrupt. We are claiming it has an editorial history that textual critics of every persuasion already document, visible at specific, nameable seams. The method is not a modern invention: in the Clementine literature an ancient opponent asks Peter the exact question we get asked, and gets a criterion in reply.",
   "findingLinks": [
-    {"words": "the direction of redaction", "sources": ["Mark 14:24", "Matthew 26:28"]},
-    {"words": "the criterion of embarrassment", "sources": ["Mark 1:9", "Matthew 25:37"]},
-    {"words": "the manuscript record itself", "sources": ["Mark 16:9", "1 John 5:7", "John 8:11"]},
-    {"words": "asks Peter the exact question we get asked, and gets a criterion in reply", "sources": ["Homilies 3.48-51, Simon asks for the criterion"]}
+    {
+      "words": "the direction of redaction",
+      "sources": [
+        "Mark 14:24",
+        "Matthew 26:28"
+      ]
+    },
+    {
+      "words": "the criterion of embarrassment",
+      "sources": [
+        "Mark 1:9",
+        "Matthew 25:37"
+      ]
+    },
+    {
+      "words": "the manuscript record itself",
+      "sources": [
+        "Mark 16:9",
+        "1 John 5:7",
+        "John 8:11"
+      ]
+    },
+    {
+      "words": "asks Peter the exact question we get asked, and gets a criterion in reply",
+      "sources": [
+        "Homilies 3.48-51, Simon asks for the criterion"
+      ]
+    }
   ],
   "oneLiners": [
     "Everyone reads with a criterion. Ours is written down. Ask him for his.",
@@ -27,33 +63,166 @@
     "Don't exempt our own favorites. Matthew 25 passes on embarrassment, Matthew 11:30 is corroboration not a pillar, and Mark 10:45 we concede and argue the meaning.",
     "When asked what would change your mind, answer it. A pre-Matthean source with the atonement clause; a second-century Greek witness to the Comma; Mark 16:9-20 in a fourth-century codex. Then ask it back."
   ],
-  "boardLabels": {"for": "THE CRITERION, RUN BOTH WAYS", "against": "THE OBJECTIONS", "other": "THE SEAMS · in the manuscripts"},
+  "boardLabels": {
+    "for": "THE CRITERION, RUN BOTH WAYS",
+    "against": "THE OBJECTIONS",
+    "other": "THE SEAMS · in the manuscripts"
+  },
   "sources": [
-    {"side": "for", "tier": "red text · Case A, we prefer Mark", "ref": "Mark 14:24", "phrase": "shed for many", "note": "Mark's cup saying. Matthew 26:28 copies it and adds \"for the remission of sins\": the clause is new, moves toward Matthew's fulfillment theology, and no other early witness has it. Flag it."},
-    {"side": "for", "tier": "red text · Case A", "ref": "Matthew 26:28", "phrase": "for the remission of sins", "note": "Not a manuscript variant but a redaction visible by direct comparison of a copy with its source."},
-    {"side": "for", "tier": "red text · Case B, we prefer Matthew", "ref": "Matthew 25:37", "phrase": "when saw we thee an hungred", "note": "Single-source, and load-bearing for us. Does the criterion let us keep it? Yes: it hands salvation to people who didn't know who they were serving, gives nothing to Matthew's program, and takes the verdict out of the hands of the credentialed. Material that embarrasses its preserver is the strongest there is. Same tool, opposite outcomes, for reasons available to inspection."},
-    {"side": "for", "tier": "red text · Q · costs us", "ref": "Matthew 5:18", "phrase": "one jot or one tittle", "note": "In Q (Luke 16:17 too), affirming the permanence of Torah in the strongest terms. A Marcion-style reading would want it gone. We keep it and build the Torah card on it."},
-    {"side": "for", "tier": "red text · costs us", "ref": "Mark 10:45", "phrase": "a ransom for many", "note": "Earliest source, no redaction escape hatch. We concede the text and argue the meaning. If our method were \"delete what's inconvenient,\" these two verses would be the first to go."},
-    {"side": "for", "tier": "red text · embarrassment, against high Christology", "ref": "Mark 1:9", "phrase": "baptized of John in Jordan", "note": "Jesus baptized by John for repentance; \"none good but one\" (10:18); Gethsemane; \"why hast thou forsaken me\" (15:34); \"neither the Son\" (13:32). The criterion of embarrassment is why we trust these. It cuts our way too: the Last Supper tradition is awkward for an anti-blood teacher and early and multiply attested. We don't deny the scene; we dispute one clause in one gospel."},
-    {"side": "for", "tier": "Clementine Homilies · the ancient precedent", "title": "Homilies 2.38, the false pericopes", "path": "christianity/Incoming/clementine-homilies-full-text.md", "phrase": "falsehoods", "edition": "Thomas Smith, ANF vol. 8 (1886), public domain", "note": "\"The written law had added to it certain falsehoods contrary to the law of God.\" The doctrine is worked out across 3.42-51; the exchange is the striking part."},
-    {"side": "for", "tier": "Clementine Homilies", "title": "Homilies 3.48-51, Simon asks for the criterion", "path": "christianity/Incoming/clementine-homilies-full-text.md", "phrase": "prudent money-changers", "edition": "Thomas Smith, ANF vol. 8 (1886)", "note": "Simon: how do you recognize what in the law is true, mixed up with these falsehoods? Peter answers with a criterion, not a preference: the true Prophet's teaching is the test, applied with discernment, \"be ye prudent money-changers,\" and \"the things which He destroyed did not belong to the law\" (3.51). A second-century Jewish-Christian text answering \"what's your criterion?\" with a criterion."},
-    {"side": "for", "tier": "prophets · from inside the canon", "ref": "Jeremiah 8:8", "phrase": "the pen of the scribes is in vain", "note": "A canonical prophet accusing the scribal class of falsifying the written law. The Hebrew is debated; that the falsification was the sacrificial legislation is our inference from 7:21-22. Say so."},
-    {"side": "against", "tier": "the canon-within-a-canon charge", "ref": "Mark 7:19", "phrase": "purging all meats", "note": "\"You've built a Bible out of your preferences.\" Everyone has a canon within a canon; the question is whether it's stated. Ask how they reconcile Leviticus 11 with Mark 7, Jeremiah 7:22 with Numbers 28, John 3:13 with Elijah's chariot. They'll call theirs \"the clear teaching of scripture.\" Ours is written down with both test cases shown."},
-    {"side": "against", "tier": "the Marcion charge · not held", "title": "Marcion, via Tertullian, Against Marcion", "link": "https://www.ccel.org/ccel/schaff/anf03.v.iv.html", "edition": "ANF vol. 3, public domain; not yet held", "note": "\"You've reinvented Marcion.\" The twenty-second answer: Marcion threw out the Hebrew Bible, the Hebrew God and the Jewish Jesus, and kept Paul. We keep the prophets, the Hebrew God and the Jewish Jesus, and question Paul. He wrote a new canon; we add nothing and remove nothing. The second-century group that held our position were the Ebionites, and Marcion's opponents and ours are the same people."},
-    {"side": "against", "tier": "the Jefferson Bible charge", "ref": "Mark 1:34", "phrase": "cast out many devils", "note": "\"This is the Jesus Seminar with extra steps.\" Jefferson took scissors to what a deist found reasonable. We keep the apocalyptic sayings, the exorcisms, the judgment language, the Torah affirmations and Mark 10:45, all awkward for a tidy modern reading. Source-critical, not taste-critical: ours keeps more of the strange material, not less."},
-    {"side": "against", "tier": "the unfalsifiable charge", "ref": "Luke 22:20", "phrase": "the new testament in my blood", "note": "\"Any text you dislike becomes redaction.\" Then falsify it. The method predicts: if Matthew's clause is redactional it should be missing from Mark, Luke, Paul and the Didache, and it is. If Mark's longer ending were original it should be in our oldest codices, and it isn't. Show a passage where we claim redaction and the manuscripts go against us, and we'll drop the claim."},
-    {"side": "against", "tier": "the \"your scholars are Christians\" point", "ref": "Mark 10:18", "phrase": "none good but one", "note": "\"The scholars who catalogued those variants still believe in substitutionary atonement.\" Correct, and it's one of the strongest things about our evidence. Metzger was a devout Presbyterian; the brackets around Mark 16:9-20 were put there by committees of believing Christians. We disagree with them about theology, on top of shared evidence. \"Yes, which is why you can't call them biased against you.\""},
-    {"side": "other", "tier": "the seams · KJV prints it, Sinaiticus and Vaticanus don't", "ref": "Mark 16:9", "phrase": "when Jesus was risen early", "note": "The longer ending, 16:9-20: absent from our two oldest complete codices, multiple competing endings survive, bracketed in nearly every modern Bible."},
-    {"side": "other", "tier": "the seams · KJV prints it, no Greek manuscript before the 14th century", "ref": "1 John 5:7", "phrase": "these three are one", "note": "The Comma Johanneum: no Greek manuscript before the 14th century, no Greek father cites it, a Latin marginal gloss that migrated into the text."},
-    {"side": "other", "tier": "the seams · absent from the earliest witnesses, and it floats", "ref": "John 8:11", "phrase": "Neither do I condemn thee", "note": "The pericope adulterae (7:53-8:11): absent from the earliest witnesses; some manuscripts place it in Luke. None of this is our claim; it is in the apparatus of every critical edition and the footnotes of the Bible in the other person's hand."}
+    {
+      "side": "for",
+      "tier": "red text · Case A, the source Matthew copied",
+      "ref": "Mark 14:24",
+      "phrase": "shed for many",
+      "note": "Mark's cup saying at the Last Supper: \"This is my blood of the new testament, which is shed for many.\" Matthew 26:28 copies the line and adds five words: \"which is shed for many for the remission of sins.\" Matthew had Mark in front of him; the clause is new; it moves toward Matthew's heavy fulfillment theology; and no other early witness has it (Luke 22:20, 1 Corinthians 11:25, John, the Didache). Why it's here: this is Case A of the criterion. Put the copy beside its source and the added clause is visible with no theory needed. A reading that moves toward the copier's own theology and away from his source is the one we flag, so here we prefer Mark."
+    },
+    {
+      "side": "for",
+      "tier": "red text · Case A, the copy that adds a clause",
+      "ref": "Matthew 26:28",
+      "phrase": "for the remission of sins",
+      "note": "Matthew's version of the cup saying: \"For this is my blood of the new testament, which is shed for many for the remission of sins.\" His source, Mark 14:24, stops at \"which is shed for many.\" Luke 22:20 (\"which is shed for you\") and 1 Corinthians 11:25 don't have the clause either. This is not a manuscript variant: it is a redaction you can see by laying a copy beside the source it copied. Why it's here: it is the clause the criterion flags. We don't deny the Last Supper; we dispute one clause in one gospel, and the difference is the whole argument. What would change our mind: a source older than Matthew with the clause in it."
+    },
+    {
+      "side": "for",
+      "tier": "red text · Case B, the same rule keeps Matthew",
+      "ref": "Matthew 25:37",
+      "phrase": "when saw we thee an hungred",
+      "note": "In the sheep and the goats (Matthew 25:31-46) the righteous are surprised: \"Lord, when saw we thee an hungred, and fed thee? or thirsty, and gave thee drink?\" The King answers: \"Inasmuch as ye have done it unto one of the least of these my brethren, ye have done it unto me\" (25:40). The passage has no parallel in Mark or Luke, so it survives in one source only, and it is load-bearing for us, because it judges by mercy done. Does the criterion let us keep it? Yes. Matthew is the most Torah-intensifying, most Jewish-framed gospel writer, and this passage hands salvation to people who didn't know who they were serving. It gives nothing to Matthew's program and takes the verdict out of the hands of the religiously credentialed. Why it's here: this is Case B, the same tool run the other way. In Case A it prefers Mark over Matthew; here it keeps Matthew's single-source passage, for a reason anyone can check. Same tool, opposite outcomes: that is what makes it a criterion and not a preference."
+    },
+    {
+      "side": "for",
+      "tier": "red text · Q · a verse we keep though it costs us",
+      "ref": "Matthew 5:18",
+      "phrase": "one jot or one tittle",
+      "note": "Jesus: \"Till heaven and earth pass, one jot or one tittle shall in no wise pass from the law, till all be fulfilled.\" Luke has the same saying: \"It is easier for heaven and earth to pass, than one tittle of the law to fail\" (Luke 16:17). Because Matthew and Luke share it and Mark doesn't have it, it is counted as Q, attested upstream of either editor. It affirms the permanence of the Torah in the strongest terms. A Marcion-style reading would want it gone; we keep it and build the Torah card on it. The honest limits: Q is a hypothesis, not a manuscript, and if Luke copied Matthew (Farrer, Goodacre) the saying is no longer independently attested. Kloppenborg puts the Q form in Q's latest layer, so it is strong ground, not untouchable ground. And we don't claim 5:17 and 5:19 as his exact words; our ground is 5:18. Why it's here: it shows the method costs us something. A method that only deleted what we dislike would delete this verse first."
+    },
+    {
+      "side": "for",
+      "tier": "red text · a verse we keep though it costs us",
+      "ref": "Mark 10:45",
+      "phrase": "a ransom for many",
+      "note": "Jesus: \"For even the Son of man came not to be ministered unto, but to minister, and to give his life a ransom for many.\" It is in Mark, the earliest gospel, so there is no redaction escape hatch: there is no earlier source to show anyone adding it. We concede the text and argue about its meaning instead. Why it's here: together with Matthew 5:18, it is the verse a delete-what's-inconvenient method would cut first. We keep it. A method that can lose is a method."
+    },
+    {
+      "side": "for",
+      "tier": "red text · embarrassment, kept against high Christology",
+      "ref": "Mark 1:9",
+      "phrase": "baptized of John in Jordan",
+      "note": "Mark: Jesus \"came from Nazareth of Galilee, and was baptized of John in Jordan,\" a baptism for repentance. It belongs with other lines that are awkward for a high view of Jesus: \"Why callest thou me good? there is none good but one, that is, God\" (Mark 10:18); Gethsemane; \"My God, my God, why hast thou forsaken me?\" (15:34); \"neither the Son, but the Father\" (13:32). Why it's here: this is the criterion of embarrassment: material awkward for the people who kept it is the main reason we trust these scenes happened. And we run it against ourselves too. The Last Supper tradition is awkward for a Jewish teacher who opposed blood ritual, and it is early and multiply attested. We don't deny the scene; we dispute one clause in one gospel (Matthew 26:28)."
+    },
+    {
+      "side": "for",
+      "tier": "Clementine Homilies · the ancient precedent",
+      "title": "Homilies 2.38, the false pericopes",
+      "path": "christianity/Incoming/clementine-homilies-full-text.md",
+      "phrase": "falsehoods",
+      "edition": "Thomas Smith, ANF vol. 8 (1886), public domain",
+      "note": "A second-century Jewish-Christian text written in Peter's name, in the chapter titled Corruption of the Law: \"For the Scriptures have had joined to them many falsehoods against God,\" and \"after a little the written law had added to it certain falsehoods contrary to the law of God.\" (Thomas Smith's translation, Ante-Nicene Fathers vol. 8.) The doctrine is worked out across Homilies 3.42-51; the next pin has the exchange. Why it's here: the method is not a modern invention. The Jewish-Christian wing of the early church already held that the written law had things added to it, and set out to tell them apart."
+    },
+    {
+      "side": "for",
+      "tier": "Clementine Homilies · Simon asks for the criterion",
+      "title": "Homilies 3.48-51, Simon asks for the criterion",
+      "path": "christianity/Incoming/clementine-homilies-full-text.md",
+      "phrase": "prudent money-changers",
+      "edition": "Thomas Smith, ANF vol. 8 (1886)",
+      "note": "Simon asks Peter the question this library gets asked: \"how is it possible to recognise the other things in the law which are from the tradition of Moses, and are true, and are mixed up with these falsehoods?\" (3.48). Peter answers with a test, not a preference: the true Prophet's own teaching is the measure (3.49), used with discernment, \"inasmuch as He said, Be ye prudent money-changers,\" \"it is because there are genuine and spurious words\" (3.50). And he reads Matthew 5:17 the way our Torah card does: Jesus said \"I am not come to destroy the law,\" and yet seemed to destroy it, which is \"the part of one intimating that the things which He destroyed did not belong to the law\" (3.51). Why it's here: a second-century Jewish-Christian text, claiming Peter's authority, meets the question of what your criterion is with a criterion. We are not improvising a method; we are recovering one that had an ancient address."
+    },
+    {
+      "side": "for",
+      "tier": "prophets · from inside the canon, with our inference labeled",
+      "ref": "Jeremiah 8:8",
+      "phrase": "the pen of the scribes is in vain",
+      "note": "Jeremiah: \"How do ye say, We are wise, and the law of the LORD is with us? Lo, certainly in vain made he it; the pen of the scribes is in vain.\" Many modern translations render the end as the false pen of the scribes making it into a lie. The Hebrew is debated, and what the lie refers to is contested. What the verse does establish is that a prophet inside the canon accused the scribes of corrupting the written law of the LORD. That the corruption was the sacrificial law in particular is our inference from the verses just before: \"For I spake not unto your fathers, nor commanded them in the day that I brought them out of the land of Egypt, concerning burnt offerings or sacrifices\" (Jeremiah 7:22). Why it's here: scripture itself says the written law could be bent by the people who wrote it down. And the pin shows the method marking its own inference as an inference: a strong one that survives being labeled."
+    },
+    {
+      "side": "against",
+      "tier": "the canon-within-a-canon charge · everyone has one",
+      "ref": "Mark 7:19",
+      "phrase": "purging all meats",
+      "note": "Jesus says food from outside \"cannot defile him\" (7:18), \"Because it entereth not into his heart, but into the belly, and goeth out into the draught, purging all meats?\" Leviticus 11 is the food law, written \"To make a difference between the unclean and the clean\" (Leviticus 11:47). The charge: you have built a Bible out of your preferences. Our answer: everyone has a canon within a canon; the question is whether it is stated. Ask how they reconcile Leviticus 11 with Mark 7, Jeremiah 7:22 with the offerings of Numbers 28, or \"no man hath ascended up to heaven\" (John 3:13) with Elijah, who \"went up by a whirlwind into heaven\" (2 Kings 2:11). They will call their answer the clear teaching of scripture, which is a canon within a canon with the rule left unspoken. Why it's here: this verse is the test case for the charge. Anyone who reads Mark 7:19 beside Leviticus 11 already ranks one text over another. Ours is written down, with both test cases shown. Published and falsifiable beats silent and unexaminable."
+    },
+    {
+      "side": "against",
+      "tier": "the Marcion charge · not held",
+      "title": "Marcion, via Tertullian, Against Marcion",
+      "link": "https://www.ccel.org/ccel/schaff/anf03.v.iv.html",
+      "edition": "ANF vol. 3, public domain; not yet held",
+      "note": "The charge: you have reinvented Marcion, the same cutting of the canon, just cutting Paul instead of the Jews. The short answer: Marcion threw out the Hebrew Bible, the Hebrew God and the Jewish Jesus, and kept Paul. We keep the Hebrew prophets, the Hebrew God and the Jewish Jesus, and question Paul. He wrote a new canon (an edited Luke plus ten letters of Paul); we add nothing and remove nothing. The second-century group that actually held our position were the Ebionites, and Marcion's opponents and ours are the same people. Marcion needed two Gods because he could only read the Hebrew scriptures as one solid block; our point is that they aren't. (Our record of Marcion comes from Tertullian's Against Marcion, not yet held.) Why it's here: it is the best-known form of the objection, and the library answers it head on: we are Marcion's photographic negative, not his heir."
+    },
+    {
+      "side": "against",
+      "tier": "the Jefferson Bible charge · we keep the strange material",
+      "ref": "Mark 1:34",
+      "phrase": "cast out many devils",
+      "note": "Mark: Jesus \"healed many that were sick of divers diseases, and cast out many devils; and suffered not the devils to speak, because they knew him.\" The charge: this is the Jesus Seminar, or the Jefferson Bible, with extra steps. Jefferson took scissors to a printed Bible and kept what a deist found reasonable. We keep Jesus's exorcisms like this one, his apocalyptic sayings, his judgment language, his Torah affirmations and Mark 10:45, all of it awkward for a tidy modern reading. Why it's here: it is the kind of verse a taste-based method cuts and ours keeps. Our criterion is source-critical (what moved, from what, toward whose theology), not taste-critical (what a modern reader finds plausible), and ours keeps more of the strange material, not less."
+    },
+    {
+      "side": "against",
+      "tier": "the unfalsifiable charge · a prediction we can check",
+      "ref": "Luke 22:20",
+      "phrase": "the new testament in my blood",
+      "note": "Luke's cup saying: \"This cup is the new testament in my blood, which is shed for you.\" It has no \"for the remission of sins,\" the clause Matthew 26:28 adds to Mark 14:24 (\"which is shed for many\"). The charge: your criterion is unfalsifiable; any text you dislike becomes redaction. Our answer: then falsify it. The method makes predictions. If Matthew's clause was added, it should be missing from his source and from independent early witnesses, and it is missing from all of them: Mark, Luke here, Paul (\"This cup is the new testament in my blood,\" 1 Corinthians 11:25) and the Didache. If Mark's longer ending were original, it should be in our oldest codices, and it isn't. Show us a passage where we claim redaction and the manuscripts go against us, and we'll drop the claim. One honest caution about this pin: Luke 22:19b-20, the longer cup words, is itself contested. It is in every Greek manuscript but Codex Bezae; the critical text prints it, and Ehrman argues it imports Paul. Why it's here: it is one of the witnesses the prediction says should lack the clause, and it does. A method that can lose is a method."
+    },
+    {
+      "side": "against",
+      "tier": "the \"your scholars are Christians\" point",
+      "ref": "Mark 10:18",
+      "phrase": "none good but one",
+      "note": "Jesus: \"Why callest thou me good? there is none good but one, that is, God.\" The point raised against us: textual criticism is a Christian discipline, and the scholars who catalogued the variants mostly still believe in substitutionary atonement. Correct, and it is one of the strongest things about our evidence. The data is not ours and it isn't partisan. Metzger was a devout Presbyterian; Nestle-Aland is the standard in evangelical seminaries; the brackets around Mark 16:9-20 were put there by committees of believing Christians. We don't dispute their textual findings at any point. We disagree about theology: what the ranking of sources implies for what Jesus taught. Why it's here: Mark 10:18 stands for the shared evidence. It is a line from the earliest gospel that we and those scholars read from the same text; the argument is over what it implies, not over the text. When someone says our textual facts come from believing scholars, the answer is: yes, which is why you can't call them biased against you."
+    },
+    {
+      "side": "other",
+      "tier": "the seams · KJV prints it, Sinaiticus and Vaticanus don't",
+      "ref": "Mark 16:9",
+      "phrase": "when Jesus was risen early",
+      "note": "The KJV prints Mark's longer ending, which opens: \"Now when Jesus was risen early the first day of the week, he appeared first to Mary Magdalene.\" Verses 9-20 are missing from Sinaiticus and Vaticanus, our two oldest complete Greek codices. Several competing endings survive, and nearly every modern Bible brackets these verses. Why it's here: it is a seam marked by the manuscripts, not by our taste. It isn't suspect because we dislike snake-handling; it's suspect because it isn't in Sinaiticus. And the same evidence is weighed against those two codices when they carry an insertion (Matthew 27:49). What would change our mind: Mark 16:9-20 in a fourth-century codex."
+    },
+    {
+      "side": "other",
+      "tier": "the seams · KJV prints it, no Greek manuscript before the 14th century",
+      "ref": "1 John 5:7",
+      "phrase": "these three are one",
+      "note": "The KJV prints: \"For there are three that bear record in heaven, the Father, the Word, and the Holy Ghost: and these three are one.\" This is the Comma Johanneum. No Greek manuscript has it before the 14th century, no Greek church father ever cites it, and it began as a note in the margin of Latin copies that later moved into the text. Why it's here: it is a seam in plain view, in the Bible many readers hold. What would change our mind: a second-century Greek witness to it."
+    },
+    {
+      "side": "other",
+      "tier": "the seams · absent from the earliest witnesses, and it floats",
+      "ref": "John 8:11",
+      "phrase": "Neither do I condemn thee",
+      "note": "Jesus to the woman accused of adultery: \"Neither do I condemn thee: go, and sin no more.\" The whole story (John 7:53-8:11) is missing from P66 and P75, the earliest copies of John (about 200), and from every Greek copy before Codex Bezae in the fifth century. Origen's commentary goes from 7:52 straight to 8:12. The story floats: some manuscripts put it in Luke. It is older than its place in John: Eusebius reports that Papias told a story of a woman accused of many sins before the Lord, which was in the Gospel according to the Hebrews (Church History 3.39.16; not held). Why it's here: none of this is our claim. It is in the notes of every critical edition and the footnotes of the Bible in the other person's hand. We didn't find the seams; we are reading the ones textual scholarship already marked."
+    }
   ],
   "goDeeper": [
-    {"title": "The four-layer reconstruction of the cup saying; the method worked in full on one verse", "path": "christianity/matt-26-28-textual-layers.md"},
-    {"title": "The Clementine Homilies, primary source: 2.38 and 3.42-51", "path": "christianity/Incoming/clementine-homilies-full-text.md"},
-    {"title": "What the Clementine corpus is, who preserved it, and why the provenance matters", "path": "christianity/clementine-literature-nazarene-writings.md"},
-    {"title": "The double-attested material, including Q 16:16-18 on the law", "path": "christianity/Incoming/q-source-reconstruction.md"},
-    {"title": "Scripture as a library; the Marcion problem and the Nazarene answer", "path": "christianity/old-testament-through-jesus-lens.md"},
-    {"title": "The quotes that failed verification in our own files, and why we published that list", "path": "questions/CITATION-NOTES.md"}
+    {
+      "title": "The four-layer reconstruction of the cup saying; the method worked in full on one verse",
+      "path": "christianity/matt-26-28-textual-layers.md"
+    },
+    {
+      "title": "The Clementine Homilies, primary source: 2.38 and 3.42-51",
+      "path": "christianity/Incoming/clementine-homilies-full-text.md"
+    },
+    {
+      "title": "What the Clementine corpus is, who preserved it, and why the provenance matters",
+      "path": "christianity/clementine-literature-nazarene-writings.md"
+    },
+    {
+      "title": "The double-attested material, including Q 16:16-18 on the law",
+      "path": "christianity/Incoming/q-source-reconstruction.md"
+    },
+    {
+      "title": "Scripture as a library; the Marcion problem and the Nazarene answer",
+      "path": "christianity/old-testament-through-jesus-lens.md"
+    },
+    {
+      "title": "The quotes that failed verification in our own files, and why we published that list",
+      "path": "questions/CITATION-NOTES.md"
+    }
   ],
-  "next": ["how-we-read-john", "the-gospel-of-thomas", "blood-atonement-and-salvation"]
+  "next": [
+    "how-we-read-john",
+    "the-gospel-of-thomas",
+    "blood-atonement-and-salvation"
+  ]
 }

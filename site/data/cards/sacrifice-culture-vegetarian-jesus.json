@@ -5,15 +5,60 @@
   "question": "Did Jesus oppose the sacrifice system?",
   "subtitle": "And the vegetarian question, honestly",
   "card": "questions/sacrifice-culture-vegetarian-jesus.md",
-  "aliases": ["was Jesus a vegetarian", "did Jesus eat meat", "did Jesus eat lamb at Passover", "cleansing of the temple", "did Jesus eat fish", "animal sacrifice", "I desire mercy not sacrifice", "Lamb of God", "did Jesus oppose the temple", "James the Just vegetarian", "Ebionites meat"],
+  "aliases": [
+    "was Jesus a vegetarian",
+    "did Jesus eat meat",
+    "did Jesus eat lamb at Passover",
+    "cleansing of the temple",
+    "did Jesus eat fish",
+    "animal sacrifice",
+    "I desire mercy not sacrifice",
+    "Lamb of God",
+    "did Jesus oppose the temple",
+    "James the Just vegetarian",
+    "Ebionites meat"
+  ],
   "finding": "Jesus stood in the Hebrew prophetic tradition that rejected animal sacrifice as something God never asked for, and he said so, twice, quoting Hosea. His single most dramatic public act was shutting down the sacrificial economy inside the Temple while quoting the one chapter in Jeremiah where God denies ever commanding burnt offerings. That action is what got him killed. His family and community carried the same position: his brother James ate no meat and drank no wine, and the Nazarene-Ebionite successors held that meat-eating and sacrifice were unlawful. We do not claim certainty about what was on Jesus's plate. We claim the anti-sacrifice position is documented, inherited and central, and that reading his death as the blood sacrifice God required inverts the thing he spent his ministry opposing. Scope control: our claim is about where he located God's requirement, not that he never touched the institutions of his own society.",
   "findingLinks": [
-    {"words": "twice", "sources": ["Matthew 9:13", "Matthew 12:7"]},
-    {"words": "quoting Hosea", "sources": ["Hosea 6:6"]},
-    {"words": "shutting down the sacrificial economy inside the Temple", "sources": ["John 2:15", "Mark 11:16"]},
-    {"words": "the one chapter in Jeremiah where God denies ever commanding burnt offerings", "sources": ["Jeremiah 7:22"]},
-    {"words": "his brother James ate no meat and drank no wine", "sources": ["Hegesippus on James, in Eusebius, Church History 2.23"]},
-    {"words": "held that meat-eating and sacrifice were unlawful", "sources": ["Recognitions 1.37, the true Prophet ends the sacrifices", "Homilies 3.45, sacrifice and slaughter"]}
+    {
+      "words": "twice",
+      "sources": [
+        "Matthew 9:13",
+        "Matthew 12:7"
+      ]
+    },
+    {
+      "words": "quoting Hosea",
+      "sources": [
+        "Hosea 6:6"
+      ]
+    },
+    {
+      "words": "shutting down the sacrificial economy inside the Temple",
+      "sources": [
+        "John 2:15",
+        "Mark 11:16"
+      ]
+    },
+    {
+      "words": "the one chapter in Jeremiah where God denies ever commanding burnt offerings",
+      "sources": [
+        "Jeremiah 7:22"
+      ]
+    },
+    {
+      "words": "his brother James ate no meat and drank no wine",
+      "sources": [
+        "Hegesippus on James, in Eusebius, Church History 2.23"
+      ]
+    },
+    {
+      "words": "held that meat-eating and sacrifice were unlawful",
+      "sources": [
+        "Recognitions 1.37, the true Prophet ends the sacrifices",
+        "Homilies 3.45, sacrifice and slaughter"
+      ]
+    }
   ],
   "oneLiners": [
     "He said \"I desire mercy, not sacrifice,\" and then he walked into the Temple and let the animals out. That's not a metaphor, that's a policy.",
@@ -29,41 +74,235 @@
     "\"Qumran was anti-sacrifice.\" It wasn't. Let the scrolls establish the context, not the thesis; the thesis rests on the prophets.",
     "\"The Didache has no sacrifice.\" Chapter 14 does, of the assembly's own offering. Claim the prayers, not the whole document."
   ],
-  "boardLabels": {"for": "FOR", "against": "AGAINST · READ THESE FIRST", "other": "THE OTHER STACK · the family and the successors"},
+  "boardLabels": {
+    "for": "HE OPPOSED IT · Hosea, the Temple action and the prophets",
+    "against": "HE ACCEPTED IT · READ THESE FIRST",
+    "other": "THE FAMILY AND THE SUCCESSORS · what his people kept"
+  },
   "sources": [
-    {"side": "for", "tier": "red text", "ref": "Matthew 9:13", "phrase": "I will have mercy, and not sacrifice", "note": "\"Go ye and learn what that meaneth\" is a rabbinic rebuke: you have fundamentally misread scripture. Aimed at the men running the cult."},
-    {"side": "for", "tier": "red text", "ref": "Matthew 12:7", "phrase": "condemned the guiltless", "note": "The second time, in a Sabbath dispute. He isn't citing Hosea to reform sacrifice; he's citing it to overrule them."},
-    {"side": "for", "tier": "prophets", "ref": "Hosea 6:6", "phrase": "more than burnt offerings", "note": "The verse itself, with its second line. Say the Hebrew carefully: 6:6a a flat \"not,\" 6:6b \"more than.\""},
-    {"side": "for", "tier": "red text · John", "ref": "John 2:15", "phrase": "the sheep, and the oxen", "note": "He drove out the sheep and the oxen: the sacrificial animals, released. The detail is John's, and John relocated the event to the start of the ministry; the anti-sacrifice reading survives on Mark 11 plus Jeremiah 7 without it. Say so."},
-    {"side": "for", "tier": "red text · earliest gospel", "ref": "Mark 11:16", "phrase": "carry any vessel through the temple", "note": "He blocked the flow of goods through the court, explained himself with Isaiah 56:7 and Jeremiah 7:11, and in the next breath \"the chief priests and the scribes... sought how they might destroy him\" (11:18)."},
-    {"side": "for", "tier": "prophets", "ref": "Jeremiah 7:22", "phrase": "I spake not unto your fathers", "note": "The chapter he quoted in the Temple: \"I spake not unto your fathers, nor commanded them... concerning burnt offerings or sacrifices.\" Nobody reaches for Jeremiah 7 to complain about currency fees."},
-    {"side": "for", "tier": "red text · earliest gospel", "ref": "Mark 12:33-34", "phrase": "more than all whole burnt offerings and sacrifices", "note": "The cleanest red-text datum and rarely quoted. A scribe states the prophetic position out loud; Jesus does not correct or qualify him: \"Thou art not far from the kingdom of God.\""},
-    {"side": "for", "tier": "early church", "title": "Didache 9-10, the earliest communion prayers", "path": "christianity/Incoming/didache-full-text.md", "phrase": "holy vine of David", "edition": "Richardson (1953)", "note": "Thanks for a lineage and for knowledge. No body, no blood, no death. Compare the cup saying's manuscript record: Mark 14:24 has \"shed for many\"; Matthew 26:28 alone adds \"for the remission of sins.\""},
-    {"side": "for", "tier": "red text", "ref": "Matthew 5:24", "phrase": "Leave there thy gift before the altar", "note": "Yes, it assumes an altar. The instruction is to walk away mid-sacrifice and reconcile first. The offering is the thing that gets interrupted. Hosea 6:6 turned into a procedure."},
-    {"side": "against", "tier": "red text · triple-attested · the strongest counter-evidence", "ref": "Matthew 8:4", "phrase": "offer the gift that Moses commanded", "note": "\"Jesus commands a Temple sacrifice.\" Name it as the strongest counter-evidence. One: the thesis it refutes isn't ours; Jeremiah preached 7:22 in the Temple gate. Two: the Leviticus 14 offering is the certification procedure by which a quarantined man gets his civic life back, \"for a testimony unto them.\" Three: Matthew 5:23-24 cuts our way. Four: Luke 2:22-24 is his parents' offering; he kept Passover and no gospel narrates him eating the lamb."},
-    {"side": "against", "tier": "red text", "ref": "Luke 24:42", "phrase": "a piece of a broiled fish", "note": "\"Jesus ate fish.\" We don't need a vegetarian Jesus for the anti-sacrifice case and don't claim certainty about his diet. When he explains the feeding miracles he mentions only the loaves (Mark 8:19-21); Luke 24:42 is textually unstable (some manuscripts add a honeycomb); the Syriac Peshitta at Luke 21:34 reads \"eating of flesh.\""},
-    {"side": "against", "tier": "red text", "ref": "Luke 22:15", "phrase": "With desire I have desired", "note": "\"He kept Passover, so he ate the lamb; and he's the Lamb of God.\" No gospel narrates him eating lamb. What all three Synoptics narrate is a substitution: bread and wine at the central sacrificial meal, the Melchizedek pattern (Genesis 14:18). \"Lamb of God\" is the Fourth Gospel's framing, not a red-text self-description. The Ebionite inversion of this verse (Panarion 30.22.4) shows what James's successors believed he taught."},
-    {"side": "against", "tier": "red text", "ref": "Matthew 5:17", "phrase": "not come to destroy, but to fulfil", "note": "\"The Law commands sacrifice; he came to fulfill it.\" The prophets got there first: Jeremiah 7:22, Isaiah 1:12 (\"who hath required this at your hand?\"), Isaiah 66:3, Psalm 51:16, Amos 5:25, Micah 6:8; and Jeremiah 8:8 names the mechanism. Jesus affirming the Law and rejecting the cult is exactly the prophetic position, the one he endorsed in Mark 12:33-34, and the one the Clementine Homilies systematized (2.38)."},
-    {"side": "against", "tier": "Dead Sea Scrolls · our own file", "title": "The Temple Scroll and 4QMMT prescribe sacrifice", "path": "christianity/dead-sea-scrolls/Incoming/dead-sea-scrolls-selected-texts.md", "phrase": "4QMMT", "edition": "Wise-Abegg-Cook", "note": "\"Qumran wasn't anti-sacrifice.\" Correct. What Qumran gives us is narrower: documentary proof that a literate priestly movement judged the operating Temple's sacrifices invalid, withdrew, and substituted prayer and right conduct (1QS 3:4-7; 8:12-14). Our claim that God never commanded sacrifice rests on the prophets, not the scrolls."},
-    {"side": "other", "tier": "the family · held", "title": "Hegesippus on James, in Eusebius, Church History 2.23", "edition": "McGiffert, NPNF series 2 vol. 1 (1890), public domain", "note": "\"He was holy from his mother's womb; and he drank no wine nor strong drink, nor did he eat flesh\" (Eusebius, Church History 2.23.5, quoting Hegesippus, c. 170). Same household, same tradition. Say \"flesh\", as the text does.", "path": "christianity/Incoming/witnesses-on-flesh-and-sacrifice-selected-texts.md", "phrase": "nor did he eat flesh"},
-    {"side": "other", "tier": "the apostles · held", "title": "Eusebius, Demonstratio Evangelica 3.5", "edition": "Ferrar (1920), public domain in the US", "note": "The disciples of Jesus \"embraced and persevered in a strenuous and a laborious life, with fasting and abstinence from wine and meat.\" Quote the sentence whole. It says the disciples, not \"the twelve apostles\", and the old paraphrase in quotation marks is retired.", "path": "christianity/Incoming/witnesses-on-flesh-and-sacrifice-selected-texts.md", "phrase": "abstinence from wine and meat"},
-    {"side": "other", "tier": "the successors · held (Craig Wescoe's compilation)", "title": "Epiphanius, Panarion 18 and 29, the Nasaraeans and Nazoraeans", "path": "christianity/the-nazarenes.md", "phrase": "Panarion", "note": "\"In their eyes it was unlawful to eat meat or make sacrifices with it\" (Panarion 18). Keep Panarion 18 (pre-Christian Nasaraeans) and 29 (Nazoraeans) distinct. Then Canon 14 of Ancyra (314 CE) had to order clergy who abstained from flesh to at least taste it; councils don't legislate against rare behavior."},
-    {"side": "other", "tier": "what Paul taught · the church in Rome", "ref": "Romans 14:2", "phrase": "another, who is weak, eateth herbs", "note": "Written c. 57 CE. Paul concedes there are believers in Rome who eat only vegetables, and calls them weak. It is the earliest datable evidence of Christians abstaining from meat, two decades after Jesus, from someone who disagreed with them. Romans 14:21 goes further: \"It is good neither to eat flesh, nor to drink wine.\" Evidence about the movement, not about Jesus."},
-    {"side": "other", "tier": "clementine · Jewish-Christian, held", "title": "Recognitions 1.37, the true Prophet ends the sacrifices", "path": "christianity/Incoming/clementine-recognitions-full-text.md", "phrase": "who was to reject at once the sacrifices and the place", "edition": "Thomas Smith, ANF vol. 8 (1886), public domain", "note": "A whole Jewish-Christian theory of sacrifice: Moses allowed it for a time (1.36), and \"the true Prophet, who was to reject at once the sacrifices and the place\" ends it, so that \"they who do mercy and righteousness are without sacrifices freed from captivity.\" Third-century in its present form, drawing on earlier Jewish-Christian material. The successors' theology, not Jesus's words."},
-    {"side": "other", "tier": "clementine · Jewish-Christian, held", "title": "Homilies 3.45, sacrifice and slaughter", "path": "christianity/Incoming/clementine-homilies-full-text.md", "phrase": "displeased with the slaughtering of animals", "edition": "Thomas Smith, ANF vol. 8 (1886), public domain", "note": "\"He then who at the first was displeased with the slaughtering of animals, not wishing them to be slain, did not ordain sacrifices as desiring them.\" It joins the two halves of the resolution: the objection to sacrifice is an objection to killing."},
-    {"side": "other", "tier": "clementine · Jewish-Christian, held", "title": "Homilies 12.6, Peter's table", "path": "christianity/Incoming/clementine-homilies-full-text.md", "phrase": "I use only bread and olives, and rarely pot-herbs", "edition": "Peter Peterson, ANF vol. 8 (1886), public domain", "note": "Peter, in the Jewish-Christian tradition that claimed him: \"I use only bread and olives, and rarely pot-herbs.\" How the movement remembered its leaders eating."},
-    {"side": "other", "tier": "early church · Clement of Alexandria, held", "title": "Clement of Alexandria, Paedagogus 2.1, on Matthew", "path": "christianity/Incoming/witnesses-on-flesh-and-sacrifice-selected-texts.md", "phrase": "the apostle Matthew partook of seeds, and nuts, and vegetables, without flesh", "edition": "William Wilson, ANF vol. 2 (1885), public domain", "note": "c. 200 CE: \"the apostle Matthew partook of seeds, and nuts, and vegetables, without flesh.\" Read it with the next lines, where Clement calls food \"indifferent to us.\" He reports the tradition without sharing it, which makes him a better witness, not a worse one."},
-    {"side": "other", "tier": "early church · council canon, held", "title": "Council of Ancyra (314), Canon 14", "path": "christianity/Incoming/witnesses-on-flesh-and-sacrifice-selected-texts.md", "phrase": "presbyters and deacons who abstain from flesh shall taste of it", "edition": "Henry Percival, NPNF series 2 vol. 14 (1900), public domain", "note": "\"Presbyters and deacons who abstain from flesh shall taste of it... But if they disdain it... let them be removed from their order.\" Councils legislate against what is happening. Apostolic Canons 51 and 53 (same file) draw the line between abstaining \"by way of religious restraint\" and abstaining \"as abhorring\". The Greek of this canon is disputed; the translator says so."},
-    {"side": "other", "tier": "clementine · Jewish-Christian, held", "title": "Recognitions 1.64, the Temple falls for the sacrifices", "path": "christianity/Incoming/clementine-recognitions-full-text.md", "phrase": "time for offering victims is now past, therefore the temple shall be", "edition": "Thomas Smith, ANF vol. 8 (1886), public domain", "note": "\"Because ye will not acknowledge that the time for offering victims is now past, therefore the temple shall be destroyed.\" From the source behind Recognitions 1.27-71, dated about 150-200 (not held). The successors' theology, not Jesus's words."}
+    {
+      "side": "for",
+      "tier": "red text · Jesus quotes Hosea 6:6, the first time",
+      "ref": "Matthew 9:13",
+      "phrase": "I will have mercy, and not sacrifice",
+      "note": "The Pharisees ask why he eats \"with publicans and sinners\" (9:11), and Jesus answers: \"But go ye and learn what that meaneth, I will have mercy, and not sacrifice.\" He is quoting Hosea 6:6: \"For I desired mercy, and not sacrifice.\" \"Go ye and learn\" is a rabbinic rebuke: you have misread scripture at the root. Why it's here: Jesus himself sets mercy over sacrifice, and he aims it at the men running the cult. He does it again at 12:7."
+    },
+    {
+      "side": "for",
+      "tier": "red text · Jesus quotes Hosea 6:6 again",
+      "ref": "Matthew 12:7",
+      "phrase": "condemned the guiltless",
+      "note": "In a Sabbath dispute, after the Pharisees say his disciples do \"that which is not lawful to do upon the sabbath day\" (12:2), Jesus answers: \"But if ye had known what this meaneth, I will have mercy, and not sacrifice, ye would not have condemned the guiltless.\" It is the same verse he used at 9:13, Hosea 6:6. Why it's here: two separate disputes, the same proof text, both times aimed at the Pharisees. He isn't citing Hosea to reform sacrifice; he's citing it to overrule them."
+    },
+    {
+      "side": "for",
+      "tier": "prophets · the verse Jesus quoted twice",
+      "ref": "Hosea 6:6",
+      "phrase": "more than burnt offerings",
+      "note": "\"For I desired mercy, and not sacrifice; and the knowledge of God more than burnt offerings.\" Jesus quotes the first line at Matthew 9:13 and 12:7: \"I will have mercy, and not sacrifice.\" Say the Hebrew carefully: the first line is a flat \"not,\" but the second line says \"more than.\" The verse holds both idioms in two lines, so don't claim it is no comparison at all; anyone reading the second half will correct you. Why it's here: it is the source of Jesus's rebuke, and the honest reading is strong enough: prophetic idiom putting sacrifice under mercy so sharply that Jesus uses it twice as a rebuke."
+    },
+    {
+      "side": "for",
+      "tier": "red text · John · he drove out the sacrificial animals",
+      "ref": "John 2:15",
+      "phrase": "the sheep, and the oxen",
+      "note": "In John's telling of the Temple action, Jesus \"drove them all out of the temple, and the sheep, and the oxen; and poured out the changers' money, and overthrew the tables.\" The sheep and oxen were the sacrificial animals, and he released them. Be honest about the source: this detail is John's alone, and John moved the event to the start of the ministry. Why it's here: it shows the action hit the sacrifice trade itself, not just the exchange rates. But the anti-sacrifice reading doesn't need it; it stands on Mark 11 and Jeremiah 7 without John."
+    },
+    {
+      "side": "for",
+      "tier": "red text · earliest gospel · he stopped the Temple's traffic",
+      "ref": "Mark 11:16",
+      "phrase": "carry any vessel through the temple",
+      "note": "In the Temple, Jesus \"would not suffer that any man should carry any vessel through the temple.\" He explains himself with Isaiah 56:7, \"My house shall be called of all nations the house of prayer,\" and Jeremiah 7:11, \"but ye have made it a den of thieves\" (Mark 11:17). Jeremiah 7 is the chapter where God says \"I spake not unto your fathers, nor commanded them... concerning burnt offerings or sacrifices\" (7:22). Mark gives the result in the next breath: \"the scribes and chief priests heard it, and sought how they might destroy him\" (11:18). Why it's here: the earliest gospel puts the Temple action, the anti-sacrifice chapter of Jeremiah and the plot to kill him in one paragraph."
+    },
+    {
+      "side": "for",
+      "tier": "prophets · the chapter Jesus quoted in the Temple",
+      "ref": "Jeremiah 7:22",
+      "phrase": "I spake not unto your fathers",
+      "note": "God, through Jeremiah: \"For I spake not unto your fathers, nor commanded them in the day that I brought them out of the land of Egypt, concerning burnt offerings or sacrifices.\" Jesus quoted this chapter when he cleared the Temple: Jeremiah 7:11, \"a den of robbers,\" which Mark 11:17 gives as \"a den of thieves.\" Jeremiah said it standing in the Temple gate. Why it's here: it is scripture's plainest denial that God ever commanded sacrifice, and Jesus reached for this chapter in his one public act against the Temple trade. Nobody reaches for Jeremiah 7 to complain about currency fees."
+    },
+    {
+      "side": "for",
+      "tier": "red text · Jesus commends the scribe who ranks love over sacrifice",
+      "ref": "Mark 12:33-34",
+      "phrase": "more than all whole burnt offerings and sacrifices",
+      "note": "A scribe says that to love God with all the heart, \"and to love his neighbour as himself, is more than all whole burnt offerings and sacrifices.\" Then: \"when Jesus saw that he answered discreetly, he said unto him, Thou art not far from the kingdom of God.\" Why it's here: it is the cleanest red-text evidence on the card, and rarely quoted. A scribe states the prophetic position out loud, and Jesus doesn't correct him, qualify him or balance him. He tells him he is close to the kingdom."
+    },
+    {
+      "side": "for",
+      "tier": "early church · the oldest communion prayers have no blood",
+      "title": "Didache 9-10, the earliest communion prayers",
+      "path": "christianity/Incoming/didache-full-text.md",
+      "phrase": "holy vine of David",
+      "edition": "Richardson (1953)",
+      "note": "The Didache's Eucharist prayers give thanks \"for the holy vine of David, your child, which you have revealed through Jesus, your child,\" and \"for the life and knowledge which you have revealed through Jesus, your child.\" No body, no blood, no death. Be precise: Didache 14 does use the word for sacrifice, of the assembly's own offering, never of Jesus's death, so claim the prayers of chapters 9-10, not the whole book. Compare the cup saying: Mark 14:24 has \"shed for many\"; only Matthew 26:28 adds \"for the remission of sins\"; Luke 22:20 and 1 Corinthians 11:25 don't have it. Why it's here: the earliest communion prayers we have thank God for a lineage and for knowledge. The blood-for-sin reading of the meal comes later."
+    },
+    {
+      "side": "for",
+      "tier": "red text · leave the gift at the altar",
+      "ref": "Matthew 5:24",
+      "phrase": "Leave there thy gift before the altar",
+      "note": "\"Leave there thy gift before the altar, and go thy way; first be reconciled to thy brother, and then come and offer thy gift.\" Yes, it assumes an altar; the Temple was standing. But the instruction is to walk away in the middle of the offering and make peace first. Why it's here: the offering is the thing that gets interrupted, and reconciliation is the thing that can't wait. That is Hosea 6:6, \"I desired mercy, and not sacrifice,\" turned into a procedure. The other side cites this verse too (see Matthew 8:4); read the instruction and it cuts our way."
+    },
+    {
+      "side": "against",
+      "tier": "red text · Jesus sends the leper to make the offering · triple-attested · the strongest counter-evidence",
+      "ref": "Matthew 8:4",
+      "phrase": "offer the gift that Moses commanded",
+      "note": "Jesus tells the healed leper: \"go thy way, shew thyself to the priest, and offer the gift that Moses commanded, for a testimony unto them.\" Mark 1:44 and Luke 5:14 have it too. Why it's here: it is the other side's best evidence that Jesus accepted sacrifice, red text in all three Synoptics, and the library names it the strongest counter-evidence on the board. Four answers. One: the thesis it refutes isn't ours. We don't say he refused all contact with the Temple; we say he taught that God never required sacrifice, as Jeremiah did while preaching in the Temple gate. Two: the Leviticus 14 offering is the procedure by which a quarantined man gets his civic life back, and Jesus had already healed him, free and outside the system; the errand is \"for a testimony unto them,\" a witness to the priests. Three: Matthew 5:24, \"Leave there thy gift before the altar... first be reconciled to thy brother,\" cuts our way. Four: Luke 2:22-24 is his parents' offering, made when he was forty days old; and he kept Passover, but no gospel narrates him eating the lamb."
+    },
+    {
+      "side": "against",
+      "tier": "red text · the objection: Jesus ate fish",
+      "ref": "Luke 24:42",
+      "phrase": "a piece of a broiled fish",
+      "note": "The risen Jesus is given \"a piece of a broiled fish, and of an honeycomb,\" and \"he took it, and did eat before them\" (24:42-43). Why it's here: it is the other side's best evidence against a vegetarian Jesus, along with the feeding miracles. The library doesn't need a vegetarian Jesus for the anti-sacrifice case and doesn't claim certainty about his diet. But the fish texts are shakier than they look. When Jesus explains the feeding miracles he mentions only the loaves: \"When I brake the five loaves among five thousand\" (Mark 8:19). Luke 24:42 is unstable in the manuscripts; some add the honeycomb, as the KJV does. And the Syriac Peshitta at Luke 21:34 warns against eating of flesh, a line that isn't in the Greek."
+    },
+    {
+      "side": "against",
+      "tier": "red text · the objection: he kept Passover, so he ate the lamb",
+      "ref": "Luke 22:15",
+      "phrase": "With desire I have desired",
+      "note": "\"With desire I have desired to eat this passover with you before I suffer.\" The next verse: \"I will not any more eat thereof, until it be fulfilled in the kingdom of God\" (22:16). Why it's here: the other side reads it as Jesus eating the Passover lamb, and adds John's \"Lamb of God\" (John 1:29) to say he fulfilled the sacrificial system rather than ended it. But no gospel narrates him eating lamb. What all three Synoptics narrate is a substitution: bread and wine at the central sacrificial meal of the year, the pattern of Melchizedek, who \"brought forth bread and wine\" (Genesis 14:18). \"Lamb of God\" is the Fourth Gospel's framing, not something Jesus says of himself. The gospel the Ebionites used has Jesus say, \"I have not longed with longing to eat meat this Passover with you\" (Epiphanius, Panarion 30,22,4). Most scholars read that as a later change to Luke (Christian Florez, following James Edwards, argues the reverse), so it isn't evidence of what Jesus said. It is evidence of what the community claiming succession from James believed he taught."
+    },
+    {
+      "side": "against",
+      "tier": "red text · the objection: he came to fulfil the Law, and the Law commands sacrifice",
+      "ref": "Matthew 5:17",
+      "phrase": "not come to destroy, but to fulfil",
+      "note": "\"Think not that I am come to destroy the law, or the prophets: I am not come to destroy, but to fulfil.\" Why it's here: the other side argues that the Law commands sacrifice and Jesus came to fulfil the Law, so he can't have opposed it. The prophets answer that first, and harder: \"I spake not unto your fathers, nor commanded them... concerning burnt offerings or sacrifices\" (Jeremiah 7:22); \"who hath required this at your hand\" (Isaiah 1:12); \"He that killeth an ox is as if he slew a man\" (Isaiah 66:3); \"thou desirest not sacrifice\" (Psalm 51:16); \"Have ye offered unto me sacrifices and offerings in the wilderness forty years\" (Amos 5:25); \"what doth the LORD require of thee, but to do justly, and to love mercy\" (Micah 6:8). Jeremiah 8:8 names the mechanism: \"the pen of the scribes is in vain.\" Keeping the Law while rejecting the cult is exactly the prophetic position, the one Jesus endorsed in Mark 12:33-34. The Clementine Homilies later made it a doctrine: \"the written law had added to it certain falsehoods contrary to the law of God\" (2.38)."
+    },
+    {
+      "side": "against",
+      "tier": "Dead Sea Scrolls · the objection is right: Qumran was not anti-sacrifice",
+      "title": "The Temple Scroll and 4QMMT prescribe sacrifice",
+      "path": "christianity/dead-sea-scrolls/Incoming/dead-sea-scrolls-selected-texts.md",
+      "phrase": "4QMMT",
+      "edition": "Wise-Abegg-Cook",
+      "note": "The Temple Scroll (11QT) sets out a full sacrificial calendar for an ideal temple; the Damascus Document regulates altar offerings; 4QMMT argues about correct practice (calendar, purity, the red heifer). The library's own scrolls file describes all of this. Why it's here: the objection is correct, and the card says so. Qumran was a priestly movement that wanted sacrifice done right, not ended. What it gives us is narrower: proof that a literate priestly movement judged the working Temple's sacrifices invalid, withdrew, and put prayer and right conduct in their place (1QS 3:4-7; 8:12-14). That shows Temple rejection was already thinkable in Jesus's world. The claim that God never commanded sacrifice rests on the prophets (Jeremiah 7:22, Amos 5:25, Isaiah 1:11-12), not on the scrolls."
+    },
+    {
+      "side": "other",
+      "tier": "the family · his brother James ate no flesh · held",
+      "title": "Hegesippus on James, in Eusebius, Church History 2.23",
+      "edition": "McGiffert, NPNF series 2 vol. 1 (1890), public domain",
+      "note": "Hegesippus (c. 170), quoted by Eusebius, says of James: \"He was holy from his mother's womb; and he drank no wine nor strong drink, nor did he eat flesh\" (Church History 2.23.5). Why it's here: it is the earliest witness to the diet of anyone in Jesus's own family. Same household, same tradition. It tells us about James, not directly about Jesus's plate. Say \"flesh,\" as the text does, not \"meat.\"",
+      "path": "christianity/Incoming/witnesses-on-flesh-and-sacrifice-selected-texts.md",
+      "phrase": "nor did he eat flesh"
+    },
+    {
+      "side": "other",
+      "tier": "the disciples · Eusebius on wine and meat · held",
+      "title": "Eusebius, Demonstratio Evangelica 3.5",
+      "edition": "Ferrar (1920), public domain in the US",
+      "note": "Eusebius (early 4th century) says the disciples of Jesus \"embraced and persevered in a strenuous and a laborious life, with fasting and abstinence from wine and meat.\" Be exact: he says the disciples, not the twelve apostles, and the phrase sits inside a longer sentence about their way of life, so quote it whole. Why it's here: the church's own historian remembers Jesus's first followers living without wine and meat.",
+      "path": "christianity/Incoming/witnesses-on-flesh-and-sacrifice-selected-texts.md",
+      "phrase": "abstinence from wine and meat"
+    },
+    {
+      "side": "other",
+      "tier": "the successors · Nasaraeans and Nazoraeans · held (Craig Wescoe's compilation)",
+      "title": "Epiphanius, Panarion 18 and 29, the Nasaraeans and Nazoraeans",
+      "path": "christianity/the-nazarenes.md",
+      "phrase": "Panarion",
+      "note": "Epiphanius on the Nasaraeans: \"being Jews, they keep all the observances of the Jews, yet they would not offer sacrifice or partake of anything that has life; among them it was unlawful to eat meat or to offer sacrifice\" (Panarion 18). Keep his two groups apart: Panarion 18 is about the Nasaraeans, a group he places before Jesus, and Panarion 29 about the Nazoraeans of his own day. Why it's here: in the Jewish-Christian stream that claimed succession through James, meat and sacrifice went out together. And the practice lasted: Canon 14 of the Council of Ancyra (314 CE) had to order clergy who abstained from flesh to at least taste it. Councils don't legislate against rare behavior."
+    },
+    {
+      "side": "other",
+      "tier": "Paul's letters · Paul concedes Christians in Rome who eat no meat",
+      "ref": "Romans 14:2",
+      "phrase": "another, who is weak, eateth herbs",
+      "note": "Paul, writing to Rome about 57 CE: \"For one believeth that he may eat all things: another, who is weak, eateth herbs.\" He goes further at 14:21: \"It is good neither to eat flesh, nor to drink wine, nor any thing whereby thy brother stumbleth.\" Why it's here: it is the earliest datable evidence of Christians abstaining from meat, about two decades after Jesus, from someone who disagreed with them and called them weak. It is evidence about the movement, not about Jesus."
+    },
+    {
+      "side": "other",
+      "tier": "Clementine · Jewish-Christian · the true Prophet ends sacrifice · held",
+      "title": "Recognitions 1.37, the true Prophet ends the sacrifices",
+      "path": "christianity/Incoming/clementine-recognitions-full-text.md",
+      "phrase": "who was to reject at once the sacrifices and the place",
+      "edition": "Thomas Smith, ANF vol. 8 (1886), public domain",
+      "note": "The Recognitions say Moses allowed sacrifice for a time (1.36), until the coming of \"the true Prophet, who was to reject at once the sacrifices and the place\"; then \"they who do mercy and righteousness are without sacrifices freed from captivity\" (1.37). Third-century in its present form, drawing on earlier Jewish-Christian material; the source behind 1.27-71 is dated about 150-200 (not held). Why it's here: it is a whole Jewish-Christian theory of sacrifice, with Jesus as the Prophet who ends it. It shows the successors' theology, not Jesus's words."
+    },
+    {
+      "side": "other",
+      "tier": "Clementine · Jewish-Christian · sacrifice means slaughter · held",
+      "title": "Homilies 3.45, sacrifice and slaughter",
+      "path": "christianity/Incoming/clementine-homilies-full-text.md",
+      "phrase": "displeased with the slaughtering of animals",
+      "edition": "Thomas Smith, ANF vol. 8 (1886), public domain",
+      "note": "\"He then who at the first was displeased with the slaughtering of animals, not wishing them to be slain, did not ordain sacrifices as desiring them; nor from the beginning did He require them.\" Why it's here: it joins the two halves of the card. In this Jewish-Christian text the objection to sacrifice is an objection to killing animals, which ties the anti-sacrifice line to the meatless table of James and his successors. The successors' theology, not Jesus's words."
+    },
+    {
+      "side": "other",
+      "tier": "Clementine · Jewish-Christian · how Peter ate · held",
+      "title": "Homilies 12.6, Peter's table",
+      "path": "christianity/Incoming/clementine-homilies-full-text.md",
+      "phrase": "I use only bread and olives, and rarely pot-herbs",
+      "edition": "Peter Peterson, ANF vol. 8 (1886), public domain",
+      "note": "Peter, in this text, describes his \"manner of life, that I use only bread and olives, and rarely pot-herbs.\" Why it's here: it shows how the Jewish-Christian tradition that claimed Peter remembered its leaders eating. A memory of the movement, not a first-hand report."
+    },
+    {
+      "side": "other",
+      "tier": "early church · Clement of Alexandria on Matthew, a disinterested witness · held",
+      "title": "Clement of Alexandria, Paedagogus 2.1, on Matthew",
+      "path": "christianity/Incoming/witnesses-on-flesh-and-sacrifice-selected-texts.md",
+      "phrase": "the apostle Matthew partook of seeds, and nuts, and vegetables, without flesh",
+      "edition": "William Wilson, ANF vol. 2 (1885), public domain",
+      "note": "Clement, about 200 CE: \"the apostle Matthew partook of seeds, and nuts, and vegetables, without flesh.\" Read it with the lines that follow, where Clement calls the use of food \"indifferent to us.\" Why it's here: Clement reports the tradition about Matthew without sharing the practice. That makes him a better witness, not a worse one: he had no reason to invent it."
+    },
+    {
+      "side": "other",
+      "tier": "early church · a council orders clergy to taste flesh · held",
+      "title": "Council of Ancyra (314), Canon 14",
+      "path": "christianity/Incoming/witnesses-on-flesh-and-sacrifice-selected-texts.md",
+      "phrase": "presbyters and deacons who abstain from flesh shall taste of it",
+      "edition": "Henry Percival, NPNF series 2 vol. 14 (1900), public domain",
+      "note": "Canon 14 of the Council of Ancyra (314): \"presbyters and deacons who abstain from flesh shall taste of it, and afterwards, if they shall so please, may abstain. But if they disdain it, and will not even eat herbs served with flesh, but disobey the canon, let them be removed from their order.\" Apostolic Canons 51 and 53, in the same file, separate abstaining \"by way of religious restraint\" from abstaining \"as abhorring\" flesh. The Greek of this canon is disputed, and the translator says so. Why it's here: councils legislate against what is happening. In 314 enough clergy refused meat that a council had to rule on it."
+    },
+    {
+      "side": "other",
+      "tier": "Clementine · Jewish-Christian · the Temple falls for its sacrifices · held",
+      "title": "Recognitions 1.64, the Temple falls for the sacrifices",
+      "path": "christianity/Incoming/clementine-recognitions-full-text.md",
+      "phrase": "time for offering victims is now past, therefore the temple shall be",
+      "edition": "Thomas Smith, ANF vol. 8 (1886), public domain",
+      "note": "Peter, in the Recognitions: \"because ye will not acknowledge that the time for offering victims is now past, therefore the temple shall be destroyed.\" From the source behind Recognitions 1.27-71, dated about 150-200 (not held). Why it's here: the successors read the Temple's fall as the result of keeping sacrifice past its time. Their theology, not Jesus's words."
+    }
   ],
   "goDeeper": [
-    {"title": "Every anti-sacrifice passage in the Hebrew Bible, century by century", "path": "christianity/prophetic-tradition-against-sacrifice.md"},
-    {"title": "The full apostolic and patristic evidence table, plus the honest fish section", "path": "christianity/biblical-case-for-vegetarian-jesus.md"},
-    {"title": "The Jewish-Christian gospel fragments, with the correct Panarion 30.22.4 attribution", "path": "christianity/hebrew-gospel-of-matthew.md"},
-    {"title": "The Nazarenes: the patristic passages compiled (Craig Wescoe)", "path": "christianity/the-nazarenes.md"},
-    {"title": "Didache 9-10 against 1 Corinthians 11, side by side", "path": "christianity/didache-eucharist-vs-pauline-eucharist.md"},
-    {"title": "The deep pass on the single claim: a Nazarene sect that rejected sacrifice and flesh", "path": "questions/nazarene-sect-sacrifice-and-diet.md"},
-    {"title": "James as the control sample for Jesus's own practice", "path": "christianity/james-the-just-key-to-understanding-jesus.md"}
+    {
+      "title": "Every anti-sacrifice passage in the Hebrew Bible, century by century",
+      "path": "christianity/prophetic-tradition-against-sacrifice.md"
+    },
+    {
+      "title": "The full apostolic and patristic evidence table, plus the honest fish section",
+      "path": "christianity/biblical-case-for-vegetarian-jesus.md"
+    },
+    {
+      "title": "The Jewish-Christian gospel fragments, with the correct Panarion 30.22.4 attribution",
+      "path": "christianity/hebrew-gospel-of-matthew.md"
+    },
+    {
+      "title": "The Nazarenes: the patristic passages compiled (Craig Wescoe)",
+      "path": "christianity/the-nazarenes.md"
+    },
+    {
+      "title": "Didache 9-10 against 1 Corinthians 11, side by side",
+      "path": "christianity/didache-eucharist-vs-pauline-eucharist.md"
+    },
+    {
+      "title": "The deep pass on the single claim: a Nazarene sect that rejected sacrifice and flesh",
+      "path": "questions/nazarene-sect-sacrifice-and-diet.md"
+    },
+    {
+      "title": "James as the control sample for Jesus's own practice",
+      "path": "christianity/james-the-just-key-to-understanding-jesus.md"
+    }
   ],
-  "next": ["blood-atonement-and-salvation", "jesus-and-the-torah", "essene-nazarene-origins"]
+  "next": [
+    "blood-atonement-and-salvation",
+    "jesus-and-the-torah",
+    "essene-nazarene-origins"
+  ]
 }

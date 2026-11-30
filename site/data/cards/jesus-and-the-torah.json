@@ -5,12 +5,42 @@
   "question": "What did Jesus teach about the Law?",
   "subtitle": "",
   "card": "questions/jesus-and-the-torah.md",
-  "aliases": ["did Jesus abolish the law", "did Jesus keep the Torah", "fulfill the law", "faith vs works", "Sabbath", "food laws", "Mark 7 all foods clean", "jot and tittle", "weightier matters of the law", "do Christians have to keep the law", "Moses' seat"],
+  "aliases": [
+    "did Jesus abolish the law",
+    "did Jesus keep the Torah",
+    "fulfill the law",
+    "faith vs works",
+    "Sabbath",
+    "food laws",
+    "Mark 7 all foods clean",
+    "jot and tittle",
+    "weightier matters of the law",
+    "do Christians have to keep the law",
+    "Moses' seat"
+  ],
   "finding": "Jesus was a Torah-observant Jewish teacher who intensified the Law's ethical core and subordinated its cultic and purity apparatus to that core. He never abolished it and never declared it void; he ranked it. Where ritual and mercy collide, mercy is what the ritual was for. That is not antinomianism and not abolition; it is a recognizably Jewish prophetic argument conducted inside the covenant. It matters for everything else on these cards, because it means the \"faith versus works\" frame was never Jesus's question. His question was never whether to keep Torah. It was which part of it is load-bearing, and he answered out loud, more than once, with justice, mercy and faithfulness.",
   "findingLinks": [
-    {"words": "He never abolished it and never declared it void", "sources": ["Matthew 5:17-20", "Luke 16:17"]},
-    {"words": "mercy is what the ritual was for", "sources": ["Matthew 12:7", "Mark 2:27", "Mark 3:4"]},
-    {"words": "justice, mercy and faithfulness", "sources": ["Matthew 23:23"]}
+    {
+      "words": "He never abolished it and never declared it void",
+      "sources": [
+        "Matthew 5:17-20",
+        "Luke 16:17"
+      ]
+    },
+    {
+      "words": "mercy is what the ritual was for",
+      "sources": [
+        "Matthew 12:7",
+        "Mark 2:27",
+        "Mark 3:4"
+      ]
+    },
+    {
+      "words": "justice, mercy and faithfulness",
+      "sources": [
+        "Matthew 23:23"
+      ]
+    }
   ],
   "oneLiners": [
     "He didn't lower the bar. Read Matthew 5:20: the Pharisees weren't righteous enough.",
@@ -25,33 +55,173 @@
     "Don't say Jesus addressed Gentiles on Sabbath and food laws. He didn't. James did (Acts 15), and the Didache gives a graduated answer.",
     "Don't pretend Jesus voided Torah. The leper verse wrecks that reading, which is our reading's opponent, not ours."
   ],
-  "boardLabels": {"for": "FOR", "against": "AGAINST · READ THESE FIRST", "other": "THE OTHER STACK · the earliest Jewish-Christian reading"},
+  "boardLabels": {
+    "for": "HE KEPT IT AND RANKED IT · his own words on the Law",
+    "against": "HE SET IT ASIDE · READ THESE FIRST",
+    "other": "THE EARLIEST JEWISH-CHRISTIAN READING · the Clementines"
+  },
   "sources": [
-    {"side": "for", "tier": "red text · Q", "ref": "Matthew 5:17-20", "phrase": "one jot or one tittle", "note": "Not to abolish but to fulfil; not one jot or tittle passes; and \"except your righteousness shall exceed the righteousness of the scribes and Pharisees.\" The problem with the Pharisees is not enough righteousness. Then the Sermon makes every commandment harder: murder → anger, adultery → the look, eye for eye → no retaliation."},
-    {"side": "for", "tier": "red text · Q · independent", "ref": "Luke 16:17", "phrase": "one tittle of the law to fail", "note": "The jot-and-tittle saying is in Luke independently, which puts it in Q, upstream of both evangelists. Our method keeps it against our interest."},
-    {"side": "for", "tier": "red text · the thesis in one verse", "ref": "Matthew 23:23", "phrase": "and not to leave the other undone", "note": "Weightier matters of the law: judgment, mercy, faith. A comparative, inside the law. And the final clause forecloses the antinomian reading: he does not tell them to stop tithing herbs. Quote the last clause every time."},
-    {"side": "for", "tier": "red text", "ref": "Matthew 12:7", "phrase": "I will have mercy, and not sacrifice", "note": "A Sabbath halakhic dispute settled by a prophet's ranking principle. He is not waving the Law off; he is arguing a case within it, from scripture, the way a Jewish teacher argues."},
-    {"side": "for", "tier": "red text · earliest gospel", "ref": "Mark 2:27", "phrase": "The sabbath was made for man", "note": "He defends the grain-plucking from David and the shewbread (1 Samuel 21): a Torah precedent. Legal reasoning, not dismissal. He states the day's purpose; he does not abolish it."},
-    {"side": "for", "tier": "red text · earliest gospel", "ref": "Mark 3:4", "phrase": "to do good on the sabbath days", "note": "\"Is it lawful to do good on the sabbath days, or to do evil? to save life, or to kill?\" The position that human need overrides ritual obligation is a position in Jewish law, with rabbinic parallels."},
-    {"side": "for", "tier": "Thomas · Lambdin", "title": "Gospel of Thomas 27", "path": "christianity/Incoming/gospel-of-thomas-full-text.md", "phrase": "observe the Sabbath as a Sabbath", "edition": "Lambdin", "note": "Thomas keeps the Sabbath as a live category, independently."},
-    {"side": "for", "tier": "red text · earliest gospel", "ref": "Mark 12:34", "phrase": "Thou art not far from the kingdom of God", "note": "Both halves of the greatest commandment are quotations from Torah (Deuteronomy 6:4-5; Leviticus 19:18). The scribe adds that this is \"more than all whole burnt offerings and sacrifices,\" and Jesus commends him. An argument among Jews about Torah, not a repudiation of it."},
-    {"side": "for", "tier": "Thomas · Lambdin", "title": "Gospel of Thomas 6, 53, 89", "path": "christianity/Incoming/gospel-of-thomas-full-text.md", "phrase": "true circumcision in spirit", "edition": "Lambdin", "note": "Asked about fasting, prayer, alms, diet (6), circumcision (53), washing the cup (89), he redirects to the interior every time. Thomas 53 does not say circumcision is sin; it relocates it. Relocation, not abolition. That is the pattern everywhere."},
-    {"side": "against", "tier": "red text · triple-attested · the hardest text on the card", "ref": "Matthew 8:4", "phrase": "offer the gift that Moses commanded", "note": "He puts a healed man into the sacrificial system. Concede it completely. It is a civil-status statute (Leviticus 13-14: the priest certifies reentry), \"for a testimony unto them,\" and it wrecks the \"Jesus abolished the Law\" reading. Then the line that matters: he never once sends anyone to the Temple to purchase forgiveness. Civil statute obeyed; sin-atonement machinery bypassed (Mark 2:5; Luke 7:48)."},
-    {"side": "against", "tier": "red text · earliest gospel · Mark's aside", "ref": "Mark 7:19", "phrase": "purging all meats", "note": "\"Thus he declared all foods clean.\" The clause is Mark's aside; Matthew copies the pericope (15:1-20) and the comment isn't there. But don't rest on that: the underlying saying is early and we accept it (Thomas 14; Q/Luke 10:8). It is about ritual defilement, not ethics: the question was handwashing. A thing can be ritually clean and still be wrong to do."},
-    {"side": "against", "tier": "Thomas · Lambdin · we accept it", "title": "Gospel of Thomas 14", "path": "christianity/Incoming/gospel-of-thomas-full-text.md", "phrase": "what goes into your mouth will not defile you", "edition": "Lambdin", "note": "The purity principle, independently attested. Our case about killing animals was never a kosher case; it is a non-harm case built on Isaiah 66:3, Hosea 6:6 and the Temple action. Acts 15's four decrees are a restriction on killing and blood, not a kosher code either."},
-    {"side": "against", "tier": "red text · the tension inside one gospel", "ref": "Matthew 23:2-3", "phrase": "Moses' seat", "note": "\"Do whatever they teach you\" vs. Matthew 15's attack on their tradition. The tension resolves on a distinction Jesus draws: 23:2-3 affirms the seat and the next thirty verses attack the occupants; 15:1-20 contests the paradosis, the handed-down tradition, and defends written Torah against it (15:6). Written Torah affirmed; scribal accretion contested; hypocrisy flayed."},
-    {"side": "against", "tier": "red text", "ref": "Matthew 15:6", "phrase": "of none effect by your tradition", "note": "\"Ye have made the commandment of God of none effect by your tradition.\" Korban vows and handwashing. He defends the written law against the superstructure."},
-    {"side": "against", "tier": "early church · the graduated answer", "title": "Didache 6:2-3", "path": "christianity/Incoming/didache-full-text.md", "phrase": "then do what you can", "edition": "Richardson (1953)", "note": "\"So are Christians obligated to keep the Sabbath and the food laws?\" Jesus never addressed Gentiles on this; James did (Acts 15), and the oldest church manual gives a graduated answer: bear what you can of the yoke; about food, undertake what you can; keep strictly from idol-meat. A floor and a direction of travel."},
-    {"side": "other", "tier": "Clementine Recognitions · ANF, public domain", "title": "Recognitions 1.36, sacrifice as a concession", "path": "christianity/Incoming/clementine-recognitions-full-text.md", "phrase": "deeply ingrained", "edition": "Thomas Smith, ANF vol. 8 (1886)", "note": "Moses \"allowed them indeed to sacrifice, but permitted it to be done only to God, that by any means he might cut off one half of the deeply ingrained evil.\" Second-century Jewish Christianity read Jesus as a Torah-ranker: the ethical core is the law, the cult a concession."},
-    {"side": "other", "tier": "Clementine Homilies · ANF, public domain", "title": "Homilies 3.51 on Matthew 5:17", "path": "christianity/Incoming/clementine-homilies-full-text.md", "phrase": "did not belong to the law", "edition": "Thomas Smith, ANF vol. 8 (1886)", "note": "\"The things which He destroyed did not belong to the law.\" This reading is not a 21st-century invention."}
+    {
+      "side": "for",
+      "tier": "red text · not to destroy, but to fulfil",
+      "ref": "Matthew 5:17-20",
+      "phrase": "one jot or one tittle",
+      "note": "\"Think not that I am come to destroy the law, or the prophets: I am not come to destroy, but to fulfil.\" Then \"one jot or one tittle shall in no wise pass from the law\" (5:18), and \"except your righteousness shall exceed the righteousness of the scribes and Pharisees, ye shall in no case enter into the kingdom of heaven\" (5:20). The problem with the Pharisees is not enough righteousness. Then the Sermon makes every commandment harder: murder becomes anger, adultery the look, eye for eye no retaliation. One honest limit: critics read 5:17 and 5:19 as Matthew's framing, so lean on 5:18, which Luke has too. Why it's here: in his own words he did not come to abolish the Law, and he raised the bar."
+    },
+    {
+      "side": "for",
+      "tier": "red text · Q · the same saying in Luke",
+      "ref": "Luke 16:17",
+      "phrase": "one tittle of the law to fail",
+      "note": "\"it is easier for heaven and earth to pass, than one tittle of the law to fail.\" This is the saying of Matthew 5:18, \"one jot or one tittle shall in no wise pass from the law,\" found in Luke independently. That puts it in Q, older than both gospels. Why it's here: it answers the charge that Matthew 5:17-19 is only Matthew's Torah-keeping community talking. The core saying has a witness outside Matthew, which is more than Matthew 28:19's formula has."
+    },
+    {
+      "side": "for",
+      "tier": "red text · the weightier matters, and the last clause",
+      "ref": "Matthew 23:23",
+      "phrase": "and not to leave the other undone",
+      "note": "\"ye pay tithe of mint and anise and cummin, and have omitted the weightier matters of the law, judgment, mercy, and faith: these ought ye to have done, and not to leave the other undone.\" Weightier is a comparative, inside the law. And the last clause rules out the antinomian reading: he doesn't tell them to stop tithing herbs. Luke 11:42 has the same clause, \"these ought ye to have done, and not to leave the other undone.\" Quote the last clause every time. Why it's here: the card's thesis in one verse from his mouth. He ranks the Law; he doesn't drop any of it."
+    },
+    {
+      "side": "for",
+      "tier": "red text · a Sabbath case settled by Hosea",
+      "ref": "Matthew 12:7",
+      "phrase": "I will have mercy, and not sacrifice",
+      "note": "His disciples have plucked grain on the Sabbath. He answers: \"if ye had known what this meaneth, I will have mercy, and not sacrifice, ye would not have condemned the guiltless,\" quoting Hosea 6:6, \"For I desired mercy, and not sacrifice.\" Why it's here: a Sabbath legal dispute settled by a prophet's ranking principle. He isn't waving the Law off; he argues a case within it, from scripture, the way a Jewish teacher argues."
+    },
+    {
+      "side": "for",
+      "tier": "red text · earliest gospel · a Torah precedent",
+      "ref": "Mark 2:27",
+      "phrase": "The sabbath was made for man",
+      "note": "\"The sabbath was made for man, and not man for the sabbath.\" To defend the grain-plucking he cites David, who \"did eat the shewbread, which is not lawful to eat but for the priests\" (2:26; 1 Samuel 21). Why it's here: legal reasoning from a precedent in scripture, not dismissal. He states the day's purpose; he does not abolish it."
+    },
+    {
+      "side": "for",
+      "tier": "red text · earliest gospel · need over ritual, a Jewish position",
+      "ref": "Mark 3:4",
+      "phrase": "to do good on the sabbath days",
+      "note": "Before healing on the Sabbath he asks: \"Is it lawful to do good on the sabbath days, or to do evil? to save life, or to kill?\" Why it's here: the view that human need overrides ritual obligation is a position inside Jewish law, with rabbinic parallels. He is arguing from within the Law, not against it."
+    },
+    {
+      "side": "for",
+      "tier": "Thomas · Lambdin · the Sabbath kept",
+      "title": "Gospel of Thomas 27",
+      "path": "christianity/Incoming/gospel-of-thomas-full-text.md",
+      "phrase": "observe the Sabbath as a Sabbath",
+      "edition": "Lambdin",
+      "note": "\"If you do not observe the Sabbath as a Sabbath, you will not see the father.\" Why it's here: an independent tradition outside the gospels in which Jesus treats the Sabbath as a live command, not a retired one."
+    },
+    {
+      "side": "for",
+      "tier": "red text · earliest gospel · a scribe agrees, Jesus commends him",
+      "ref": "Mark 12:34",
+      "phrase": "Thou art not far from the kingdom of God",
+      "note": "Asked for the first commandment, Jesus gives two, both quoted from Torah: \"Hear, O Israel; The Lord our God is one Lord\" with love of God (Deuteronomy 6:4-5), and \"Thou shalt love thy neighbour as thyself\" (Leviticus 19:18). The scribe adds that this \"is more than all whole burnt offerings and sacrifices\" (12:33). Jesus tells him: \"Thou art not far from the kingdom of God.\" Why it's here: a scribe ranks love above sacrifice and Jesus commends him for it. This is an argument among Jews about Torah, not a repudiation of it."
+    },
+    {
+      "side": "for",
+      "tier": "Thomas · Lambdin · relocation, not abolition",
+      "title": "Gospel of Thomas 6, 53, 89",
+      "path": "christianity/Incoming/gospel-of-thomas-full-text.md",
+      "phrase": "true circumcision in spirit",
+      "edition": "Lambdin",
+      "note": "The disciples ask, \"Do you want us to fast? How shall we pray? Shall we give alms? What diet shall we observe?\" He answers, \"Do not tell lies, and do not do what you hate\" (6). On circumcision: \"the true circumcision in spirit has become completely profitable\" (53). On washing: \"Why do you wash the outside of the cup?\" (89). Every time he turns the ritual question inward. Thomas 53 does not call circumcision sin; it relocates it. Why it's here: independent witness outside the first three gospels to the same move. Relocation, not abolition, is the pattern everywhere."
+    },
+    {
+      "side": "against",
+      "tier": "red text · triple-attested · the hardest text on the card",
+      "ref": "Matthew 8:4",
+      "phrase": "offer the gift that Moses commanded",
+      "note": "To a healed leper: \"shew thyself to the priest, and offer the gift that Moses commanded, for a testimony unto them.\" He puts a man into the sacrificial system, and we concede it completely. It is a civil-status law: in Leviticus 13-14 the priest certifies a person's return to the community, and nothing in the errand concerns forgiveness of sins. It also wrecks the reading that Jesus abolished the Law, which was never our reading. Then the line that matters: he never sends anyone to the Temple to buy forgiveness. He forgives directly, with no altar and no priest: \"Son, thy sins be forgiven thee\" (Mark 2:5); \"Thy sins are forgiven\" (Luke 7:48). Why it's here: it is the other side's strongest text for a Jesus bound to the Temple cult. Civil statute obeyed; the machinery of atonement for sin bypassed."
+    },
+    {
+      "side": "against",
+      "tier": "red text · earliest gospel · Mark's aside",
+      "ref": "Mark 7:19",
+      "phrase": "purging all meats",
+      "note": "The objection: Mark says he declared all foods clean. The KJV puts it inside Jesus's own sentence: food \"entereth not into his heart, but into the belly, and goeth out into the draught, purging all meats.\" But the oldest manuscripts have a masculine participle, katharizōn, so the clause is the narrator's comment; and Matthew copies the scene (15:1-20) and leaves the comment out. Don't rest on that, though: the saying underneath is early and we accept it (Thomas 14; Luke 10:8, \"eat such things as are set before you\"). It is about ritual defilement: the question was handwashing (Mark 7:2, 5). Why it's here: it is the other side's best text for a Jesus who set the food laws aside. The answer is that a thing can be ritually clean and still be wrong to do."
+    },
+    {
+      "side": "against",
+      "tier": "Thomas · Lambdin · we accept it",
+      "title": "Gospel of Thomas 14",
+      "path": "christianity/Incoming/gospel-of-thomas-full-text.md",
+      "phrase": "what goes into your mouth will not defile you",
+      "edition": "Lambdin",
+      "note": "\"For what goes into your mouth will not defile you, but that which issues from your mouth - it is that which will defile you.\" Matthew 15:11 has the same: \"Not that which goeth into the mouth defileth a man.\" The purity principle, independently attested, and we accept it. Our case about killing animals was never a kosher case; it is a non-harm case built on Isaiah 66:3, Hosea 6:6 and the Temple action. And Acts 15's four decrees (idol-meat, blood, strangled meat, porneia) restrict killing and blood; they are not a kosher code either. Why it's here: it is real evidence that Jesus set ritual purity below the heart, and we accept it. It fits the card: he ranks purity beneath the ethical core, and a non-harm case never rested on purity rules."
+    },
+    {
+      "side": "against",
+      "tier": "red text · Matthew 23 and Matthew 15 in tension",
+      "ref": "Matthew 23:2-3",
+      "phrase": "Moses' seat",
+      "note": "\"The scribes and the Pharisees sit in Moses' seat: All therefore whatsoever they bid you observe, that observe and do; but do not ye after their works: for they say, and do not.\" Yet in Matthew 15 he says \"Thus have ye made the commandment of God of none effect by your tradition\" (15:6). The tension resolves on a distinction he draws. Here he affirms the seat, and the next thirty verses attack the people sitting in it. Matthew 15 contests the paradosis, the handed-down tradition (korban vows, handwashing), and defends written Torah against it. Why it's here: it is the other side's evidence that Jesus contradicts himself in one gospel. Written Torah affirmed; scribal additions contested; hypocrisy flayed."
+    },
+    {
+      "side": "against",
+      "tier": "red text · the commandment against the tradition",
+      "ref": "Matthew 15:6",
+      "phrase": "of none effect by your tradition",
+      "note": "\"Thus have ye made the commandment of God of none effect by your tradition.\" The subject is korban vows and handwashing: \"Why do thy disciples transgress the tradition of the elders?\" (15:2). Read with Matthew 23:3, \"whatsoever they bid you observe, that observe and do.\" Why it's here: it is cited as Jesus rejecting the Law's teachers, but what he defends here is the written commandment of God, against the tradition built on top of it."
+    },
+    {
+      "side": "against",
+      "tier": "Didache · the graduated answer",
+      "title": "Didache 6:2-3",
+      "path": "christianity/Incoming/didache-full-text.md",
+      "phrase": "then do what you can",
+      "edition": "Richardson (1953)",
+      "note": "The question: so are Christians obligated to keep the Sabbath and the food laws? Jesus never addressed Gentiles on this, so we don't pretend he did. James did (Acts 15), and the oldest church manual gives a graduated answer: \"If you can bear the Lord's full yoke, you will be perfect. But if you cannot, then do what you can. Now about food: undertake what you can. But keep strictly away from what is offered to idols.\" Why it's here: the earliest practice for Gentiles was a floor and a direction of travel, not all of it or none of it."
+    },
+    {
+      "side": "other",
+      "tier": "Clementine Recognitions · sacrifice as a concession",
+      "title": "Recognitions 1.36, sacrifice as a concession",
+      "path": "christianity/Incoming/clementine-recognitions-full-text.md",
+      "phrase": "deeply ingrained",
+      "edition": "Thomas Smith, ANF vol. 8 (1886)",
+      "note": "Moses, seeing that sacrifice to idols was deeply ingrained in the people from Egypt, \"allowed them indeed to sacrifice, but permitted it to be done only to God, that by any means he might cut off one half of the deeply ingrained evil, leaving the other half to be corrected by another, and at a future time.\" Why it's here: second-century Jewish Christianity read the Law the way the card says Jesus ranked it: the ethical core is the law, and the sacrificial cult was a concession."
+    },
+    {
+      "side": "other",
+      "tier": "Clementine Homilies · on Matthew 5:17",
+      "title": "Homilies 3.51 on Matthew 5:17",
+      "path": "christianity/Incoming/clementine-homilies-full-text.md",
+      "phrase": "did not belong to the law",
+      "edition": "Thomas Smith, ANF vol. 8 (1886)",
+      "note": "On Jesus's words in Matthew 5:17, \"Think not that I am come to destroy the law,\" the Homilies say: \"and yet that He appeared to be destroying it, is the part of one intimating that the things which He destroyed did not belong to the law.\" Why it's here: an early Jewish-Christian reading in which whatever Jesus set aside was never really the Law. This reading is not a 21st-century invention."
+    }
   ],
   "goDeeper": [
-    {"title": "The \"you have heard it said\" pattern, the purity sayings, and the Sabbath passages in sequence", "path": "christianity/old-testament-through-jesus-lens.md"},
-    {"title": "What James actually ruled, and why the four decrees are not a kosher code", "path": "christianity/acts-15-james-four-decrees.md"},
-    {"title": "Hosea, Amos, Micah, Isaiah, Jeremiah, Psalms, by century", "path": "christianity/prophetic-tradition-against-sacrifice.md"},
-    {"title": "The Clementine Recognitions, primary source: chapters 36-39", "path": "christianity/Incoming/clementine-recognitions-full-text.md"},
-    {"title": "The Clementine Homilies, primary source: Homily 3.51", "path": "christianity/Incoming/clementine-homilies-full-text.md"},
-    {"title": "Q 16:16-18 on the law; Q 10:8 on \"eat what is set before you\"", "path": "christianity/Incoming/q-source-reconstruction.md"}
+    {
+      "title": "The \"you have heard it said\" pattern, the purity sayings, and the Sabbath passages in sequence",
+      "path": "christianity/old-testament-through-jesus-lens.md"
+    },
+    {
+      "title": "What James actually ruled, and why the four decrees are not a kosher code",
+      "path": "christianity/acts-15-james-four-decrees.md"
+    },
+    {
+      "title": "Hosea, Amos, Micah, Isaiah, Jeremiah, Psalms, by century",
+      "path": "christianity/prophetic-tradition-against-sacrifice.md"
+    },
+    {
+      "title": "The Clementine Recognitions, primary source: chapters 36-39",
+      "path": "christianity/Incoming/clementine-recognitions-full-text.md"
+    },
+    {
+      "title": "The Clementine Homilies, primary source: Homily 3.51",
+      "path": "christianity/Incoming/clementine-homilies-full-text.md"
+    },
+    {
+      "title": "Q 16:16-18 on the law; Q 10:8 on \"eat what is set before you\"",
+      "path": "christianity/Incoming/q-source-reconstruction.md"
+    }
   ],
-  "next": ["sacrifice-culture-vegetarian-jesus", "method-and-criteria", "pauls-legitimacy"]
+  "next": [
+    "sacrifice-culture-vegetarian-jesus",
+    "method-and-criteria",
+    "pauls-legitimacy"
+  ]
 }

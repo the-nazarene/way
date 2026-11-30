@@ -20,10 +20,32 @@
   ],
   "finding": "Paul never met the living Jesus, and he grounds the authority of his gospel in private revelation rather than in anything handed to him by the men who did: \"not of man, neither was I taught it.\" He wrote the only surviving body of Christian theology that almost never quotes Jesus. He reversed in writing a ruling James had given with him in the room, and the Jewish-Christian communities with direct lineage to that church named him an opponent. This is not a claim about his character; nothing here requires him to be a fraud. The claim is structural: Paul's gospel has a different source and a different content from the teaching of Jesus. He is a primary source for Paul's theology, and not a source for what Jesus taught.",
   "findingLinks": [
-    {"words": "not of man, neither was I taught it", "sources": ["Galatians 1:11-12"]},
-    {"words": "rather than in anything handed to him by the men who did", "sources": ["Galatians 2:6"]},
-    {"words": "He reversed in writing a ruling James had given with him in the room", "sources": ["Acts 15:19-20", "1 Corinthians 10:25"]},
-    {"words": "the Jewish-Christian communities with direct lineage to that church", "sources": ["Epistle of Peter to James 2 (Clementine Homilies)", "Clementine Recognitions 1.70-71"]}
+    {
+      "words": "not of man, neither was I taught it",
+      "sources": [
+        "Galatians 1:11-12"
+      ]
+    },
+    {
+      "words": "rather than in anything handed to him by the men who did",
+      "sources": [
+        "Galatians 2:6"
+      ]
+    },
+    {
+      "words": "He reversed in writing a ruling James had given with him in the room",
+      "sources": [
+        "Acts 15:19-20",
+        "1 Corinthians 10:25"
+      ]
+    },
+    {
+      "words": "the Jewish-Christian communities with direct lineage to that church",
+      "sources": [
+        "Epistle of Peter to James 2 (Clementine Homilies)",
+        "Clementine Recognitions 1.70-71"
+      ]
+    }
   ],
   "oneLiners": [
     "Paul told us himself what his gospel rested on: \"not of man, neither was I taught it.\" That's the quote, in his own letter.",
@@ -37,49 +59,170 @@
     "\"Deuteronomy 18:22 convicts him.\" That's a character argument and we don't need one. The structural point is enough.",
     "Quoting Acts where it suits us and dismissing it where it doesn't. State the rule up front: Acts is weighted where it embarrasses its own harmonizing agenda; where Acts and the letters conflict, the letters win."
   ],
-  "boardLabels": {"for": "FOR", "against": "AGAINST · READ THESE FIRST", "other": "THE OTHER STACK"},
+  "boardLabels": {
+    "for": "NOT A SOURCE FOR JESUS · Paul's own words, James's ruling",
+    "against": "YES, RELIABLE · READ THESE FIRST",
+    "other": "PAUL IN HIS OWN TERMS · faith, works and the Law"
+  },
   "sources": [
-    {"side": "for", "tier": "Paul's own letter", "ref": "Galatians 1:11-12", "phrase": "neither was I taught it",
-     "note": "He locates his gospel's authority in revelation, not in transmission from the eyewitnesses. Read on: \"neither went I up to Jerusalem to them which were apostles before me\" (1:17)."},
-    {"side": "for", "tier": "Paul's own letter", "ref": "Galatians 2:6", "phrase": "added nothing to me",
-     "note": "Of the Jerusalem pillars. Every clause of the paragraph minimizes dependence: not immediately, not to the apostles, three years later, fifteen days, only James, and then \"added nothing.\" That is his claim, not ours."},
-    {"side": "for", "tier": "Paul's own letter", "ref": "1 Corinthians 15:3-7", "phrase": "that which I also received",
-     "note": "The one place he unambiguously transmits received material is a creed and an appearance list, not teaching. Across the undisputed letters he cites a saying of Jesus about twice: divorce (1 Cor 7:10-11) and support for preachers (1 Cor 9:14), plus the Supper words, which he credits \"of the Lord\" (11:23). No parables, no Sermon on the Mount, no Matthew 25."},
-    {"side": "for", "tier": "Acts · weighted where it embarrasses its own agenda", "ref": "Acts 15:19-20", "phrase": "abstain from pollutions of idols",
-     "note": "James presides and decides; Paul does not overrule him in the room. Luke has no motive to invent Jerusalem constraining Paul."},
-    {"side": "for", "tier": "Paul's own letter", "ref": "1 Corinthians 10:25", "phrase": "Whatsoever is sold in the shambles",
-     "note": "Then, in his letters, he reverses the first decree outright."},
-    {"side": "for", "tier": "Jerusalem church", "ref": "James 2:24", "phrase": "not by faith only",
-     "note": "Jesus's brother answers the same question the other way, and names the formula he is denying. Luther's resolution was to call James \"an epistle of straw\" rather than question Paul."},
-    {"side": "for", "tier": "Jewish-Christian tradition · not first-century", "title": "Epistle of Peter to James 2 (Clementine Homilies)", "path": "christianity/Incoming/clementine-homilies-full-text.md", "phrase": "the man who is my enemy", "edition": "Ante-Nicene Fathers vol. 8 (1886), translated by Thomas Smith, public domain",
-     "note": "Communities claiming descent from the Jerusalem church preserved a tradition in which Peter's authority and a visionary apostle's authority were in direct conflict. Cited for that, not as eyewitness history. See also Homilies 17.19."},
-    {"side": "for", "tier": "Jewish-Christian tradition · second-century source", "title": "Clementine Recognitions 1.70-71", "path": "christianity/Incoming/clementine-recognitions-full-text.md", "phrase": "threw him headlong from the top", "edition": "Rev. Thomas Smith, Ante-Nicene Fathers vol. 8 (1886), from Rufinus's Latin, public domain",
-     "note": "\"That enemy\" throws James from the Temple steps, then takes a commission from Caiaphas to Damascus (1.71). Unnamed, but the commission is Saul's in Acts 9. Specialists date this source to about 150-200: a counter-history to Acts from the James side, not eyewitness history."},
-    {"side": "for", "tier": "Thomas · Lambdin", "title": "Gospel of Thomas 12", "path": "christianity/Incoming/gospel-of-thomas-full-text.md", "phrase": "James the righteous", "edition": "Lambdin, in Robinson (ed.), The Nag Hammadi Library",
-     "note": "Jesus appointing James. Cite as an independent sayings tradition, not a 50s-CE text; James's primacy stands on Acts 15, Galatians 2, Hegesippus and Josephus without it."},
-    {"side": "against", "tier": "Paul's own letter", "ref": "Galatians 1:18-19", "phrase": "went up to Jerusalem to see Peter",
-     "note": "\"He spent fifteen days with Peter and met James. That destroys your premise.\" Correct, and we raise it ourselves. The verb is historēsai, to make inquiry. The paragraph's every clause minimizes what he owed the visit, and the letters show what didn't come back from it: Jesus's sayings."},
-    {"side": "against", "tier": "Paul's own letter", "ref": "Galatians 2:9", "phrase": "the right hands of fellowship",
-     "note": "\"The pillars accepted him.\" Paul's own account of a meeting whose outcome he then overrode in practice. Acts 21:20-25 has Jerusalem still anxious about him a decade later, asking him to prove publicly that he isn't teaching Jews to abandon Moses."},
-    {"side": "against", "tier": "disputed authorship", "ref": "2 Peter 3:15-16", "phrase": "our beloved brother Paul",
-     "note": "\"Peter personally endorses him.\" The most widely doubted book in the New Testament; conservative scholars defend Petrine authorship, critical scholars date it late. On anyone's dating, the passage concedes Paul's letters contain \"things hard to be understood, which they that are unlearned and unstable wrest.\""},
-    {"side": "against", "tier": "scholarship · the New Perspective", "title": "Dunn, Wright, Sanders on \"works of the law\"", "link": "https://en.wikipedia.org/wiki/New_Perspective_on_Paul",
-     "note": "\"Works of the law means Jewish boundary markers, not good deeds; the contradiction dissolves.\" The strongest scholarly objection, and the evidence for it is partly ours (4QMMT). Three answers: it is a reading of Paul, not a source for Paul; it makes the break with James sharper, not softer; and it doesn't reach Jesus's own words."},
-    {"side": "other", "tier": "Paul's own letter", "ref": "Romans 3:28", "phrase": "justified by faith without the deeds of the law",
-     "note": "The verse James 2:24 answers. Same verb (dikaioō), same patriarch (Abraham: Romans 4:2 against James 2:21), opposite verdicts."},
-    {"side": "other", "tier": "Paul's own letter", "ref": "Romans 2:6-13", "phrase": "the doers of the law shall be justified",
-     "note": "Paul can sound like James. Some of the tension is inside Paul, which is the point: his system needs harmonizing, and Jesus's answer doesn't."},
-    {"side": "other", "tier": "Dead Sea Scrolls · excerpts", "title": "4QMMT, \"some of the works of the Torah\"", "path": "christianity/dead-sea-scrolls/Incoming/dead-sea-scrolls-selected-texts.md", "phrase": "4QMMT", "edition": "Vermes / Wise-Abegg-Cook / García Martínez, attributed per quote",
-     "note": "The documented pre-Christian referent of \"works of the law\": a halakhic list, not a statement about human morality. Our own file says so; we don't argue against it."},
-    {"side": "for", "tier": "clementine · Jewish-Christian, held", "title": "Recognitions 4.35, the testimonial of James", "path": "christianity/Incoming/clementine-recognitions-full-text.md", "phrase": "unless he bring from Jerusalem the testimonial of James the Lord's", "edition": "Thomas Smith, ANF vol. 8 (1886), public domain", "note": "\"Believe no teacher, unless he bring from Jerusalem the testimonial of James the Lord's brother.\" James's primacy as a rule. The 1886 editor sees \"a suggestion of anti-Pauline spirit in its teaching\" (note 746)."}
+    {
+      "side": "for",
+      "tier": "Paul's own letter · his gospel came by revelation",
+      "ref": "Galatians 1:11-12",
+      "phrase": "neither was I taught it",
+      "note": "Paul writes that the gospel he preached \"is not after man. For I neither received it of man, neither was I taught it, but by the revelation of Jesus Christ.\" A few verses on he presses it: \"Neither went I up to Jerusalem to them which were apostles before me\" (1:17). Why it's here: Paul himself grounds his gospel in a private revelation, not in anything handed to him by the men who walked with Jesus. That is his claim, in his own undisputed letter."
+    },
+    {
+      "side": "for",
+      "tier": "Paul's own letter · the pillars added nothing",
+      "ref": "Galatians 2:6",
+      "phrase": "added nothing to me",
+      "note": "Of the Jerusalem leaders, Paul writes: \"whatsoever they were, it maketh no matter to me\" and \"they who seemed to be somewhat in conference added nothing to me.\" Every clause of the passage minimizes what he owed them: not immediately, not to the apostles, three years later, fifteen days, only James, and then added nothing. Why it's here: in his own words, the men who knew Jesus contributed nothing to Paul's message. That is his claim, not ours."
+    },
+    {
+      "side": "for",
+      "tier": "Paul's own letter · what he did receive was a creed",
+      "ref": "1 Corinthians 15:3-7",
+      "phrase": "that which I also received",
+      "note": "This is the one place Paul plainly passes on what he received: \"For I delivered unto you first of all that which I also received, how that Christ died for our sins,\" then that he was buried, rose, and was seen by Cephas, the twelve, five hundred, and James. A creed and a list of appearances, not teaching. Across the undisputed letters he cites a saying of Jesus about twice, on divorce (1 Corinthians 7:10-11) and on paying preachers (9:14), plus the Supper words, which he says \"I have received of the Lord\" (11:23). No parables, no Sermon on the Mount, no Matthew 25. Why it's here: on the question of what Jesus taught, the channel from the eyewitnesses to Paul is nearly empty."
+    },
+    {
+      "side": "for",
+      "tier": "Acts · James rules, against Acts's own agenda",
+      "ref": "Acts 15:19-20",
+      "phrase": "abstain from pollutions of idols",
+      "note": "At the Jerusalem council James decides: \"my sentence is, that we trouble not them, which from among the Gentiles are turned to God,\" but that they \"abstain from pollutions of idols, and from fornication, and from things strangled, and from blood.\" James presides and decides; Paul does not overrule him in the room. Acts wants to show Paul and Jerusalem in harmony, so it has no motive to invent Jerusalem constraining Paul. Why it's here: Jesus's brother, head of the Jerusalem church, made a binding ruling. The next pin, 1 Corinthians 10:25, shows Paul reversing it."
+    },
+    {
+      "side": "for",
+      "tier": "Paul and James's ruling disagree",
+      "ref": "1 Corinthians 10:25",
+      "phrase": "Whatsoever is sold in the shambles",
+      "note": "Paul tells the Corinthians: \"Whatsoever is sold in the shambles, that eat, asking no question for conscience sake.\" The shambles is the meat market. James's ruling in Acts 15:20 had told Gentile believers to \"abstain from pollutions of idols,\" the first of his four decrees. Why it's here: once he was out of the room, Paul reversed James's first decree outright, in writing."
+    },
+    {
+      "side": "for",
+      "tier": "James and Paul disagree",
+      "ref": "James 2:24",
+      "phrase": "not by faith only",
+      "note": "James writes: \"Ye see then how that by works a man is justified, and not by faith only.\" Paul writes in Romans 3:28: \"a man is justified by faith without the deeds of the law.\" Jesus's brother answers the same question the other way, and names the formula he is denying: by faith alone. Luther's resolution was to downgrade James, calling it an epistle of straw, rather than question Paul. Why it's here: the head of the Jerusalem church and Paul gave opposite answers, and the church knew it."
+    },
+    {
+      "side": "for",
+      "tier": "Jewish-Christian tradition · Peter against his enemy · not first-century",
+      "title": "Epistle of Peter to James 2 (Clementine Homilies)",
+      "path": "christianity/Incoming/clementine-homilies-full-text.md",
+      "phrase": "the man who is my enemy",
+      "edition": "Ante-Nicene Fathers vol. 8 (1886), translated by Thomas Smith, public domain",
+      "note": "In this letter, set before the Clementine Homilies, Peter complains that some Gentiles \"have rejected my legal preaching, attaching themselves to certain lawless and trifling preaching of the man who is my enemy.\" In Homilies 17.19 Peter answers a man whose only credential is a vision: \"if you were seen and taught by Him, and became His apostle for a single hour, proclaim His utterances, interpret His sayings, love His apostles, contend not with me who companied with Him.\" The named target there is Simon, but the argument is about an apostle by vision. These books are not first-century. Why it's here: cited for one narrow point, not as eyewitness history. Communities claiming descent from the Jerusalem church kept a tradition of Peter's authority in direct conflict with a visionary apostle's."
+    },
+    {
+      "side": "for",
+      "tier": "Jewish-Christian tradition · an unnamed enemy with Saul's commission",
+      "title": "Clementine Recognitions 1.70-71",
+      "path": "christianity/Incoming/clementine-recognitions-full-text.md",
+      "phrase": "threw him headlong from the top",
+      "edition": "Rev. Thomas Smith, Ante-Nicene Fathers vol. 8 (1886), from Rufinus's Latin, public domain",
+      "note": "In this older source inside the Recognitions, \"that enemy attacked James, and threw him headlong from the top of the steps\" of the Temple (1.70). Then: \"that enemy had received a commission from Caiaphas, the chief priest, that he should arrest all who believed in Jesus, and should go to Damascus with his letters\" (1.71). The text never names him. The Damascus commission is Saul's, in Acts 9:1-2. Specialists date this source to about 150-200. Why it's here: a second-century counter-history to Acts, told from the James side, in which the man with Saul's commission attacks James. It is not eyewitness history."
+    },
+    {
+      "side": "for",
+      "tier": "Thomas · Lambdin · Jesus names James",
+      "title": "Gospel of Thomas 12",
+      "path": "christianity/Incoming/gospel-of-thomas-full-text.md",
+      "phrase": "James the righteous",
+      "edition": "Lambdin, in Robinson (ed.), The Nag Hammadi Library",
+      "note": "The disciples ask who will lead them after he goes. Jesus says: \"Wherever you are, you are to go to James the righteous, for whose sake heaven and earth came into being.\" Cite Thomas as an independent sayings tradition, not a 50s-CE text; the collection as received is dated c. 140 CE. James's primacy stands on Acts 15, Galatians 2, Hegesippus and Josephus without it. Why it's here: a separate tradition in which Jesus himself hands the leadership to James, whose ruling Paul later overrode."
+    },
+    {
+      "side": "against",
+      "tier": "Paul's own letter · yes, he met Peter and James",
+      "ref": "Galatians 1:18-19",
+      "phrase": "went up to Jerusalem to see Peter",
+      "note": "The objection: \"Then after three years I went up to Jerusalem to see Peter, and abode with him fifteen days. But other of the apostles saw I none, save James the Lord's brother.\" So he did learn from them. Correct, and we raise it ourselves. The Greek verb is historēsai, to make inquiry. But every clause of that paragraph minimizes what he owed the visit, and Paul says what his gospel rests on: \"neither was I taught it\" (1:12), \"added nothing to me\" (2:6). And the letters show what didn't come back from fifteen days: Jesus's sayings. Why it's here: the other side's best verse, and it's true. It adjusts the biography; it doesn't change where Paul says his gospel came from, or what it contains."
+    },
+    {
+      "side": "against",
+      "tier": "Paul's own letter · set against Acts 21",
+      "ref": "Galatians 2:9",
+      "phrase": "the right hands of fellowship",
+      "note": "The objection: the pillars accepted him. Paul writes that James, Cephas and John \"gave to me and Barnabas the right hands of fellowship; that we should go unto the heathen, and they unto the circumcision.\" That is Paul's account of a meeting whose outcome he then overrode in practice. A decade later, in Acts 21:21, the Jerusalem leaders tell him they've heard \"that thou teachest all the Jews which are among the Gentiles to forsake Moses,\" and ask him to prove publicly that he doesn't. And in this same chapter Paul says he opposed Peter \"to the face\" (2:11). Why it's here: it is the other side's evidence that Jerusalem endorsed Paul. Accepting a mission to the Gentiles is not endorsing a theology."
+    },
+    {
+      "side": "against",
+      "tier": "disputed authorship · Peter on Paul",
+      "ref": "2 Peter 3:15-16",
+      "phrase": "our beloved brother Paul",
+      "note": "The objection: Peter personally endorses him, calling him \"our beloved brother Paul.\" 2 Peter is the most widely doubted book in the New Testament. Critical scholars generally treat it as written in Peter's name by someone else, dated from c. 80 into the second century; conservative scholars defend Petrine authorship, and we don't pretend they concede. On anyone's dating, the passage also says Paul's letters hold \"some things hard to be understood, which they that are unlearned and unstable wrest.\" Why it's here: it is the other side's direct endorsement of Paul. A letter whose authorship is contested is thin ground for a first-century question, and even it concedes Paul is easy to twist."
+    },
+    {
+      "side": "against",
+      "tier": "scholarship · the New Perspective",
+      "title": "Dunn, Wright, Sanders on \"works of the law\"",
+      "link": "https://en.wikipedia.org/wiki/New_Perspective_on_Paul",
+      "note": "The objection, from Dunn, Wright and Sanders: works of the law means Jewish boundary markers, not good deeds, so the contradiction with James dissolves. It is the strongest scholarly objection, and the evidence for it is partly ours: 4QMMT uses the phrase for a list of specific rulings, and our own file calls them a community's boundary markers, not a statement about human morality. Three answers. It is a reading of Paul, not a source for Paul: it puts no parable into his letters. It makes the break with James sharper, not softer, since what Paul dismantled was the identity of the Torah-keeping community James led. And it doesn't reach Jesus's own words: asked how to enter life, he said \"keep the commandments\" (Matthew 19:17). Why it's here: it is the best case that Paul and James agree, and even if it is right, Paul is still not a source for Jesus's teaching."
+    },
+    {
+      "side": "other",
+      "tier": "Paul and James disagree",
+      "ref": "Romans 3:28",
+      "phrase": "justified by faith without the deeds of the law",
+      "note": "\"Therefore we conclude that a man is justified by faith without the deeds of the law.\" James 2:24 answers it: \"by works a man is justified, and not by faith only.\" Same verb (dikaioō), and the same patriarch: Paul says \"if Abraham were justified by works, he hath whereof to glory\" (Romans 4:2); James asks \"Was not Abraham our father justified by works\" (James 2:21). Opposite verdicts. Why it's here: this is the verse James answers. It is Paul's theology in his own words, the thing Jesus's brother argued against."
+    },
+    {
+      "side": "other",
+      "tier": "Paul's own letter · Paul sounding like James",
+      "ref": "Romans 2:6-13",
+      "phrase": "the doers of the law shall be justified",
+      "note": "Paul writes that God \"will render to every man according to his deeds\" and that \"not the hearers of the law are just before God, but the doers of the law shall be justified.\" Here Paul sounds like James, so some of the tension is inside Paul himself. Why it's here: we concede it because it's true, and it makes the point. Paul's system needs harmonizing; Jesus's answer, \"keep the commandments\" (Matthew 19:17), doesn't."
+    },
+    {
+      "side": "other",
+      "tier": "Dead Sea Scrolls · what works of the law meant before Paul",
+      "title": "4QMMT, \"some of the works of the Torah\"",
+      "path": "christianity/dead-sea-scrolls/Incoming/dead-sea-scrolls-selected-texts.md",
+      "phrase": "4QMMT",
+      "edition": "Vermes / Wise-Abegg-Cook / García Martínez, attributed per quote",
+      "note": "4QMMT's title means Some of the Works of the Torah (Hebrew ma'ase ha-torah), and the text is a list of specific legal rulings: the calendar, a purity ruling, the red-heifer procedure, Gentile grain offerings. Our own file says these were the entrance requirements and boundary markers of one Jewish community, not a general statement about human morality. Why it's here: it is the documented pre-Christian meaning of works of the law, and it supports the New Perspective. We don't argue against our own file; we answer the New Perspective on other grounds (see that pin)."
+    },
+    {
+      "side": "for",
+      "tier": "Clementine Recognitions · James's testimonial as the rule",
+      "title": "Recognitions 4.35, the testimonial of James",
+      "path": "christianity/Incoming/clementine-recognitions-full-text.md",
+      "phrase": "unless he bring from Jerusalem the testimonial of James the Lord's",
+      "edition": "Thomas Smith, ANF vol. 8 (1886), public domain",
+      "note": "The rule reads: \"believe no teacher, unless he bring from Jerusalem the testimonial of James the Lord's brother, or of whosoever may come after him.\" The book is fourth-century, built on older material. Its 1886 editor sees \"a suggestion of anti-Pauline spirit in its teaching\" (note 746). Paul's own letter says the opposite about his gospel: \"I neither received it of man, neither was I taught it\" (Galatians 1:12). Why it's here: the Jewish-Christian tradition turned James's primacy into a rule, and Paul says his gospel came from no man at all."
+    }
   ],
   "goDeeper": [
-    {"title": "The imminent-expectation material and the scholarly consensus behind it", "path": "christianity/paul-false-prophet-deuteronomy-18-test.md"},
-    {"title": "The Hegesippus portrait of James and why it is evidence about Jesus's own household", "path": "christianity/james-the-just-key-to-understanding-jesus.md"},
-    {"title": "What James actually required, and Paul's reversal of it", "path": "christianity/acts-15-james-four-decrees.md"},
-    {"title": "The stated source-weighting rules, including how we read Acts", "path": "questions/method-and-criteria.md"},
-    {"title": "The Clementine Homilies, primary source: the Epistle of Peter to James, and 17.13-19", "path": "christianity/Incoming/clementine-homilies-full-text.md"},
-    {"title": "Paul vs the Twelve: the side-by-side divergence tables", "path": "jesus-site-reference/source/docs/paul-vs-the-twelve.md"}
+    {
+      "title": "The imminent-expectation material and the scholarly consensus behind it",
+      "path": "christianity/paul-false-prophet-deuteronomy-18-test.md"
+    },
+    {
+      "title": "The Hegesippus portrait of James and why it is evidence about Jesus's own household",
+      "path": "christianity/james-the-just-key-to-understanding-jesus.md"
+    },
+    {
+      "title": "What James actually required, and Paul's reversal of it",
+      "path": "christianity/acts-15-james-four-decrees.md"
+    },
+    {
+      "title": "The stated source-weighting rules, including how we read Acts",
+      "path": "questions/method-and-criteria.md"
+    },
+    {
+      "title": "The Clementine Homilies, primary source: the Epistle of Peter to James, and 17.13-19",
+      "path": "christianity/Incoming/clementine-homilies-full-text.md"
+    },
+    {
+      "title": "Paul vs the Twelve: the side-by-side divergence tables",
+      "path": "jesus-site-reference/source/docs/paul-vs-the-twelve.md"
+    }
   ],
-  "next": ["blood-atonement-and-salvation", "what-we-actually-offer"]
+  "next": [
+    "blood-atonement-and-salvation",
+    "what-we-actually-offer"
+  ]
 }
