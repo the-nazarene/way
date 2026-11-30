@@ -42,6 +42,9 @@ const MAX_VERSES = 6;               // one reference pastes at most this many ve
 const SOFT_WORDS = 160;             // prose length asked for
 const HARD_WORDS = 340;             // prose length past which the answer is not shown
 const MAX_QUESTION = 300;
+const CASE_PINS = 8;                // held texts from the matched card's case file given to the model
+const SITE_DATA = 'https://nazareneway.com/data.json';
+const REPO = 'https://github.com/the-nazarene/way/blob/main/';
 
 export const LABEL_DRAFT = 'Drafted from our sources by AI, not yet checked by a person.';
 export const LABEL_CHECKED = 'Drafted from our sources by AI and checked by a person.';
@@ -58,6 +61,7 @@ Rules:
 - State the mainstream Christian reading fairly, in a sentence or two, before the library's view.
 - Always give the strongest passage on the other side: a Bible verse by reference, or an exact quote from a held source passage. Never a line from a card or from our research.
 - Cite passages in prose as [n].
+- Passages marked case file are the held texts the card's authors pinned as the evidence for this question. When the closest card answers the question, build the library's view on what they show, by name, not on the card's caveats alone. A caveat (the library stops short of certainty) qualifies the case; it never replaces it.
 - Cards are the library's checked positions; prefer them. Set card_match true only if the closest card [1] directly answers this question. Our-research passages are the team's notes, not sources: never quote them as evidence of what Jesus said.
 - If the passages don't actually answer the question, set answerable=false and say in one or two sentences what the library does and doesn't hold.
 - The lens section: when the passages don't fully answer the question (always when answerable=false, and when they cover only part of it), think the question through the library's lens, given after these rules, using your own knowledge of scripture, history and scholarship. Write it in lens.text, two to five sentences, as the library would reason, and tag every sentence with the lens point it applies, like [L3] or [L11]. Name the verses it leans on in lens.verses by reference only (the site pastes the KJV). In lens.text: no quotation marks, no verse numbers (put verses in lens.verses), no invented specifics (no dates, figures, names of scholars or claims of consensus you are not sure of), and no claim that the library has settled it. Be fair to the mainstream reading. Leave lens empty when the passages answer the question fully.
@@ -366,6 +370,52 @@ export function packFor(r1, r2) {
 
 const KIND = { card: 'card (written and checked by a person)', source: 'source (held primary text)', research: 'our research (not a source)' };
 
+// The card's case file: the held texts its authors pinned, read from the
+// site's data.json (kept for ten minutes). A search for "fish" finds Jonah and
+// Tobit; the card's evidence on diet (James, Matthew, Peter) never says fish.
+let siteData = null;
+async function siteCases(slug, fetcher = fetch) {
+  if (!siteData || Date.now() - siteData.at > 600000) {
+    const r = await fetcher(SITE_DATA);
+    if (!r.ok) throw new Error(`data.json ${r.status}`);
+    siteData = { at: Date.now(), cards: (await r.json()).cards };
+  }
+  const card = siteData.cards.find((c) => c.slug === slug);
+  return card ? card.sources : [];
+}
+
+// Only held primary texts, never a pin that points at our own research notes.
+const HELD_TEXT = /(^|\/)(Incoming|gnosticism|ethiopian-bible)\//;
+
+// Supporting and witness pins first; the counter-evidence already comes from
+// the search for the case against.
+export function casePassages(sources) {
+  const rank = { for: 0, other: 1, against: 2 };
+  return sources
+    .filter((s) => s.status === 'held' && s.snippet && HELD_TEXT.test(s.path || ''))
+    .sort((a, b) => (rank[a.side] ?? 3) - (rank[b.side] ?? 3))
+    .slice(0, CASE_PINS)
+    .map((s) => ({ kind: 'source', title: s.title, header: `case file · ${s.tier}`, file: s.path, line: s.phrase, url: REPO + s.path, text: s.snippet.replace(/^…|…$/g, '') }));
+}
+
+async function addCaseFile(pack, cases) {
+  const top = pack.topCard;
+  const slug = top && top.score >= CARD_SCORE && /#\/([a-z0-9-]+)$/.exec(top.url || '');
+  if (!slug) return;
+  let pins;
+  try {
+    pins = casePassages(await cases(slug[1]));
+  } catch (err) {
+    console.error(err);
+    return;
+  }
+  const seen = new Set(pack.passages.map((p) => `${p.file}:${p.line}`));
+  const cards = pack.passages.filter((p) => p.kind === 'card');
+  const rest = pack.passages.filter((p) => p.kind !== 'card');
+  const fresh = pins.filter((p) => !seen.has(`${p.file}:${p.line}`));
+  pack.passages = [...cards, ...fresh, ...rest].map((p, i) => ({ ...p, n: i + 1 }));
+}
+
 function prompt(q, passages) {
   const body = passages.map((p) => `[${p.n}] (${KIND[p.kind]}) ${p.title} — ${p.header} — ${p.file}:${p.line}\n${p.text}`).join('\n\n');
   return `Passages:\n\n${body}\n\nQuestion: ${q}\n\nReply only by calling the answer tool.`;
@@ -451,7 +501,7 @@ export async function answer(env, question, opts = {}) {
 
 // `search` is index.js's search (passed in, not imported, to keep the two
 // modules from importing each other).
-async function compose(env, question, { search, lookup = lookupVerses, now = new Date() } = {}) {
+async function compose(env, question, { search, lookup = lookupVerses, now = new Date(), cases = siteCases } = {}) {
   const q = String(question || '').trim().slice(0, MAX_QUESTION);
   if (!q) return { mode: 'fallback', reason: 'empty question', card: null, passages: [], talks: [] };
   const db = env.TEXT;
@@ -475,6 +525,7 @@ async function compose(env, question, { search, lookup = lookupVerses, now = new
     search(env, `the strongest case against: ${q}`, { group: 'source', limit: 6 }),
   ]);
   const pack = packFor(r1, r2);
+  await addCaseFile(pack, cases);
   if (!pack.passages.length) return fallback('nothing in the library is close enough', pack);
   if (!env.ANTHROPIC_API_KEY) return fallback('written answers are switched off', pack);
   if (!trial && !(await canSpend(db, env, now))) return fallback("today's share of the answer budget is spent", pack);
