@@ -7,6 +7,8 @@ on:
       - "site/**"
       - "questions/**"
       - "christianity/**"
+      - "POSITIONS.md"
+      - "scripts/build-positions.py"
       - ".github/workflows/site.yml"
   workflow_dispatch:
 
@@ -29,6 +31,8 @@ jobs:
           python-version: "3.12"
       - name: Build (fails if any citation can't be found in the repo)
         run: python site/build.py
+      - name: Positions (fails if a quote isn't word for word, or positions.js is stale)
+        run: python scripts/build-positions.py --check
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site/dist

@@ -6,7 +6,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { check, norm, canSpend, costOf, normQuestion, cosine, packFor, casePassages, answer, outOfMoney, callModel, expand } from '../src/answer.js';
+import { check, norm, canSpend, costOf, normQuestion, cosine, packFor, casePassages, routeScores, pickTopics, topicPassages, answer, outOfMoney, callModel, expand } from '../src/answer.js';
 import worker from '../src/index.js';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..', '..', '..');
@@ -263,6 +263,32 @@ test("the card's case file: held texts only, supporting and witness pins first",
   assert.deepEqual(got.map((p) => p.file), ['gnosticism/thomas.md', 'christianity/Incoming/w.md', 'christianity/Incoming/a.md']);
   assert.equal(got[0].text, 'text of gnosticism/thomas.md');
   assert.ok(got.every((p) => p.kind === 'source' && p.header.startsWith('case file')));
+});
+
+test('routing: a topic by meaning, a bonus for its words, a near second', () => {
+  const t = (id, asks) => ({ id, title: id, asks, evidence: [{ file: `christianity/Incoming/${id}.md`, phrase: 'p', what: 'w', text: 'held text' }] });
+  const topics = [t('diet', 'fish, meat, vegetarian'), t('war', 'violence, sword'), t('hell', 'gehenna')];
+  const vecs = [[1, 0, 0], [0.9, 0.436, 0], [0, 0, 1]];
+  let s = routeScores('Did Jesus eat fish?', [0.6, 0.8, 0], vecs, topics);
+  assert.equal(s[0].t.id, 'war');
+  assert.equal(s[1].t.id, 'diet');                                  // 0.6 + the word bonus
+  assert.deepEqual(pickTopics(s).map((p) => p.t.id), ['war']);       // diet is too far behind
+  assert.deepEqual(pickTopics([{ t: topics[0], score: 0.7 }, { t: topics[1], score: 0.68 }]).map((p) => p.t.id), ['diet', 'war']);
+  s = routeScores('What about pizza?', [0.1, -0.9, 0.1], vecs, topics);
+  assert.deepEqual(pickTopics(s), []);                               // nothing close enough
+  const ps = topicPassages(pickTopics(routeScores('fish', [1, 0, 0], vecs, topics)));
+  assert.equal(ps[0].kind, 'source');
+  assert.match(ps[0].header, /position evidence/);
+});
+
+test('POSITIONS: every topic has a position, a case against, a limit and held evidence', async () => {
+  const { POSITIONS } = await import('../src/positions.js');
+  assert.ok(POSITIONS.length > 0);
+  for (const t of POSITIONS) {
+    for (const f of ['asks', 'position', 'against', 'limit']) assert.ok(t[f], `${t.id} has no ${f}`);
+    assert.ok(!/["\u201c\u201d]/.test(t.position + t.against + t.limit), `${t.id} has quotation marks`);
+    assert.ok(t.evidence.length && t.evidence.every((e) => e.text.includes(e.phrase.replace(/\s+/g, ' '))), `${t.id} evidence`);
+  }
 });
 
 test('/answer does not exist without the token', async () => {
