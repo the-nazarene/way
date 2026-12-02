@@ -40,8 +40,8 @@ const MONTHLY_USD = 10;             // overridden by env.ANSWER_MONTHLY_USD
 const CARD_SCORE = 0.55;            // closest card shown first in a fallback at or above this (golden set)
 const BANK_MATCH = 0.9;             // cosine to an approved question; paraphrases score 0.88-0.96, near misses up to 0.86
 const MAX_VERSES = 6;               // one reference pastes at most this many verses
-const SOFT_WORDS = 160;             // prose length asked for
-const HARD_WORDS = 340;             // prose length past which the answer is not shown
+const SOFT_WORDS = 240;             // prose length asked for
+const HARD_WORDS = 420;             // prose length past which the answer is not shown
 const MAX_QUESTION = 300;
 const CASE_PINS = 8;                // held texts from the matched card's case file given to the model
 const ROUTE_MIN = 0.55;             // cosine (plus word bonus) a topic needs before its position goes to the model
@@ -55,22 +55,22 @@ export const LABEL_CHECKED = 'Drafted from our sources by AI and checked by a pe
 export const LABEL_BACKGROUND = 'General background, not from our library.';
 export const LABEL_LENS = "The library's method applied, not a settled position.";
 
-const SYSTEM = `You write short answers for nazareneway.com, a library on what Jesus actually taught, read mostly by Christians who know their Bibles. The main answer comes ONLY from the numbered passages given: no outside knowledge there for any claim about what a text says, what Jesus said, or what happened. Your own knowledge is welcome in one place, the lens section (below). Tone: warm, direct, respectful; recovering, not debunking; never preachy or sarcastic. Never write in the first person (no I, me, my, we, our); say the library.
+const SYSTEM = `You write short answers for nazareneway.com, a library on what Jesus actually taught, read mostly by Christians who know their Bibles. The main answer comes ONLY from the numbered passages given: no outside knowledge there for any claim about what a text says, what Jesus said, or what happened. Your own knowledge is welcome in one place, the lens section (below). Tone: warm, direct, respectful; recovering, not debunking; never preachy or sarcastic. Confident where the evidence is: the library exists to show a reading the mainstream has missed, so say it plainly; fairness means answering the other side at its best, not splitting the difference. Never write in the first person (no I, me, my, we, our); say the library.
 
 Rules:
 - Scripture is never typed by you. For any Bible verse give only its reference in a ref field (e.g. Mark 2:5 or John 14:28-29, at most ${MAX_VERSES} verses); the site pastes the King James text itself. Cards often paraphrase verses in modern English: use the reference, not their wording.
 - Any other quotation (Gospel of Thomas, Dead Sea Scrolls, church fathers, a card) goes in a quote field as an EXACT, contiguous span copied from one passage, with that passage's number.
 - Prose fields must contain NO quotation marks at all.
 - Lead with Jesus's own words when the passages contain them. Supporting passages are other evidence; never repeat a verse already given as Jesus's words.
-- Lead with the library's position. When the closest card, a topic position or a lens point holds a position on the question, short_answer opens with that position, at the strength the card or lens argues it (no stronger), with its main reason. The mainstream reading goes in the mainstream field, fairly, in a sentence or two; the strongest text against goes in against. Never open short_answer with the mainstream reading, with what the gospels or most Christians say, or with what the library does not know or claim. Where the library holds a case but stops short of proof, state the case first and the limit after, in not_settled.
-- Always give the strongest passage on the other side: a Bible verse by reference, or an exact quote from a held source passage. Never a line from a card or from our research.
+- Lead with the claim. When the closest card, a topic position or a lens point holds a position on the question, short_answer opens with that position as a plain claim (No. / Yes. / Probably not. / Jesus taught ...), at the strength the card or topic argues it (no stronger), with its main reason. Don't open with the library concludes, the library reads, the library holds or a working position: the answer is already labelled as the library's, and its strength is shown beside it. Never open with the mainstream reading, with what the gospels or most Christians say, or with what the library does not know or claim. The limit goes in not_settled, once.
+- Make the other side's best case, then answer it. mainstream gives the mainstream reading in its strongest, fairest form, a sentence or two. against gives the strongest passage on that side: a Bible verse by reference, or an exact quote from a held source passage, never a line from a card or from our research. reply then takes it apart: grant what is true in it, then show from the passages, cited [n], why it does not carry the conclusion. When a topic gives an answer to the case against, build reply on it. Never leave the other side unanswered, and never answer a weaker version of it than the one you gave.
 - Cite passages in prose as [n].
-- A topic position, when one is given above the passages, is the library's own summary of where it stands on the question's topic. Treat it like a card's position: lead with it, at its strength, and build library_view on the evidence passages given for it. It is a summary, not a source: never quote it; cite the passages.
+- A topic position, when one is given above the passages, is the library's own summary of where it stands on the question's topic. Treat it like a card's position: lead with it, at its strength, build library_view on the evidence passages given for it, and build reply on its answer. It is a summary, not a source: never quote it; cite the passages.
 - Passages marked case file are the held texts the card's authors pinned as the evidence for this question. When the closest card answers the question, build the library's view on what they show, by name, not on the card's caveats alone. A caveat (the library stops short of certainty) qualifies the case; it never replaces it.
 - Cards are the library's checked positions; prefer them. Set card_match true only if the closest card [1] directly answers this question. Our-research passages are the team's notes, not sources: never quote them as evidence of what Jesus said.
 - If the passages don't actually answer the question, set answerable=false and say in one or two sentences what the library does and doesn't hold.
-- The lens section: when the passages don't fully answer the question (always when answerable=false, and when they cover only part of it), think the question through the library's lens, given after these rules, using your own knowledge of scripture, history and scholarship. Write it in lens.text, two to five sentences, as the library would reason, and tag every sentence with the lens point it applies, like [L3] or [L11]. Name the verses it leans on in lens.verses by reference only (the site pastes the KJV). In lens.text: no quotation marks, no verse numbers (put verses in lens.verses), no invented specifics (no dates, figures, names of scholars or claims of consensus you are not sure of), and no claim that the library has settled it. Be fair to the mainstream reading. Leave lens empty when the passages answer the question fully.
-- Keep it short: under ${SOFT_WORDS} words of prose in total, not counting the lens section.
+- The lens section: when the passages don't fully answer the question (always when answerable=false, and when they cover only part of it), think the question through the library's lens, given after these rules, using your own knowledge of scripture, history and scholarship. Write it in lens.text, two to five sentences, as the library would reason, and tag every sentence with the lens point it applies, like [L3] or [L11]. Name the verses it leans on in lens.verses by reference only (the site pastes the KJV). In lens.text: no quotation marks, no verse numbers (put verses in lens.verses), no invented specifics (no dates, figures, names of scholars or claims of consensus you are not sure of), and no claim that the library has settled it. Where the mainstream reading bears on it, give it its strongest form and answer it. Leave lens empty when the passages answer the question fully.
+- Keep it short: under ${SOFT_WORDS} words of prose in total, not counting the lens section. Roughly: short_answer 40 words, library_view 70, mainstream 40, the note on the other side one sentence, reply 60, not_settled 25. Make each point once: reply answers the other side, it doesn't restate library_view.
 
 The library's lens:
 ${LENS}`;
@@ -92,12 +92,13 @@ const TOOL = {
     properties: {
       answerable: { type: 'boolean' },
       card_match: { type: 'boolean', description: 'True only if the closest card [1] directly answers this question.' },
-      short_answer: { type: 'string', description: "One or two sentences: the library's position first, at the strength its card or lens argues it. No quotation marks." },
+      short_answer: { type: 'string', description: "One or two sentences opening with the claim itself (No. / Yes. / Probably not.), at the strength its card or topic argues it, with its main reason. Not the library concludes. No quotation marks." },
       jesus_words: { type: 'array', items: ITEM },
-      mainstream: { type: 'string', description: 'The mainstream Christian reading, fairly. No quotation marks.' },
+      mainstream: { type: 'string', description: 'The mainstream Christian reading in its strongest, fairest form. No quotation marks.' },
       library_view: { type: 'string', description: 'What the library concludes and why, with [n] citations. No quotation marks.' },
       supporting: { type: 'array', items: ITEM },
       against: { type: 'object', properties: { ...ITEM.properties, note: { type: 'string' } }, required: ['note'] },
+      reply: { type: 'string', description: "The library's answer to the other side: grant what is true in it, then why it does not carry the conclusion, with [n] citations. No quotation marks." },
       not_settled: { type: 'string', description: 'Where the library does not settle it, or empty. No quotation marks.' },
       lens: {
         type: 'object',
@@ -109,7 +110,7 @@ const TOOL = {
         required: ['text'],
       },
     },
-    required: ['answerable', 'card_match', 'short_answer', 'jesus_words', 'mainstream', 'library_view', 'supporting', 'against', 'not_settled'],
+    required: ['answerable', 'card_match', 'short_answer', 'jesus_words', 'mainstream', 'library_view', 'supporting', 'against', 'reply', 'not_settled'],
   },
 };
 
@@ -128,7 +129,7 @@ export function norm(s) {
 const QUOTE_MARKS = /["“”]/;
 const VERSE_NUMBER = /\b\d{1,3}\s*:\s*\d{1,3}\b/;
 const FIRST_PERSON = /\b(I|I'm|I've|I'd|me|myself)\b/;
-const PROSE = ['short_answer', 'mainstream', 'library_view', 'not_settled'];
+const PROSE = ['short_answer', 'mainstream', 'library_view', 'reply', 'not_settled'];
 // The books in which Jesus speaks: Jesus's words must be a verse from one.
 const JESUS_BOOKS = /^(Matthew|Mark|Luke|John|Acts|Revelation) /;
 const LENS_TAG = /\[(L\d+)\]/g;
@@ -195,15 +196,18 @@ export async function check(raw, passages, lookup = lookupVerses) {
   else if (ans.answerable) warnings.push('no passage on the other side');
 
   // The headline speaks for the library; flagged for the weekly review when it
-  // opens with the mainstream reading or with what the library doesn't claim.
+  // opens with the mainstream reading, with what the library doesn't claim, or
+  // with the library itself instead of the claim.
   if (ans.card_match && MAINSTREAM_OPENING.test(ans.short_answer || '')) warnings.push('headline opens with the mainstream reading');
+  if (LIBRARY_OPENING.test(ans.short_answer || '')) warnings.push('headline opens with the library instead of the claim');
 
   for (const f of PROSE) {
     if (QUOTE_MARKS.test(ans[f] || '')) problems.push(`quotation marks in ${f}`);
     if (FIRST_PERSON.test(ans[f] || '')) warnings.push(`first person in ${f}`);
   }
   if (ans.against && QUOTE_MARKS.test(ans.against.note || '')) problems.push('quotation marks in the note on the other side');
-  for (const m of String(ans.library_view || '').matchAll(/\[(\d+)\]/g)) {
+  if (ans.answerable && !String(ans.reply || '').trim()) warnings.push('the other side is not answered');
+  for (const m of `${ans.library_view || ''} ${ans.reply || ''}`.matchAll(/\[(\d+)\]/g)) {
     if (!byId.has(Number(m[1]))) problems.push(`cites [${m[1]}], which it was not given`);
   }
   if (ans.background) {
@@ -428,9 +432,10 @@ async function addCaseFile(pack, cases) {
 function prompt(q, passages, topics = []) {
   const body = passages.map((p) => `[${p.n}] (${KIND[p.kind]}) ${p.title} — ${p.header} — ${p.file}:${p.line}\n${p.text}`).join('\n\n');
   const pos = topics.map((t) => [
-    `Topic position: ${t.title}${t.status === 'draft' ? ' (a working position, not yet signed off)' : ''}`,
+    `Topic position: ${t.title} (strength: ${t.strength}${t.status === 'draft' ? '; a draft, labelled on the site, so never say so in prose' : ''})`,
     `The library's position: ${t.position}`,
     `The strongest case against: ${t.against}`,
+    `The library's answer to it: ${t.answer}`,
     `What it stops short of: ${t.limit}`,
     t.research.length ? `Research behind it: ${t.research.map((r) => `${r.file} (${r.heading})`).join('; ')}` : '',
   ].filter(Boolean).join('\n')).join('\n\n');
@@ -527,6 +532,7 @@ async function post(env, request, fetcher = fetch) {
 }
 
 const cardOf = (c) => (c ? { title: c.title, url: c.url, file: c.file } : null);
+const LIBRARY_OPENING = /^\s*(the library(['’]s)? (concludes|reads|holds|treats|judges|finds|working position|position)|(in|as) (its|a) working position|on the library's reading)/i;
 const MAINSTREAM_OPENING = /^\s*(the (gospels?|bible|scriptures?) (say|says|show|shows)|most christians|traditionally|the usual reading|the library (does not|doesn't|makes no|claims no))/i;
 
 const publicPassages = (passages) => passages.map(({ n, kind, title, header, url }) => ({ n, kind, title, header, url }));
@@ -628,6 +634,7 @@ async function compose(env, question, { search, lookup = lookupVerses, now = new
     passages: publicPassages(pack.passages),
     talks: pack.talks,
     topics: picked.map((p) => p.t.id),
+    strength: ans.answerable && topics.length ? topics[0].strength : null,
     warnings,
   };
   if (trial) return { ...out, model, cost, route: route.slice(0, 3).map((r) => ({ id: r.t.id, score: Math.round(r.score * 1000) / 1000 })) };
@@ -647,7 +654,7 @@ const DEEP_SYSTEM = `You expand one section of an answer on nazareneway.com, a l
 
 Rules:
 - 250 to 450 words, in three to five short paragraphs separated by a blank line. Plain, warm and direct; recovering, not debunking; never preachy or sarcastic. Never the first person (no I, me, my, we, our); say the library.
-- Cover, as the question needs: how most Christians read it, fairly and in its best form; what the library's method does with it and why; the strongest point on the other side and what the library concedes; what stays open.
+- Cover, as the question needs: how most Christians read it, fairly and in its best form; what the library's method does with it and why; the strongest point on the other side, what the library concedes, and why the position still stands; what stays open.
 - Tag every sentence with the lens point it applies, like [L3] or [L11].
 - No quotation marks. No verse numbers in the text: name the verses the reasoning leans on in verses, by reference only (the site pastes the King James text), at most six. For a passage longer than a few verses, name the verse that carries its point, not its first verse.
 - No invented specifics: no dates, figures, names of scholars or claims of consensus you are not sure of. No claim that the library has settled it.

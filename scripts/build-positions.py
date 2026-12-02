@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Build site/search/src/positions.js from POSITIONS.md, checking it on the way.
 
-POSITIONS.md says, per topic, where the library stands: its position, the
-strongest case against, what it stops short of, the held texts behind it and
-the research behind it. The search service routes every question to its
+POSITIONS.md says, per topic, where the library stands: its position and how
+strongly it holds it, the strongest case against and the library's answer to
+it, what it stops short of, the held texts behind it and the research behind
+it. The search service routes every question to its
 topic and gives the answer model that position and those texts, so a
 question with no card still gets the library's view, not the mainstream one.
 
@@ -11,7 +12,8 @@ Checks (the build fails on any):
   - every evidence phrase is found word for word in its file, and the file is
     a held primary text (an Incoming/ folder, gnosticism/, the Ethiopian texts);
   - every research pointer names a real file and a real heading in it;
-  - position, against and limit carry no quotation marks;
+  - position, against, answer and limit carry no quotation marks;
+  - strength is strong, leans or open;
   - a card topic names a card that exists.
 
 A topic marked "held back" is checked but not given to the model.
@@ -30,6 +32,7 @@ OUT = ROOT / 'site' / 'search' / 'src' / 'positions.js'
 HELD = re.compile(r'(^|/)(Incoming|gnosticism|ethiopian-bible)/')
 QUOTES = re.compile(r'["“”]')
 SNIPPET = 700
+STRENGTHS = ('strong', 'leans', 'open')
 
 
 def norm(s):
@@ -66,7 +69,7 @@ def parse(md):
             continue
         if cur is None:
             continue
-        m = re.match(r'- (status|asks|position|against|limit|evidence|research):\s*(.*)$', line)
+        m = re.match(r'- (status|strength|asks|position|against|answer|limit|evidence|research):\s*(.*)$', line)
         if m:
             field = m[1]
             if field in ('evidence', 'research'):
@@ -76,7 +79,7 @@ def parse(md):
         m = re.match(r'\s+- (.+)$', line)
         if m and field in ('evidence', 'research'):
             cur[field].append((n, m[1].strip()))
-        elif line.strip() and field in ('position', 'against', 'limit', 'asks'):
+        elif line.strip() and field in ('position', 'against', 'answer', 'limit', 'asks'):
             cur[field] += ' ' + line.strip()
     return topics
 
@@ -92,7 +95,7 @@ def build():
         if t['id'] in seen:
             problems.append(f'{where}: id used twice')
         seen.add(t['id'])
-        for f in ('status', 'asks', 'position', 'against', 'limit'):
+        for f in ('status', 'strength', 'asks', 'position', 'against', 'answer', 'limit'):
             if not t.get(f):
                 problems.append(f'{where}: no {f}')
         status = t.get('status', '')
@@ -103,7 +106,9 @@ def build():
                 problems.append(f'{where}: no card questions/{card}.md')
         elif status not in ('draft', 'approved', 'held back'):
             problems.append(f'{where}: status must be "card <slug>", "approved", "draft" or "held back"')
-        for f in ('position', 'against', 'limit'):
+        if t.get('strength') and t['strength'] not in STRENGTHS:
+            problems.append(f'{where}: strength must be strong, leans or open')
+        for f in ('position', 'against', 'answer', 'limit'):
             if QUOTES.search(t.get(f, '')):
                 problems.append(f'{where}: quotation marks in {f}')
         evidence = []
@@ -147,8 +152,8 @@ def build():
             continue
         out.append({
             'id': t['id'], 'title': t['title'], 'status': 'card' if card else status, 'card': card,
-            'asks': t.get('asks', ''), 'position': t.get('position', ''), 'against': t.get('against', ''),
-            'limit': t.get('limit', ''), 'evidence': evidence, 'research': research,
+            'strength': t.get('strength', ''), 'asks': t.get('asks', ''), 'position': t.get('position', ''),
+            'against': t.get('against', ''), 'answer': t.get('answer', ''), 'limit': t.get('limit', ''), 'evidence': evidence, 'research': research,
         })
     return out, problems
 

@@ -42,6 +42,7 @@ const good = () => ({
   library_view: 'The card holds that Jesus forgave before the cross [1].',
   supporting: [{ passage: 1, quote: 'the cross did not open a door' }],
   against: { ref: 'Hebrews 9:22', note: 'The strongest text on the other side.' },
+  reply: 'Hebrews is a sermon on the Levitical system; asked directly, Jesus forgave [1].',
   not_settled: '',
 });
 
@@ -139,6 +140,19 @@ test('citations, length and first person', async () => {
   ({ problems, warnings } = await check({ ...good(), short_answer: 'I think not.' }, passages, lookup));
   assert.deepEqual(problems, []);
   assert.ok(warnings.some((w) => /first person/.test(w)));
+});
+
+test('the headline leads with the claim, and the other side gets an answer', async () => {
+  let { warnings } = await check(good(), passages, lookup);
+  assert.deepEqual(warnings, []);
+  ({ warnings } = await check({ ...good(), short_answer: 'The library reads the evidence as pointing to no.' }, passages, lookup));
+  assert.ok(warnings.some((w) => /instead of the claim/.test(w)));
+  ({ warnings } = await check({ ...good(), short_answer: 'In its working position, the library says no.' }, passages, lookup));
+  assert.ok(warnings.some((w) => /instead of the claim/.test(w)));
+  ({ warnings } = await check({ ...good(), reply: '' }, passages, lookup));
+  assert.ok(warnings.some((w) => /not answered/.test(w)));
+  const { problems } = await check({ ...good(), reply: 'See [9].' }, passages, lookup);
+  assert.ok(problems.some((p) => /\[9\]/.test(p)));
 });
 
 // A D1 stand-in that knows only the statements the budget runs.
@@ -281,12 +295,14 @@ test('routing: a topic by meaning, a bonus for its words, a near second', () => 
   assert.match(ps[0].header, /position evidence/);
 });
 
-test('POSITIONS: every topic has a position, a case against, a limit and held evidence', async () => {
+test('POSITIONS: every topic has a strength, a position, a case against, an answer, a limit and held evidence', async () => {
   const { POSITIONS } = await import('../src/positions.js');
   assert.ok(POSITIONS.length > 0);
   for (const t of POSITIONS) {
-    for (const f of ['asks', 'position', 'against', 'limit']) assert.ok(t[f], `${t.id} has no ${f}`);
-    assert.ok(!/["\u201c\u201d]/.test(t.position + t.against + t.limit), `${t.id} has quotation marks`);
+    for (const f of ['asks', 'position', 'against', 'answer', 'limit']) assert.ok(t[f], `${t.id} has no ${f}`);
+    assert.ok(['strong', 'leans', 'open'].includes(t.strength), `${t.id} strength`);
+    assert.ok(!/["\u201c\u201d]/.test(t.position + t.against + t.answer + t.limit), `${t.id} has quotation marks`);
+    assert.ok(!/^the library (concludes|reads|treats|judges)/i.test(t.position), `${t.id} opens with the library, not the claim`);
     assert.ok(t.evidence.length && t.evidence.every((e) => e.text.includes(e.phrase.replace(/\s+/g, ' '))), `${t.id} evidence`);
   }
 });
