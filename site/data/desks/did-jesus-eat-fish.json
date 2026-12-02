@@ -29,23 +29,23 @@
     0,
     406,
     612,
-    566,
+    638,
     0
    ],
    [
     "f",
-    "1 · THE ONE VERSE: LUKE 24 · weight: the text is solid",
+    "1 · THE ONE VERSE: LUKE 24 · weight: Luke wrote it; only Luke tells it",
     0,
-    1122,
+    1194,
     854,
-    936,
+    1134,
     2
    ],
    [
     "f",
     "2 · WHEN HIS MEALS ARE REMEMBERED, IT IS BREAD · weight: strong",
     0,
-    2208,
+    2478,
     1230,
     544,
     1
@@ -54,7 +54,7 @@
     "f",
     "3 · THE FEEDINGS: FISH IN THE STORY, LOAVES IN THE MEMORY · weight: strong",
     0,
-    2902,
+    3172,
     1456,
     583,
     3
@@ -63,16 +63,16 @@
     "f",
     "4 · THE FISHERMEN: CALLED AWAY FROM THE NETS · weight: moderate",
     0,
-    3635,
+    3905,
     578,
-    620,
+    644,
     0
    ],
    [
     "f",
     "5 · JOHN 21: BREAKFAST BY THE SEA · the strongest text for fish",
     668,
-    3635,
+    3905,
     904,
     918,
     2
@@ -81,7 +81,7 @@
     "f",
     "6 · THE PEOPLE CLOSEST TO HIM · weight: strong, about the movement",
     0,
-    4703,
+    4973,
     904,
     638,
     1
@@ -90,7 +90,7 @@
     "f",
     "7 · ARGUMENTS THAT DON'T CARRY WEIGHT YET",
     0,
-    5491,
+    5761,
     1180,
     738,
     3
@@ -99,7 +99,7 @@
     "f",
     "WHERE THE EVIDENCE LEAVES IT",
     0,
-    6379,
+    6649,
     798,
     476,
     0
@@ -108,7 +108,7 @@
     "f",
     "GO DEEPER, AND FURTHER LISTENING",
     888,
-    6379,
+    6649,
     628,
     590,
     2
@@ -136,7 +136,7 @@
    ],
    [
     "n",
-    "THE SHORT ANSWER\n\n1. THE VERSE IS REAL. After the resurrection, Luke says, \"they gave him a piece of a broiled fish ... And he took it, and did eat before them\" (Luke 24:42-43). That is in the earliest Greek text the library holds; only the words \"and of an honeycomb\" were added later. Some people argue the fish itself was added later. The manuscripts do not support that.\n\n2. THE REAL QUESTION IS WHY HE ATE IT. Luke gives the reason himself: the disciples thought they were seeing a ghost, so he ate in front of them to show he had a body (Luke 24:37-39). The scene is about proving he was alive in the flesh, not about what he usually ate.\n\n3. WHEN THE EARLIEST TEXTS REMEMBER HIS MEALS, THEY REMEMBER BREAD: Emmaus, the meal with James in the Gospel according to the Hebrews, Acts 10:41, Ignatius. And when the feedings are recalled, only the loaves are named.\n\n4. THE PEOPLE CLOSEST TO HIM are remembered abstaining from flesh: his brother James, and Peter and Matthew in later tradition.\n\nWhat that adds up to: the case that Jesus ate fish rests on one verse whose stated purpose is to prove a body. It does not prove he never ate fish. Nothing could.",
+    "THE SHORT ANSWER\n\n1. LUKE WROTE IT. After the resurrection, Luke says, \"they gave him a piece of a broiled fish ... And he took it, and did eat before them\" (Luke 24:42-43). Some people argue a later copyist slipped the fish into Luke. The oldest Greek text the library holds already has it; only the words \"and of an honeycomb\" were added later.\n\nThat settles who wrote the verse, not whether the meal happened. Luke wrote about 80-90, ten to twenty years after Mark. Mark, the earliest gospel, has no such meal, and no other gospel tells it.\n\n2. THE REAL QUESTION IS WHY HE ATE IT. Luke gives the reason himself: the disciples thought they were seeing a ghost, so he ate in front of them to show he had a body (Luke 24:37-39). The scene is about proving he was alive in the flesh, not about what he usually ate.\n\n3. WHEN THE EARLIEST TEXTS REMEMBER HIS MEALS, THEY REMEMBER BREAD: Emmaus, the meal with James in the Gospel according to the Hebrews, Acts 10:41, Ignatius. And when the feedings are recalled, only the loaves are named.\n\n4. THE PEOPLE CLOSEST TO HIM are remembered abstaining from flesh: his brother James, and Peter and Matthew in later tradition.\n\nWhat that adds up to: the case that Jesus ate fish rests on one verse whose stated purpose is to prove a body. It does not prove he never ate fish. Nothing could.",
     26,
     432,
     560
@@ -145,7 +145,7 @@
     "v",
     "Luke 24:36-43",
     26,
-    1148,
+    1220,
     250
    ],
    [
@@ -153,196 +153,196 @@
     "sacrifice-culture-vegetarian-jesus",
     10,
     26,
-    1327,
+    1399,
     250
    ],
    [
     "n",
-    "THE TEXT IS SOLID\n\nThe Westcott-Hort Greek New Testament (1881), held in the library, reads at Luke 24:42: \"a piece of a broiled fish\". It has no honeycomb. The King James adds \"and of an honeycomb\", which entered the text later.\n\nSo the fish is in the earliest text and the honeycomb is not. The verse cannot be set aside as a later addition, and nothing else on this board depends on it being one.\n\nHeld: christianity/Incoming/greek-nt-westcott-hort/03-luke.md",
+    "NO COPYIST ADDED THE FISH\n\nThe Westcott-Hort Greek New Testament (1881), held in the library, reads at Luke 24:42: \"a piece of a broiled fish\". It has no honeycomb. The King James adds \"and of an honeycomb\", which entered the text later.\n\nSo the fish is in the earliest text and the honeycomb is not. The verse was in Luke from the start; it cannot be set aside as a copyist's addition.\n\nThat is a question about the copies, not about the events. Whether Luke's scene records a meal that happened is a separate question: Luke is the only gospel that tells it, and the earliest gospel, Mark, has no meal after the resurrection at all. Nothing else on this board depends on the verse being a later addition.\n\nHeld: christianity/Incoming/greek-nt-westcott-hort/03-luke.md",
     302,
-    1148,
+    1220,
     250
    ],
    [
     "n",
     "WHAT THE MEAL IS FOR\n\nLuke gives the reason in the verses just before. They \"supposed that they had seen a spirit\" (24:37). He answers, \"a spirit hath not flesh and bones, as ye see me have\" (24:39), and then asks, \"Have ye here any meat?\" (24:41). He eats in front of them to prove he has a body.\n\nIn the second century, whether Christ had a real body was the live dispute (docetism). Ignatius, writing about 110, tells the same scene for the same reason, and names no food at all: see the next section.",
     302,
-    1630,
+    1900,
     250
    ],
    [
     "n",
     "THE OBVIOUS OBJECTION\n\nMany readers will say: it does not matter why he ate it. He ate it.\n\nThat is true as far as it goes. In Luke's telling, the risen Jesus ate fish. What it does not settle is whether the scene records an ordinary meal or makes a point, or what it tells us about how he ate before the crucifixion. Luke is the only gospel with it. Mark, the earliest gospel, ends at Mark 16:8 in its earliest manuscripts, with no appearance and no meal.",
     578,
-    1148,
+    1220,
     250
    ],
    [
     "v",
     "Luke 24:30-35",
     26,
-    2234,
+    2504,
     250
    ],
    [
     "v",
     "Acts 10:40-41",
     26,
-    2413,
+    2683,
     250
    ],
    [
     "n",
     "JAMES AND THE BREAD: THE GOSPEL ACCORDING TO THE HEBREWS\n\nJerome (392), quoting a Hebrew gospel he says he translated:\n\n\"but the Lord, after he had given his grave clothes to the servant of the priest, appeared to James (for James had sworn that he would not eat bread from that hour in which he drank the cup of the Lord until he should see him rising again from among those that sleep)\" ... \"He brought bread and blessed and brake and gave to James the Just and said to him, my brother eat thy bread, for the son of man is risen from among those that sleep.\"\n\nThe resurrection meal in this gospel is bread, with his brother.\n\nHeld: christianity/Incoming/jerome-lives-of-illustrious-men-full-text.md (Lives of Illustrious Men 2)",
     302,
-    2234,
+    2504,
     300
    ],
    [
     "n",
     "IGNATIUS, ABOUT 110: THE SAME SCENE, NO FOOD NAMED\n\n\"When, for instance, He came to those who were with Peter, He said to them, 'Lay hold, handle Me, and see that I am not an incorporeal spirit.' And immediately they touched Him, and believed ... And after his resurrection He did eat and drink with them, as being possessed of flesh.\"\n\nThe translator's footnote: \"According to Jerome, this quotation is from the Gospel of the Nazarenes.\"\n\nHeld: christianity/Incoming/ignatius-epistles-full-text.md (Smyrnaeans 3, the shorter text)",
     628,
-    2234,
+    2504,
     300
    ],
    [
     "n",
     "WHAT THIS SECTION SHOWS, AND WHAT IT DOESN'T\n\nEmmaus is bread: \"he was known of them in breaking of bread\" (Luke 24:35). Acts 10:41 is \"did eat and drink with him\", no food named. Ignatius tells the \"handle me\" scene with eating and drinking but no fish. The Hebrew gospel's meal is bread with James.\n\nSilence is not denial: none of these says he did NOT eat fish. What they show is that the fish is not how the earliest witnesses remembered the risen meals.",
     954,
-    2234,
+    2504,
     250
    ],
    [
     "n",
     "FISH IN THE STORY, LOAVES IN THE MEMORY\n\nFirst, what the stories say. Fish are in every telling of the feeding of the 5,000. In Mark the leftovers include them: \"twelve baskets full of the fragments, and of the fishes\" (Mark 6:43). The feeding of the 4,000 has \"a few small fishes\" too (Mark 8:7).\n\nThe difference is in how the miracle is REMEMBERED afterward. When Jesus walks the disciples back through both feedings, he asks only about loaves (Mark 8:19-21, Matthew 16:9-10). After the walk on the water Mark says \"they considered not the miracle of the loaves\" (6:52). John counts the leftovers as \"fragments of the five barley loaves\" (6:13), and the place becomes \"where they did eat bread\" (6:23).",
     26,
-    2928,
+    3198,
     300
    ],
    [
     "v",
     "Mark 6:41-44",
     352,
-    2928,
+    3198,
     250
    ],
    [
     "v",
     "Mark 6:51-52",
     352,
-    3107,
+    3377,
     250
    ],
    [
     "v",
     "Mark 8:5-8",
     628,
-    2928,
+    3198,
     250
    ],
    [
     "v",
     "Mark 8:17-21",
     628,
-    3107,
+    3377,
     250
    ],
    [
     "v",
     "John 6:9-13",
     904,
-    2928,
+    3198,
     250
    ],
    [
     "v",
     "John 6:23",
     904,
-    3107,
+    3377,
     250
    ],
    [
     "n",
     "THE OLDER STORY BEHIND IT\n\nElisha feeds a hundred men with \"twenty loaves of barley\" and there is bread left over (2 Kings 4:42-44). Barley loaves, a crowd, a doubting servant, leftovers: John even names the loaves as barley.\n\nThe template is loaves only. That does not prove the fish were added, but it shows what the story looked like before the gospels told it.",
     1180,
-    2928,
+    3198,
     250
    ],
    [
     "v",
     "2 Kings 4:42-44",
     1180,
-    3302,
+    3572,
     250
    ],
    [
     "n",
     "CALLED AWAY FROM THE NETS\n\nIn Mark, the earliest gospel, Jesus calls Simon and Andrew while they are casting a net. There is no catch. They leave the nets: \"I will make you to become fishers of men\" (Mark 1:17). Matthew follows Mark. In John the first disciples are called with no boat at all (John 1:35-51).\n\nOnly Luke, which most scholars date ten to twenty years after Mark (Mark about 70, Luke about 80-90), has a miraculous catch at the calling (Luke 5:4-11). Even there, \"they forsook all, and followed him\" (Luke 5:11).\n\nWeight: this says nothing about what Jesus ate. It does show the catch is a later layer of the story, and that in every version the call is away from fishing.",
     26,
-    3661,
+    3931,
     250
    ],
    [
     "v",
     "Mark 1:16-18",
     302,
-    3661,
+    3931,
     250
    ],
    [
     "v",
     "Luke 5:4-11",
     302,
-    3840,
+    4110,
     250
    ],
    [
     "n",
     "AN EPILOGUE AFTER THE ENDING\n\nJohn 20:30-31 reads as the book's close: \"these are written, that ye might believe\". John 21 follows it, and most scholars read it as an epilogue added after.\n\nIn it, Jesus has fish on a fire, then \"taketh bread, and giveth them, and fish likewise\" (21:13). He gives. The text does not say he eats.",
     694,
-    3661,
+    3931,
     250
    ],
    [
     "v",
     "John 20:30-31",
     694,
-    4017,
+    4287,
     250
    ],
    [
     "v",
     "John 21:9-13",
     970,
-    3661,
+    3931,
     250
    ],
    [
     "n",
     "THE STRONGEST TEXT ON THE OTHER SIDE\n\nHere Jesus does more than eat fish: he fills the net by a miracle, then cooks fish for the disciples.\n\nThat makes John 21 a stronger text for fish than Luke 24. Two things are worth knowing: the miraculous catch appears only in Luke and in this added chapter, and in the meal itself Jesus feeds others; the text does not say he eats. Even so, it is a real text, and it belongs on the board.",
     970,
-    3840,
+    4110,
     250
    ],
    [
     "n",
     "THREE WORDS FOR FISH IN ONE CHAPTER\n\nIn the Greek (Westcott-Hort, held), Jesus asks for prosphagion, \"anything to eat\" with bread (21:5); the net is full of ichthys, the ordinary word for fish (21:6, 8, 11); and on the fire and at the meal it is opsarion (21:9, 10, 13). John's feeding also calls the two fish opsaria (6:9, 11).\n\nA caution: a Greek dictionary gives opsarion as \"fish\", and in John it plainly means fish. The word began as \"relish, something eaten with bread\". That is interesting background. It is not evidence that these were not fish.",
     1246,
-    3661,
+    3931,
     300
    ],
    [
     "n",
     "THE 153 FISH\n\nJohn 21:11 gives an exact count: \"an hundred and fifty and three\". People read it as symbolic, and it has been since the church fathers. Two readings in circulation:\n\n- 265:153, \"the measure of the fish\", the ratio of the vesica piscis. It is Archimedes' approximation for the square root of 3, so it is a close ratio, not an exact one.\n- A story of Pythagoras guessing the number of fish in a net and having them returned to the sea alive.\n\nNeither source is held, so neither can be checked here yet.",
     1246,
-    4031,
+    4301,
     250
    ],
    [
     "n",
     "THE PEOPLE CLOSEST TO HIM\n\nThis is evidence about the movement, not a record of his own plate. But it is early, it is specific, and some of it comes from writers who had no stake in a vegetarian Jesus.\n\nHis brother James: \"nor did he eat flesh\" (Hegesippus, preserved by Eusebius). Peter: \"I use only bread and olives, and rarely pot-herbs\" (Clementine Homilies 12.6). Matthew \"partook of seeds, and nuts, and vegetables, without flesh\" (Clement of Alexandria).",
     26,
-    4729,
+    4999,
     250
    ],
    [
@@ -350,7 +350,7 @@
     "sacrifice-culture-vegetarian-jesus",
     14,
     302,
-    4729,
+    4999,
     250
    ],
    [
@@ -358,7 +358,7 @@
     "sacrifice-culture-vegetarian-jesus",
     20,
     302,
-    4862,
+    5132,
     250
    ],
    [
@@ -366,119 +366,119 @@
     "sacrifice-culture-vegetarian-jesus",
     21,
     578,
-    4729,
+    4999,
     250
    ],
    [
     "n",
     "BREAD, SALT AND HYSSOP\n\nEusebius, quoting Philo on the Therapeutae, a contemplative community in Egypt that Eusebius took to be early Christians:\n\n\"taste no wine at all, nor any flesh, but water is their only drink, and the relish with their bread is salt and hyssop.\"\n\n\"Relish with their bread\" is the job opsarion does in John 21. Caution: Philo was describing Jews, and Eusebius's reading of them as Christians is his own.\n\nHeld: christianity/Incoming/eusebius-church-history-full-text.md (Church History 2.17)",
     578,
-    4895,
+    5165,
     300
    ],
    [
     "n",
     "ARGUMENTS THAT DON'T CARRY WEIGHT YET\n\nEach of these is in circulation. Each might turn out to matter. None can be checked against a text the library holds, or the held text reads differently. They are here so you know what they are and where each one stands.",
     26,
-    5517,
+    5787,
     300
    ],
    [
     "n",
     "GOSPEL OF THOMAS 8, THE WISE FISHERMAN\n\n\"The man is like a wise fisherman who cast his net into the sea and drew it up from the sea full of small fish. Among them the wise fisherman found a fine large fish. He threw all the small fish back into the sea and chose the large fish without difficulty.\"\n\nSometimes cited as Jesus freeing the fish. As held, it is a parable about choosing the one thing that matters, and the large fish is kept.\n\nHeld: christianity/Incoming/gospel-of-thomas-full-text.md",
     26,
-    5743,
+    6013,
     250
    ],
    [
     "n",
     "A FISH FOR A SERPENT\n\n\"If he ask a fish, will he give him a serpent?\" Sometimes said to be Luke's, with Matthew keeping only bread and stone. In the King James both have it: Matthew 7:9-10 has bread/stone AND fish/serpent; Luke 11:11-12 adds egg/scorpion. Matthew lacks only the egg.",
     352,
-    5517,
+    5787,
     250
    ],
    [
     "v",
     "Matthew 7:9-10",
     352,
-    5819,
+    6089,
     250
    ],
    [
     "v",
     "Luke 11:11-12",
     352,
-    5981,
+    6251,
     250
    ],
    [
     "n",
     "LUKE 21:34 IN THE OLD SYRIAC\n\nThe Greek warns against \"surfeiting, and drunkenness\". The Old Syriac (the Curetonian, and reportedly the Sinaitic) is reported to read \"the eating of flesh and the intoxication of wine\".\n\nInteresting, and about flesh in general rather than fish. The library does not hold the Syriac, and it is the Old Syriac, not the Peshitta, as is sometimes said.",
     628,
-    5517,
+    5787,
     250
    ],
    [
     "n",
     "A WORDPLAY THEORY\n\nHebrew dagah, \"to multiply\" (Genesis 48:16, \"grow into a multitude\"), shares its root with dag, fish. The theory: \"he multiplied the loaves\" was heard as fish.\n\nA possibility, offered as one. The library holds no Hebrew Genesis, and the feeding stories are in Greek, where the words are unrelated.",
     628,
-    5869,
+    6139,
     250
    ],
    [
     "n",
     "THE FISH AS A NAME FOR THE BREAD\n\nICHTHYS, \"fish\", spells \"Jesus Christ, God's Son, Saviour\" in Greek initials, and early Christian inscriptions call the Eucharist \"the fish\" (Abercius, Pectorius). One theory: some gospel fish were symbolic bread from the start.\n\nThe acronym and the inscriptions are later than the gospels, so they can show how Christians read the fish, not what the first tellers meant. Neither inscription is held.",
     904,
-    5517,
+    5787,
     250
    ],
    [
     "n",
     "MARCION AND THE \"HOLIER FOOD\"\n\nTertullian says the followers of Marcion (about 140) refused flesh but ate fish, as a holier food. One theory: the fish stories grew in or against that circle, since Marcion's gospel was a form of Luke.\n\nTertullian is not held, so this can't be checked here, and the theory needs more than a motive.",
     904,
-    5905,
+    6175,
     250
    ],
    [
     "n",
     "WHERE THE EVIDENCE LEAVES IT\n\nThe gospels have Jesus eat fish once, after the resurrection, to show the disciples he was not a ghost. Every other fish is one he hands out, or one his first followers leave behind. When the earliest writers remember his meals by name, they remember bread, and his own brother is remembered never eating flesh.\n\nNone of that proves he never ate fish. It does mean the case that he did rests on one verse that was written to make a different point.",
     26,
-    6405,
+    6675,
     420
    ],
    [
     "n",
     "TEXTS THE LIBRARY DOES NOT HOLD YET\n\nEach of these would let an argument on this board be checked:\n\n- Tertullian (Against Marcion; on the honeycomb at Luke 24)\n- Clement of Alexandria, The Instructor, in full (the first father to name the broiled fish)\n- The Abercius and Pectorius inscriptions\n- The Old Syriac gospels at Luke 21:34 and Luke 24:42\n- A textual commentary on Luke 24:42 (Metzger)\n- Iamblichus and Porphyry on Pythagoras and the fishermen\n- A Hebrew Genesis (dagah)",
     472,
-    6405,
+    6675,
     300
    ],
    [
     "d",
     "christianity/biblical-case-for-vegetarian-jesus.md",
     914,
-    6405,
+    6675,
     250
    ],
    [
     "d",
     "christianity/james-the-just-key-to-understanding-jesus.md",
     914,
-    6539,
+    6809,
     250
    ],
    [
     "d",
     "christianity/clementine-literature-nazarene-writings.md",
     914,
-    6673,
+    6943,
     250
    ],
    [
     "n",
     "FURTHER LISTENING\n\n\"The Thanksgiving Lie & the Last Supper Cover-Up | NazDogs Episode 3\" (livestream, 29 November 2026). The fish stories run from 3:24 to 4:18.\n\nTranscripts are pointers, not proof: every claim on this board was checked against the held texts, not the recording.",
     1190,
-    6405,
+    6675,
     300
    ],
    [
@@ -486,7 +486,7 @@
     "kam-08",
     "The Luke 24 one is the only one that actually literally says that Jesus ate fish.",
     1190,
-    6667,
+    6937,
     250
    ],
    [
@@ -494,7 +494,7 @@
     "kam-08",
     "multiple different words are being translated to mean fish in that one chapter",
     1190,
-    6816,
+    7086,
     250
    ]
   ],

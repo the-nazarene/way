@@ -1653,7 +1653,11 @@
         else {
           cancelUndo();
           var clicked = itemById(leadId);
-          if (clicked && clicked.t === 'note') {
+          if (clicked && clicked.t === 'note' && presenting) {
+            /* in the walk-through a note opens to read and copy, like any card */
+            lastNoteClick = null;
+            openNoteReader(clicked);
+          } else if (clicked && clicked.t === 'note') {
             /* two clicks in quick succession open the note for writing;
                a single click just leaves it selected. */
             var now = Date.now();
@@ -1782,6 +1786,7 @@
     else if (it.t === 'd') openDocReader(it.k, it.id);
     else if (it.t === 'm') openMomentReader(it);
     else if (it.t === 'w') openWebReader(it);
+    else if (it.t === 'note') openNoteReader(it);
   }
 
   /* A read-only field (a frame title not being renamed, a note while
@@ -3823,6 +3828,52 @@
     row.appendChild(c1);
     foot.appendChild(row);
     showReader();
+  }
+
+  /* A note opened from the walk-through: its words to read, select and copy,
+     its verses live, and a way to write in it. Writing on a shared or prepared
+     board changes only the reader's own copy, in this browser; the board on
+     the site stays as it is. */
+  function openNoteReader(it) {
+    var text = it.text || '';
+    var cut = text.indexOf('\n\n');
+    var head = cut > 0 && cut < 90 ? text.slice(0, cut) : '';
+    resetReader(it.id, verdictOf(text) ? 'CHECK · NOT A SOURCE' : 'NOTE · NOT A SOURCE', head || 'A note');
+    var ctx = readerCtx();
+    var body = $('readerBody');
+    (head ? text.slice(cut + 2) : text).split(/\n{2,}/).forEach(function (para) {
+      if (!para.trim()) return;
+      var pe = el('p', 'note-para');
+      pe.appendChild(linkify(para, ctx));
+      body.appendChild(pe);
+    });
+    $('readerNote').textContent = viewingShared ?
+      'Commentary written for this board, not a source. You can copy it, or write in it: your changes stay in your own copy, in this browser, and the board on the site does not change.' :
+      'Your own words, never confused with a source.';
+    var foot = $('readerFoot');
+    var row = el('div', 'copy-row');
+    var c1 = el('button', 'copy', 'copy the text');
+    c1.type = 'button';
+    c1.addEventListener('click', function () { copyText(it.text || '', c1); });
+    row.appendChild(c1);
+    var w = el('button', 'copy', viewingShared ? 'write in your own copy' : 'write in it');
+    w.type = 'button';
+    w.addEventListener('click', function () { writeInNote(it.id); });
+    row.appendChild(w);
+    foot.appendChild(row);
+    showReader();
+  }
+
+  function writeInNote(id) {
+    closeReader();
+    if (presenting) exitPresent();
+    var it = itemById(id);
+    requestAnimationFrame(function () { requestAnimationFrame(function () {
+      var n = $('nodes').querySelector('.node[data-id="' + id + '"]');
+      if (it && n) fitBox({ x1: it.x, y1: it.y, x2: it.x + n.offsetWidth, y2: it.y + n.offsetHeight });
+      openNoteForWriting(id);
+      if (viewingShared) hint('Writing in your own copy. The board on the site does not change. KEEP THIS AS MY DESK keeps your version in this browser; ⋯ MORE › SAVE FILE gives you a copy to keep.');
+    }); });
   }
 
   function openWebReader(it) {

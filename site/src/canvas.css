@@ -966,3 +966,7 @@ body.phone-walk .phone-body { touch-action: pan-y; }
 .reader-body .read-on:hover, .reader-body .read-on:focus { background: var(--pad); }
 .reader-body .read-on[disabled] { opacity: .6; cursor: progress; }
 .reader-body .read-on-ch { margin: 10px 0 2px; }
+
+/* A note opened in the reader: its own words, selectable, verses live. */
+.reader-body .note-para { margin: 0 0 12px; font-size: 14px; line-height: 1.65; white-space: pre-line; }
+.reader-body .note-para:last-child { margin-bottom: 0; }

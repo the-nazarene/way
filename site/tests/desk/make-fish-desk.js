@@ -48,11 +48,14 @@ const notes = {
     'Press → to walk it. Click any card to read the whole source.', 470),
 
   short: N('short', 'THE SHORT ANSWER\n\n' +
-    '1. THE VERSE IS REAL. After the resurrection, Luke says, "they gave him a piece ' +
-    'of a broiled fish ... And he took it, and did eat before them" (Luke 24:42-43). ' +
-    'That is in the earliest Greek text the library holds; only the words "and of an ' +
-    'honeycomb" were added later. Some people argue the fish itself was added later. ' +
-    'The manuscripts do not support that.\n\n' +
+    '1. LUKE WROTE IT. After the resurrection, Luke says, "they gave him a piece of a ' +
+    'broiled fish ... And he took it, and did eat before them" (Luke 24:42-43). Some ' +
+    'people argue a later copyist slipped the fish into Luke. The oldest Greek text ' +
+    'the library holds already has it; only the words "and of an honeycomb" were ' +
+    'added later.\n\n' +
+    'That settles who wrote the verse, not whether the meal happened. Luke wrote ' +
+    'about 80-90, ten to twenty years after Mark. Mark, the earliest gospel, has no ' +
+    'such meal, and no other gospel tells it.\n\n' +
     '2. THE REAL QUESTION IS WHY HE ATE IT. Luke gives the reason himself: the ' +
     'disciples thought they were seeing a ghost, so he ate in front of them to show he ' +
     'had a body (Luke 24:37-39). The scene is about proving he was alive in the flesh, ' +
@@ -66,13 +69,17 @@ const notes = {
     'purpose is to prove a body. It does not prove he never ate fish. Nothing could.', 560),
 
   /* 1 · the one verse */
-  luke1: N('luke1', 'THE TEXT IS SOLID\n\n' +
+  luke1: N('luke1', 'NO COPYIST ADDED THE FISH\n\n' +
     'The Westcott-Hort Greek New Testament (1881), held in the library, reads at Luke ' +
     '24:42: "a piece of a broiled fish". It has no honeycomb. The King James adds "and of ' +
     'an honeycomb", which entered the text later.\n\n' +
-    'So the fish is in the earliest text and the honeycomb is not. The verse cannot be ' +
-    'set aside as a later addition, and nothing else on this board depends on it ' +
-    'being one.\n\n' +
+    'So the fish is in the earliest text and the honeycomb is not. The verse was in ' +
+    'Luke from the start; it cannot be set aside as a copyist\'s addition.\n\n' +
+    'That is a question about the copies, not about the events. Whether Luke\'s scene ' +
+    'records a meal that happened is a separate question: Luke is the only gospel ' +
+    'that tells it, and the earliest gospel, Mark, has no meal after the ' +
+    'resurrection at all. Nothing else on this board depends on the verse being a ' +
+    'later addition.\n\n' +
     'Held: christianity/Incoming/greek-nt-westcott-hort/03-luke.md'),
 
   luke2: N('luke2', 'WHAT THE MEAL IS FOR\n\n' +
@@ -291,7 +298,7 @@ const rows = [
     { title: 'THE SHORT ANSWER', ci: 0, cols: [[notes.short]] }
   ],
   [
-    { title: '1 · THE ONE VERSE: LUKE 24 · weight: the text is solid', ci: 2,
+    { title: '1 · THE ONE VERSE: LUKE 24 · weight: Luke wrote it; only Luke tells it', ci: 2,
       cols: [[V('Luke 24:36-43'), S(SC, 10)],
              [notes.luke1, notes.luke2],
              [notes.luke3]] }
