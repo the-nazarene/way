@@ -770,9 +770,34 @@
       save();
     });
     p.appendChild(ta);
+    var refs = el('div', 'note-refs');
+    p.appendChild(refs);
+    noteRefs(refs, it.text);
+    ta.addEventListener('blur', function () { noteRefs(refs, it.text); });
     n.appendChild(p);
     setTimeout(function () { ta.style.height = 'auto'; ta.style.height = ta.scrollHeight + 'px'; }, 0);
     return n;
+  }
+
+  /* A note's text is a textarea, so a verse it names cannot be a link inside
+     it. Every held verse the note names gets a tag under it instead: hover
+     to read the verse, click to open it in the reader. */
+  function noteRefs(box, text) {
+    while (box.firstChild) box.removeChild(box.firstChild);
+    var seen = {};
+    refRuns(text).forEach(function (r) {
+      if (!r.key || seen[r.key] || !LINKS.verses[r.key]) return;
+      seen[r.key] = 1;
+      var v = LINKS.verses[r.key];
+      var b = el('button', 'note-ref', r.key);
+      b.type = 'button';
+      var words = v.verses.map(function (x) { return x.text; }).join(' ');
+      b.title = r.key + ' (KJV): ' + (words.length > 400 ? words.slice(0, 397) + '…' : words) + '\n\nClick to read it in context.';
+      b.addEventListener('pointerdown', function (e) { e.stopPropagation(); });
+      b.addEventListener('click', function (e) { e.stopPropagation(); openVerseReader(r.key, null); });
+      box.appendChild(b);
+    });
+    box.hidden = !box.firstChild;
   }
 
   /* A title's width in ch plus its 2px letter-spacing, or the end gets cut. */
@@ -949,6 +974,7 @@
     var svg = $('links'), top = $('linkWords');
     while (svg.firstChild) svg.removeChild(svg.firstChild);
     while (top.firstChild) top.removeChild(top.firstChild);
+    var boxes = null;   // the cards' boxes, measured once, only if a string has words
     for (var i = 0; i < links.length; i++) {
       var a = itemById(links[i].a), b = itemById(links[i].b);
       if (!a || !b) continue;
@@ -986,6 +1012,11 @@
       svg.appendChild(line);
 
       var mx = (pa.x + pb.x) / 2, my = (pa.y + pb.y) / 2, half = 0;
+      if (links[i].words) {
+        var spot = wordsSpot(pa, pb, links[i].words, boxes || (boxes = cardBoxes()));
+        mx = spot.x; my = spot.y;
+        boxes.push(spot.box);   // the next string's words keep clear of these
+      }
       if (links[i].words && wordsEdit !== key)
         half = stringWords(key, links[i].words, mx, my, (isOther ? ' other' : '') + (dim ? ' dim' : '') + (picked ? ' is-picked' : ''));
       if (picked && !presenting) {
@@ -1011,6 +1042,40 @@
   }
 
   function cleanWords(w) { return typeof w === 'string' ? w.replace(/\s+/g, ' ').trim().slice(0, WORDS_MAX) : ''; }
+
+  function cardBoxes() {
+    var out = [];
+    for (var i = 0; i < items.length; i++) {
+      if (items[i].t !== 'frame') out.push(boxOf(items[i]));
+      else out.push({ x: items[i].x, y: items[i].y - 28, w: items[i].w, h: 28 });   // a frame's title bar
+    }
+    return out;
+  }
+
+  /* Where along a string its words sit. The middle when that is clear; a
+     string that runs under a card would otherwise drop its words on top of
+     the card's text, so try points out toward the ends, and failing a clear
+     one take the point that covers the least. */
+  var WORDS_AT = [0.5, 0.4, 0.6, 0.3, 0.7, 0.22, 0.78, 0.14, 0.86];
+  var WORDS_OFF = [0, -16, 16, -30, 30, -46, 46];   // a string that runs along card tops has no clear point on it: lift the words just off it
+  function wordsSpot(pa, pb, text, boxes) {
+    var w = (wordsWidth[text] || text.length * 7.2) + 14, h = 22;
+    var best = null, bestCover = Infinity;
+    for (var k = 0; k < WORDS_AT.length * WORDS_OFF.length; k++) {
+      var t = WORDS_AT[k % WORDS_AT.length], off = WORDS_OFF[Math.floor(k / WORDS_AT.length)];
+      var x = pa.x + (pb.x - pa.x) * t, y = pa.y + (pb.y - pa.y) * t + off;
+      var l = x - w / 2, r = x + w / 2, tp = y - h / 2, bt = y + h / 2, cover = 0;
+      for (var j = 0; j < boxes.length; j++) {
+        var bx = boxes[j];
+        var ox = Math.min(r, bx.x + bx.w) - Math.max(l, bx.x), oy = Math.min(bt, bx.y + bx.h) - Math.max(tp, bx.y);
+        if (ox > 0 && oy > 0) cover += ox * oy;
+      }
+      var spot = { x: x, y: y, box: { x: l, y: tp, w: w, h: h } };
+      if (cover === 0) return spot;
+      if (cover < bestCover) { bestCover = cover; best = spot; }
+    }
+    return best;
+  }
 
   /* Draws one string's words; returns half their width, in desk units. */
   function stringWords(key, text, x, y, cls) {
@@ -1079,8 +1144,9 @@
     inp.placeholder = 'answers, quotes, same words…';
     inp.setAttribute('list', 'stringWordsList');
     inp.setAttribute('aria-label', 'Words on this string');
-    inp.style.left = ((pa.x + pb.x) / 2) + 'px';
-    inp.style.top = ((pa.y + pb.y) / 2) + 'px';
+    var spot = l.words ? wordsSpot(pa, pb, l.words, cardBoxes()) : { x: (pa.x + pb.x) / 2, y: (pa.y + pb.y) / 2 };
+    inp.style.left = spot.x + 'px';
+    inp.style.top = spot.y + 'px';
     inp.style.transform = 'translate(-50%, -50%) scale(' + (1 / tf.scale) + ')';
     $('world').appendChild(inp);
     var done = false;

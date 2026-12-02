@@ -143,7 +143,7 @@ def build(cards, book_files, load_book, aliases, repo_url, root, resolve_pointer
                                "verses": lines, "before": before, "after": after, "truncated": cut,
                                "mentioned": [card["slug"]], "cited": []}
 
-    for key in _desk_verse_keys(root):
+    for key in _desk_verse_keys(root, names, head, more):
         if key in verses:
             continue
         refs = list(find_refs(key, names, head, more))
@@ -186,13 +186,19 @@ def build(cards, book_files, load_book, aliases, repo_url, root, resolve_pointer
     return {"names": names, "verses": verses, "docs": docs, "desks": desks, "moments": moments}, warnings
 
 
-def _desk_verse_keys(root):
+def _desk_verse_keys(root, names=None, head=None, more=None):
+    """Verse cards on the prepared desks, then every verse their notes name
+    (a note shows those as tags the reader can hover and open)."""
     folder = root / "site" / "data" / "desks"
     keys = []
     for path in sorted(folder.glob("*.json")) if folder.exists() else []:
         for it in json.loads(path.read_text(encoding="utf-8"))["desk"].get("it", []):
             if it[0] == "v" and it[1] not in keys:
                 keys.append(it[1])
+            elif it[0] == "n" and names:
+                for key, _book, _span in find_refs(it[1], names, head, more):
+                    if key not in keys:
+                        keys.append(key)
     return keys
 
 
@@ -233,7 +239,8 @@ def _moment(root, key, phrase, resolve_pointer, warnings, name):
 def _prepared_desks(root, cards, verses, docs, warnings, moments=None, resolve_pointer=None):
     """site/data/desks/*.json: whole arguments laid out ahead of time.
 
-    Each file is {slug, title, subtitle, by, formerly, desk} (formerly: old slugs that still open it), where desk is exactly what
+    Each file is {slug, title, subtitle, by, formerly, asks, desk} (formerly: old slugs that still open it;
+    asks: phrasings that bring the board up in the Reading Room's search, every word of one must be in the question), where desk is exactly what
     the desk's COPY JSON produces. Every card, verse, file and string in it is
     checked against this build; anything that no longer resolves is dropped
     with a warning, so a prepared desk can never show a card the build cannot
@@ -295,5 +302,5 @@ def _prepared_desks(root, cards, verses, docs, warnings, moments=None, resolve_p
                 warnings.append(f"desks/{name}: string {a} -> {b} has a missing end, left off")
         desk = dict(d["desk"], it=kept, ln=links)
         out.append({"slug": d["slug"], "title": d["title"], "subtitle": d.get("subtitle", ""),
-                    "by": d.get("by", ""), "formerly": d.get("formerly", []), "listed": d.get("listed", True), "desk": desk})
+                    "by": d.get("by", ""), "formerly": d.get("formerly", []), "listed": d.get("listed", True), "asks": d.get("asks", []), "desk": desk})
     return out

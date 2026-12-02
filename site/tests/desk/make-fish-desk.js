@@ -36,22 +36,27 @@ const notes = {
     'the net.\n\n' +
     'This board lays out everything the library holds on the question, WEIGHTIEST ' +
     'FIRST. The first sections are texts anyone can check in a minute. The last are ' +
-    'arguments people make that the texts we hold do not yet carry.', 520),
+    'arguments some people make that cannot yet be checked against the texts the ' +
+    'library holds.', 520),
 
   how: N('how', 'HOW TO READ THIS BOARD\n\n' +
     'A card with a stamp is a real source, checked against a text the library holds. ' +
     'A card marked NOTE · NOT A SOURCE is commentary. Where a note quotes an ancient ' +
     'writer, it names the held file the words were copied from, so you can check them.\n\n' +
-    'Each section says how much weight it carries, and the strongest reply to it sits ' +
+    'Each section says how much weight it carries, and the strongest point against it sits ' +
     'inside the same section, not in a pile at the end.\n\n' +
     'Press → to walk it. Click any card to read the whole source.', 470),
 
   short: N('short', 'THE SHORT ANSWER\n\n' +
-    '1. THE VERSE IS REAL. Luke 24:42-43 is in the earliest Greek text the library ' +
-    'holds. Only "and of an honeycomb" is a later addition. Arguing the fish away on ' +
-    'manuscript grounds does not hold.\n\n' +
-    '2. WHAT IT IS FOR IS THE OPEN QUESTION. Luke says why he ate: to show the ' +
-    'disciples he was not a spirit (24:37-39). It is a proof of a body, not a menu.\n\n' +
+    '1. THE VERSE IS REAL. After the resurrection, Luke says, "they gave him a piece ' +
+    'of a broiled fish ... And he took it, and did eat before them" (Luke 24:42-43). ' +
+    'That is in the earliest Greek text the library holds; only the words "and of an ' +
+    'honeycomb" were added later. Some people argue the fish itself was added later. ' +
+    'The manuscripts do not support that.\n\n' +
+    '2. THE REAL QUESTION IS WHY HE ATE IT. Luke gives the reason himself: the ' +
+    'disciples thought they were seeing a ghost, so he ate in front of them to show he ' +
+    'had a body (Luke 24:37-39). The scene is about proving he was alive in the flesh, ' +
+    'not about what he usually ate.\n\n' +
     '3. WHEN THE EARLIEST TEXTS REMEMBER HIS MEALS, THEY REMEMBER BREAD: Emmaus, the ' +
     'meal with James in the Gospel according to the Hebrews, Acts 10:41, Ignatius. And ' +
     'when the feedings are recalled, only the loaves are named.\n\n' +
@@ -65,8 +70,9 @@ const notes = {
     'The Westcott-Hort Greek New Testament (1881), held in the library, reads at Luke ' +
     '24:42: "a piece of a broiled fish". It has no honeycomb. The King James adds "and of ' +
     'an honeycomb", which entered the text later.\n\n' +
-    'So the fish is in the earliest text and the honeycomb is not. That is the honest ' +
-    'starting point, and the rest of the case does not need the verse to be shaky.\n\n' +
+    'So the fish is in the earliest text and the honeycomb is not. The verse cannot be ' +
+    'set aside as a later addition, and nothing else on this board depends on it ' +
+    'being one.\n\n' +
     'Held: christianity/Incoming/greek-nt-westcott-hort/03-luke.md'),
 
   luke2: N('luke2', 'WHAT THE MEAL IS FOR\n\n' +
@@ -78,13 +84,13 @@ const notes = {
     '(docetism). Ignatius, writing about 110, tells the same scene for the same reason, ' +
     'and names no food at all: see the next section.'),
 
-  luke3: N('luke3', 'THE STRONGEST REPLY\n\n' +
-    '"It doesn\'t matter why he ate it. He ate it."\n\n' +
-    'True as far as it goes: on Luke\'s telling, the risen Jesus ate fish. What it does ' +
-    'not settle is whether the scene records a meal or makes a point, and whether it ' +
-    'tells us anything about how he ate before the crucifixion. Luke is the only gospel ' +
-    'with it, and Luke wrote after Mark, whose earliest text ends at 16:8 with no ' +
-    'appearance and no meal.'),
+  luke3: N('luke3', 'THE OBVIOUS OBJECTION\n\n' +
+    'Many readers will say: it does not matter why he ate it. He ate it.\n\n' +
+    'That is true as far as it goes. In Luke\'s telling, the risen Jesus ate fish. What ' +
+    'it does not settle is whether the scene records an ordinary meal or makes a point, ' +
+    'or what it tells us about how he ate before the crucifixion. Luke is the only ' +
+    'gospel with it. Mark, the earliest gospel, ends at Mark 16:8 in its earliest ' +
+    'manuscripts, with no appearance and no meal.'),
 
   /* 2 · bread */
   jerome: N('jerome', 'JAMES AND THE BREAD: THE GOSPEL ACCORDING TO THE HEBREWS\n\n' +
@@ -119,11 +125,11 @@ const notes = {
 
   /* 3 · feedings */
   feed: N('feed', 'FISH IN THE STORY, LOAVES IN THE MEMORY\n\n' +
-    'Be straight about the stories first. Fish are in every telling of the feeding of ' +
-    'the 5,000. In Mark the leftovers include them: "twelve baskets full of the ' +
-    'fragments, and of the fishes" (6:43). The 4,000 has "a few small fishes" too ' +
-    '(8:7).\n\n' +
-    'What is striking is how the miracle is REMEMBERED. When Jesus walks the disciples ' +
+    'First, what the stories say. Fish are in every telling of the feeding of the ' +
+    '5,000. In Mark the leftovers include them: "twelve baskets full of the fragments, ' +
+    'and of the fishes" (Mark 6:43). The feeding of the 4,000 has "a few small fishes" ' +
+    'too (Mark 8:7).\n\n' +
+    'The difference is in how the miracle is REMEMBERED afterward. When Jesus walks the disciples ' +
     'back through both feedings, he asks only about loaves (Mark 8:19-21, Matthew ' +
     '16:9-10). After the walk on the water Mark says "they considered not the miracle of ' +
     'the loaves" (6:52). John counts the leftovers as "fragments of the five barley ' +
@@ -140,9 +146,11 @@ const notes = {
   call: N('call', 'CALLED AWAY FROM THE NETS\n\n' +
     'In Mark, the earliest gospel, Jesus calls Simon and Andrew while they are casting a ' +
     'net. There is no catch. They leave the nets: "I will make you to become fishers of ' +
-    'men" (1:17). Matthew follows Mark. John\'s calling (1:35-51) has no boat at all.\n\n' +
-    'Only Luke has the miraculous catch at the calling (5:4-11), and even there, "they ' +
-    'forsook all, and followed him" (5:11).\n\n' +
+    'men" (Mark 1:17). Matthew follows Mark. In John the first disciples are called ' +
+    'with no boat at all (John 1:35-51).\n\n' +
+    'Only Luke, which most scholars date ten to twenty years after Mark (Mark about ' +
+    '70, Luke about 80-90), has a miraculous catch at the calling (Luke 5:4-11). Even ' +
+    'there, "they forsook all, and followed him" (Luke 5:11).\n\n' +
     'Weight: this says nothing about what Jesus ate. It does show the catch is a later ' +
     'layer of the story, and that in every version the call is away from fishing.'),
 
@@ -158,15 +166,17 @@ const notes = {
     'with bread (21:5); the net is full of ichthys, the ordinary word for fish (21:6, 8, ' +
     '11); and on the fire and at the meal it is opsarion (21:9, 10, 13). John\'s feeding ' +
     'also calls the two fish opsaria (6:9, 11).\n\n' +
-    'Handle this carefully. A lexicon gives opsarion as "fish", and in John it plainly ' +
-    'means fish. The word began as "relish, something eaten with bread", which is real ' +
-    'texture, not proof. Lead with it and the lexicon answers you.', 300),
+    'A caution: a Greek dictionary gives opsarion as "fish", and in John it plainly ' +
+    'means fish. The word began as "relish, something eaten with bread". That is ' +
+    'interesting background. It is not evidence that these were not fish.', 300),
 
-  catch: N('catch', 'THE STRONGEST REPLY\n\n' +
-    '"He didn\'t just eat fish. He filled the net by a miracle, then cooked it."\n\n' +
-    'That is the sharper text, sharper than Luke 24. The fair answers: the catch belongs ' +
-    'to the layer of the story only Luke and this epilogue have, and the meal itself has ' +
-    'Jesus feeding others, not eating. It stays a real text. Say so.'),
+  catch: N('catch', 'THE STRONGEST TEXT ON THE OTHER SIDE\n\n' +
+    'Here Jesus does more than eat fish: he fills the net by a miracle, then cooks fish ' +
+    'for the disciples.\n\n' +
+    'That makes John 21 a stronger text for fish than Luke 24. Two things are worth ' +
+    'knowing: the miraculous catch appears only in Luke and in this added chapter, and ' +
+    'in the meal itself Jesus feeds others; the text does not say he eats. Even so, it ' +
+    'is a real text, and it belongs on the board.'),
 
   n153: N('n153', 'THE 153 FISH\n\n' +
     'John 21:11 gives an exact count: "an hundred and fifty and three". People read it as ' +
@@ -202,7 +212,7 @@ const notes = {
   weak0: N('weak0', 'ARGUMENTS THAT DON\'T CARRY WEIGHT YET\n\n' +
     'Each of these is in circulation. Each might turn out to matter. None can be ' +
     'checked against a text the library holds, or the held text reads differently. ' +
-    'They are here so you know what they are and where they stand, not to lean on.', 300),
+    'They are here so you know what they are and where each one stands.', 300),
 
   thomas: N('thomas', 'GOSPEL OF THOMAS 8, THE WISE FISHERMAN\n\n' +
     '"The man is like a wise fisherman who cast his net into the sea and drew it up from ' +
@@ -248,16 +258,16 @@ const notes = {
     'than a motive.'),
 
   /* close */
-  careful: N('careful', 'WHAT A CAREFUL PERSON CAN SAY\n\n' +
-    '"The gospels have Jesus eat fish once, after the resurrection, to show the ' +
-    'disciples he was not a ghost. Every other fish is one he hands out or calls men ' +
-    'away from. When the earliest writers remember his meals by name, they remember ' +
-    'bread, and his own brother is remembered never eating flesh. None of that proves he ' +
-    'never ate fish. It does mean the case that he did rests on one verse with a ' +
-    'different job to do."', 420),
+  careful: N('careful', 'WHERE THE EVIDENCE LEAVES IT\n\n' +
+    'The gospels have Jesus eat fish once, after the resurrection, to show the ' +
+    'disciples he was not a ghost. Every other fish is one he hands out, or one his ' +
+    'first followers leave behind. When the earliest writers remember his meals by ' +
+    'name, they remember bread, and his own brother is remembered never eating flesh.\n\n' +
+    'None of that proves he never ate fish. It does mean the case that he did rests on ' +
+    'one verse that was written to make a different point.', 420),
 
-  acq: N('acq', 'WHAT WE WOULD STILL LIKE TO HOLD\n\n' +
-    'Each would let an argument on this board be checked:\n\n' +
+  acq: N('acq', 'TEXTS THE LIBRARY DOES NOT HOLD YET\n\n' +
+    'Each of these would let an argument on this board be checked:\n\n' +
     '- Tertullian (Against Marcion; on the honeycomb at Luke 24)\n' +
     '- Clement of Alexandria, The Instructor, in full (the first father to name the ' +
     'broiled fish)\n' +
@@ -281,20 +291,20 @@ const rows = [
     { title: 'THE SHORT ANSWER', ci: 0, cols: [[notes.short]] }
   ],
   [
-    { title: '1 · THE ONE VERSE: LUKE 24 · the text is solid', ci: 2,
+    { title: '1 · THE ONE VERSE: LUKE 24 · weight: the text is solid', ci: 2,
       cols: [[V('Luke 24:36-43'), S(SC, 10)],
              [notes.luke1, notes.luke2],
              [notes.luke3]] }
   ],
   [
-    { title: '2 · WHEN HIS MEALS ARE REMEMBERED, IT IS BREAD · strong', ci: 1,
+    { title: '2 · WHEN HIS MEALS ARE REMEMBERED, IT IS BREAD · weight: strong', ci: 1,
       cols: [[V('Luke 24:30-35'), V('Acts 10:40-41')],
              [notes.jerome],
              [notes.ignatius],
              [notes.bread]] }
   ],
   [
-    { title: '3 · THE FEEDINGS: FISH IN THE STORY, LOAVES IN THE MEMORY · strong', ci: 3,
+    { title: '3 · THE FEEDINGS: FISH IN THE STORY, LOAVES IN THE MEMORY · weight: strong', ci: 3,
       cols: [[notes.feed],
              [V('Mark 6:41-44'), V('Mark 6:51-52')],
              [V('Mark 8:5-8'), V('Mark 8:17-21')],
@@ -302,15 +312,15 @@ const rows = [
              [notes.elisha, V('2 Kings 4:42-44')]] }
   ],
   [
-    { title: '4 · THE FISHERMEN: CALLED AWAY FROM THE NETS · moderate', ci: 0,
+    { title: '4 · THE FISHERMEN: CALLED AWAY FROM THE NETS · weight: moderate', ci: 0,
       cols: [[notes.call], [V('Mark 1:16-18'), V('Luke 5:4-11')]] },
-    { title: '5 · JOHN 21: BREAKFAST BY THE SEA · the hardest text', ci: 2,
+    { title: '5 · JOHN 21: BREAKFAST BY THE SEA · the strongest text for fish', ci: 2,
       cols: [[notes.j21, V('John 20:30-31')],
              [V('John 21:9-13'), notes.catch],
              [notes.greek, notes.n153]] }
   ],
   [
-    { title: '6 · THE PEOPLE CLOSEST TO HIM · strong, about the movement', ci: 1,
+    { title: '6 · THE PEOPLE CLOSEST TO HIM · weight: strong, about the movement', ci: 1,
       cols: [[notes.people],
              [S(SC, 14), S(SC, 20)],
              [S(SC, 21), notes.thera]] }
@@ -323,7 +333,7 @@ const rows = [
              [notes.ichthys, notes.marcion]] }
   ],
   [
-    { title: 'WHAT A CAREFUL PERSON CAN SAY', ci: 0,
+    { title: 'WHERE THE EVIDENCE LEAVES IT', ci: 0,
       cols: [[notes.careful], [notes.acq]] },
     { title: 'GO DEEPER, AND FURTHER LISTENING', ci: 2,
       cols: [[D('christianity/biblical-case-for-vegetarian-jesus.md'),
@@ -452,6 +462,7 @@ function layout(H) {
     subtitle: 'One verse says he did. Everything the library holds on the question, weightiest first: the verse, the meals remembered as bread, the feedings, the fishermen, John 21, the people closest to him, and the arguments that don\'t carry weight yet.',
     by: 'The Nazarene Way library',
     listed: false,
+    asks: ['jesus fish', 'jesus ate fish', 'jesus eat fish', 'jesus fishes', 'loaves fishes', 'loaves fish', 'pescatarian', 'luke 24 fish', 'broiled fish'],
     desk: d2
   };
   fs.mkdirSync(require('path').dirname(OUT), { recursive: true });
