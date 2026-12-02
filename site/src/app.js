@@ -695,7 +695,9 @@
     var box = $('libAnswer');
     box.hidden = false;
     box.innerHTML = '';
-    box.appendChild(el('p', 'ans-label', 'Drafting an answer from the library…'));
+    var drafting = el('p', 'ans-label', 'Drafting an answer from the library');
+    drafting.appendChild(el('span', 'lib-dots'));
+    box.appendChild(drafting);
     fetch(ANSWER_API, { method: 'POST', headers: askToken ? { 'Content-Type': 'application/json', 'X-Ask-Token': askToken } : { 'Content-Type': 'application/json' }, body: JSON.stringify({ q: q }) })
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(function (res) { if (seq === libSeq) renderAnswer(box, q, res); })
@@ -706,13 +708,18 @@
     var box = $('libsearch');
     var seq = ++libSeq;
     box.hidden = false;
+    showBoards(q);
     askLibrary(q, seq);
-    $('libStatus').textContent = 'searching\u2026';
+    $('libStatus').textContent = '';
+    $('libLoading').hidden = false;
+    box.classList.add('is-loading');
     ['libCard', 'libSource', 'libResearch', 'libTalk'].forEach(function (id) { $(id).innerHTML = ''; });
+    var done = function () { $('libLoading').hidden = true; box.classList.remove('is-loading'); };
     fetch(SEARCH_API + '?limit=5&q=' + encodeURIComponent(q))
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(function (res) {
         if (seq !== libSeq) return;
+        done();
         ['card', 'source', 'research', 'talk'].forEach(function (g) { res[g] = res[g] || []; });
         var n = res.card.length + res.source.length + res.research.length + res.talk.length;
         $('libStatus').textContent = n ? '' : 'nothing close enough';
@@ -722,8 +729,38 @@
         res.talk.forEach(function (r) { $('libTalk').appendChild(libItem(r, 'talk')); });
       })
       .catch(function () {
-        if (seq === libSeq) $('libStatus').textContent = 'library search is unavailable right now';
+        if (seq === libSeq) { done(); $('libStatus').textContent = 'library search is unavailable right now'; }
       });
+  }
+
+  /* Prepared boards on the Desk that answer this question (a desk file's
+     "asks"): every word of one phrasing must start a word of the question,
+     so "jesus fish" brings up the board for "Did Jesus eat fishes?". */
+  function matchBoards(q) {
+    var words = q.toLowerCase().replace(/[^a-z0-9\s]/g, ' ').split(/\s+/).filter(Boolean);
+    return (DATA.boards || []).filter(function (b) {
+      return b.asks.some(function (a) {
+        return a.toLowerCase().split(/\s+/).every(function (w) {
+          return words.some(function (x) { return x.indexOf(w) === 0; });
+        });
+      });
+    });
+  }
+
+  function showBoards(q) {
+    var box = $('libBoard');
+    var hits = matchBoards(q);
+    box.innerHTML = '';
+    box.hidden = !hits.length;
+    hits.forEach(function (b) {
+      var a = el('a', 'lib-board-link');
+      a.href = 'canvas.html#desk=' + encodeURIComponent(b.slug);
+      a.appendChild(el('span', 'ans-label', 'There is a board for this on the Desk'));
+      a.appendChild(el('strong', 'lib-board-title', b.title));
+      if (b.subtitle) a.appendChild(el('span', 'lib-board-sub', b.subtitle));
+      a.appendChild(el('span', 'lib-board-go', 'OPEN THE BOARD \u2192'));
+      box.appendChild(a);
+    });
   }
 
   function submit(e) {
@@ -741,6 +778,8 @@
     libSeq++;
     $('libsearch').hidden = true;
     $('libAnswer').hidden = true;
+    $('libBoard').hidden = true;
+    $('libLoading').hidden = true;
     $('q').value = '';
     $('hint').textContent = '';
   }

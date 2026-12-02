@@ -318,10 +318,14 @@ def main():
             shutil.copy(ROOT / g["path"], dest)
     settings = json.loads((SITE / "data" / "settings.json").read_text(encoding="utf-8"))
     settings = {k: v for k, v in settings.items() if not k.startswith("_")}
-    (DIST / "data.json").write_text(json.dumps({"cards": cards, "repo": REPO_URL, "kjvHeld": bool(BOOK_FILES), "settings": settings,
-                                                "objections": obj["objections"], "briefs": obj["briefs"]}, ensure_ascii=False, indent=1),
-                                    encoding="utf-8")
     desk, desk_warnings = desk_links.build(cards, BOOK_FILES, load_book, ALIASES, REPO_URL, ROOT, resolve_pointer)
+    # Boards a search can bring up: prepared desks that name the questions they answer.
+    boards = [{"slug": d["slug"], "title": d["title"], "subtitle": d["subtitle"], "asks": d["asks"]}
+              for d in desk["desks"] if d.get("asks")]
+    (DIST / "data.json").write_text(json.dumps({"cards": cards, "repo": REPO_URL, "kjvHeld": bool(BOOK_FILES), "settings": settings,
+                                                "objections": obj["objections"], "briefs": obj["briefs"], "boards": boards},
+                                               ensure_ascii=False, indent=1),
+                                    encoding="utf-8")
     (DIST / "desk.json").write_text(json.dumps(desk, ensure_ascii=False), encoding="utf-8")
     print(f"desk: {len(desk['verses'])} verse references held, {len(desk['docs'])} go-deeper files"
           + (f", {len(desk_warnings)} references not in the KJV file (no desk card made):" if desk_warnings else ""))

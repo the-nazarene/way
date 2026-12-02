@@ -323,7 +323,32 @@ a { color: var(--blue); }
 .ans-expand { margin-top: 6px; padding: 4px 10px; font: inherit; font-size: 13px; color: var(--blue); background: none; border: 1px solid currentColor; cursor: pointer; }
 .ans-expand:disabled { cursor: default; opacity: .7; }
 .ans-ask, .ans-talks { font-size: 13px; }
-@media (max-width: 800px) { .libsearch-cols { grid-template-columns: 1fr; } .libsearch { margin: 0 16px 16px; } }
+/* The repo the search reads, one click away: open source, take it home. */
+.libsearch-head { flex-wrap: wrap; }
+.lib-repo { color: inherit; text-decoration: none; border-bottom: 1px dotted currentColor; cursor: help; }
+.lib-repo:hover, .lib-repo:focus { color: var(--red); }
+.lib-open { margin-left: auto; font-family: var(--type); font-size: 11px; letter-spacing: 1px; color: var(--blue); text-decoration: none; border-bottom: 1px solid transparent; }
+.lib-open:hover, .lib-open:focus { border-bottom-color: currentColor; }
+/* While the search runs: say so, plainly, where the results will land. */
+.lib-loading { margin: 4px 0 16px; padding: 12px 14px; border: 1px dashed var(--card-border); background: rgba(0,0,0,0.03); }
+.lib-loading[hidden], .lib-board[hidden] { display: none; }
+.lib-loading-line { margin: 0 0 4px; font-family: var(--type); font-size: 15px; letter-spacing: 1px; color: var(--red); text-transform: uppercase; display: flex; align-items: center; gap: 10px; }
+.lib-loading-sub { margin: 0; font-size: 13px; color: var(--muted); line-height: 1.5; }
+.lib-spin { width: 14px; height: 14px; border: 2px solid currentColor; border-right-color: transparent; border-radius: 50%; animation: lib-spin 0.8s linear infinite; flex: none; }
+.lib-dots::after { content: '\2026'; display: inline-block; overflow: hidden; vertical-align: bottom; width: 0; animation: lib-dots 1.2s steps(4, end) infinite; }
+@keyframes lib-spin { to { transform: rotate(360deg); } }
+@keyframes lib-dots { to { width: 1.1em; } }
+.libsearch.is-loading .libsearch-cols { display: none; }
+@media (prefers-reduced-motion: reduce) { .lib-spin { animation: none; } .lib-dots::after { animation: none; width: auto; } }
+/* A prepared board on the Desk that answers the question. */
+.lib-board { margin: 0 0 16px; }
+.lib-board-link { display: block; max-width: 760px; padding: 12px 14px; color: var(--ink); text-decoration: none; border: 2px solid var(--ink); background: rgba(0,0,0,0.02); }
+.lib-board-link + .lib-board-link { margin-top: 8px; }
+.lib-board-link:hover, .lib-board-link:focus { border-color: var(--red); }
+.lib-board-title { display: block; font-family: var(--type); font-size: 18px; margin: 0 0 4px; }
+.lib-board-sub { display: block; font-size: 13px; color: var(--muted); line-height: 1.45; }
+.lib-board-go { display: inline-block; margin-top: 8px; font-family: var(--type); font-size: 12px; letter-spacing: 1px; color: var(--red); }
+@media (max-width: 800px) { .libsearch-cols { grid-template-columns: 1fr; } .libsearch { margin: 0 16px 16px; } .lib-open { margin-left: 0; } }
 
 /* GO DEEPER files, opened in the reader */
 .reader.reader-wide { width: min(860px, 100%); }
