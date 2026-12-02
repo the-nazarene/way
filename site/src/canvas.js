@@ -3566,7 +3566,7 @@
 
   function compact(list) { return list.filter(function (x) { return !!x; }); }
 
-  function passageBlock(label, before, verses, after, phrase) {
+  function passageBlock(label, before, verses, after, phrase, file) {
     var d = el('div', 'passage');
     d.appendChild(el('div', 'plabel', label + ' (KJV) · in context'));
     var addVerse = function (v, dim, hl) {
@@ -3578,7 +3578,71 @@
     (before || []).forEach(function (v) { addVerse(v, true, false); });
     verses.forEach(function (v) { addVerse(v, false, true); });
     (after || []).forEach(function (v) { addVerse(v, true, false); });
+    var shown = (after && after.length ? after : verses);
+    if (file && shown.length) readOn(d, file, shown[shown.length - 1].n, addVerse);
     return d;
+  }
+
+  /* ================= reading on in the held KJV ================= */
+  /* Under a passage, READ ON loads the next verses from the same held file, ten
+     at a time, across chapter breaks. The text comes from the repo's own KJV
+     (the file the build checked the verse against), never from anywhere else. */
+
+  var READ_ON = 10;
+  var kjvBooks = {};
+
+  function rawUrl(file) {
+    var repo = DATA.repo || 'https://github.com/the-nazarene/way/blob/main/';
+    return repo.replace('https://github.com/', 'https://raw.githubusercontent.com/').replace('/blob/', '/') +
+      String(file).replace(/\\/g, '/');
+  }
+
+  function loadBook(file) {
+    if (!kjvBooks[file]) {
+      kjvBooks[file] = fetch(rawUrl(file)).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        return r.text();
+      }).then(function (text) {
+        var out = [], re = /^\*\*(\d+:\d+)\*\*\s+(.*)$/gm, m;
+        while ((m = re.exec(text))) out.push({ n: m[1], text: m[2] });
+        if (!out.length) throw new Error('no verses');
+        return out;
+      });
+      kjvBooks[file].catch(function () { delete kjvBooks[file]; });
+    }
+    return kjvBooks[file];
+  }
+
+  function readOn(block, file, lastN, addVerse) {
+    var btn = el('button', 'read-on', 'READ ON ▾ next ' + READ_ON + ' verses');
+    btn.type = 'button';
+    var last = lastN;
+    btn.addEventListener('click', function () {
+      btn.disabled = true;
+      btn.textContent = 'loading…';
+      loadBook(file).then(function (all) {
+        var i = -1;
+        for (var k = 0; k < all.length; k++) if (all[k].n === last) { i = k; break; }
+        var next = i < 0 ? [] : all.slice(i + 1, i + 1 + READ_ON);
+        block.removeChild(btn);
+        next.forEach(function (v) {
+          if (v.n.split(':')[0] !== last.split(':')[0]) block.appendChild(el('div', 'plabel read-on-ch', 'Chapter ' + v.n.split(':')[0]));
+          addVerse(v, false, false);
+          last = v.n;
+        });
+        if (i + 1 + READ_ON < all.length && next.length) {
+          btn.disabled = false;
+          btn.textContent = 'READ ON ▾ next ' + READ_ON + ' verses';
+          block.appendChild(btn);
+        } else {
+          block.appendChild(el('div', 'plabel', 'The end of the book.'));
+        }
+      }).catch(function () {
+        btn.disabled = false;
+        btn.textContent = 'Couldn’t load the next verses. Try again';
+      });
+    });
+    block.appendChild(btn);
   }
 
   function openReader(src, card, origin) {
@@ -3592,7 +3656,7 @@
     if (src.passages && src.passages.length) {
       for (var p = 0; p < src.passages.length; p++) {
         var pas = src.passages[p];
-        body.appendChild(passageBlock(pas.label, pas.before, pas.verses, pas.after, src.phrase));
+        body.appendChild(passageBlock(pas.label, pas.before, pas.verses, pas.after, src.phrase, pas.file));
       }
     } else if (src.snippet) {
       var sn = el('div', 'snippet');
@@ -3701,7 +3765,7 @@
     st.appendChild(el('span', null, 'King James Version, public domain'));
 
     var body = $('readerBody');
-    body.appendChild(passageBlock(v.label, v.before, v.verses, v.after, null));
+    body.appendChild(passageBlock(v.label, v.before, v.verses, v.after, null, v.file));
     if (v.truncated) body.appendChild(el('div', 'plabel', 'The first ' + v.verses.length + ' verses of the range are shown. The rest are in the held file.'));
     $('readerNote').textContent = 'A verse the case files cite in their own words. The build found it in the held KJV, which is the only reason it can be on the desk.';
 
