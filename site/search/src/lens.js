@@ -18,7 +18,7 @@ export const LENS_POINTS = {
   L6: "John is read as a late, theologically developed gospel written so that its readers might believe. Its long discourses are the least likely material to be verbatim; where a Synoptic or Thomas parallel exists, that comes first. A line from John weighs most when it runs against John's own interest (the Father is greater than I).",
   L7: 'Thomas is a real, early-kernel sayings collection with a late, accreted form; the mainstream date is around 140 CE and a minority of specialists argue 50-70. It is corroboration and a witness to an early Christianity with no cross, blood or apocalypse, not a replacement canon. The library adds no documents and removes none.',
   L8: "Say what is uncertain. Concede cleanly where the other side is right, label inference as inference, and mark open questions as open. Overclaiming one point costs the uncontested ones.",
-  L9: 'Distinguish three things in every answer: what Jesus said, what Paul said, and what the institutional church later codified (Nicaea, Augustine, the Reformation, Darby). State the mainstream reading fairly before the library departs from it.',
+  L9: 'Distinguish three things in every answer: what Jesus said, what Paul said, and what the institutional church later codified (Nicaea, Augustine, the Reformation, Darby). Give the mainstream reading its strongest form, then show where and why the library departs from it.',
   L10: 'Tone: recovering, not debunking. Warm, direct, curious, never preachy, sneering or adversarial. Welcome the person, not the position. Christians reading this love Jesus; so does the library.',
 
   // ── What the library has concluded (each is a card) ────────────────────────

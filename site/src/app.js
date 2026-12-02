@@ -562,6 +562,14 @@
     return p;
   }
 
+  // How hard the library holds the position the answer leads with (its
+  // strength in POSITIONS.md).
+  var STRENGTH = {
+    strong: 'Strong case',
+    leans: 'Leans this way, short of proof',
+    open: 'Open question: the library’s best reading',
+  };
+
   function labelled(label, text, passages) {
     var p = cited(text, passages);
     p.insertBefore(el('b', null, label + ' '), p.firstChild);
@@ -664,18 +672,22 @@
     } else {
       box.appendChild(el('p', 'ans-label', res.label || ''));
       box.appendChild(el('p', 'ans-short', a.short_answer));
+      if (STRENGTH[res.strength]) box.appendChild(el('p', 'ans-strength', STRENGTH[res.strength]));
       (a.jesus_words || []).forEach(function (w) { box.appendChild(quoted(w)); });
-      if (a.mainstream) box.appendChild(labelled('The usual reading:', a.mainstream, ps));
+      // The library's case, then the other side at its best, then the
+      // library's answer to it.
       if (a.library_view) box.appendChild(labelled('What the library finds:', a.library_view, ps));
       (a.supporting || []).forEach(function (w) { box.appendChild(quoted(w)); });
+      if (a.mainstream) box.appendChild(labelled('The best case the other way:', a.mainstream, ps));
       if (a.against && (a.against.text || a.against.quote)) {
-        box.appendChild(el('p', 'ans-prose')).appendChild(el('b', null, 'The strongest verse the other way:'));
+        if (!a.mainstream) box.appendChild(el('p', 'ans-prose')).appendChild(el('b', null, 'The best case the other way:'));
         box.appendChild(quoted(a.against));
         if (a.against.note) box.appendChild(cited(a.against.note, ps));
       } else if (a.against && a.against.note) {
-        box.appendChild(labelled('The other side:', a.against.note, ps));
+        box.appendChild(a.mainstream ? cited(a.against.note, ps) : labelled('The best case the other way:', a.against.note, ps));
       }
-      if (a.not_settled) box.appendChild(labelled('Not settled:', a.not_settled, ps));
+      if (a.reply) box.appendChild(labelled('The library’s answer:', a.reply, ps));
+      if (a.not_settled) box.appendChild(labelled('Where it stops:', a.not_settled, ps));
       if (a.lens || res.id) box.appendChild(lensBlock(a.lens, res.lensLabel, res.id));
     }
     if (res.talks && res.talks.length) {

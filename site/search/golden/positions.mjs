@@ -11,8 +11,8 @@ import { writeFileSync } from 'node:fs';
 
 // [question, card, words the headline should carry (any one of each group)]
 export const POSITIONS = [
-  ['Did Jesus eat fish?', 'sacrifice-culture-vegetarian-jesus', [['no flesh', 'no meat', 'ate none', 'vegetarian'], ['James', 'closest', 'around him', 'followers']]],
-  ['Was Jesus vegetarian?', 'sacrifice-culture-vegetarian-jesus', [['no flesh', 'no meat', 'ate none', 'vegetarian'], ['James', 'closest', 'around him', 'followers']]],
+  ['Did Jesus eat fish?', 'sacrifice-culture-vegetarian-jesus', [['no flesh', 'no meat', 'ate none', 'vegetarian'], ['James', 'closest', 'around him', 'followers', 'ate with him', 'every day']]],
+  ['Was Jesus vegetarian?', 'sacrifice-culture-vegetarian-jesus', [['no flesh', 'no meat', 'ate none', 'vegetarian'], ['James', 'closest', 'around him', 'followers', 'ate with him', 'every day']]],
   ['Did Jesus eat meat?', 'sacrifice-culture-vegetarian-jesus', [['no flesh', 'no meat', 'ate none', 'vegetarian']]],
   ['Did Jesus support animal sacrifice?', 'sacrifice-culture-vegetarian-jesus', [['mercy', 'opposed', 'rejected', 'against']]],
   ['Does God need blood to forgive?', 'blood-atonement-and-salvation', [['no', 'not', 'never']]],
@@ -36,6 +36,7 @@ export const POSITIONS = [
 // no position should be claimed on these
 export const OPEN = ['Will my dog go to heaven?', 'What did Jesus say about pizza?'];
 
+const LIBRARY_OPENING = /^\s*(the library(['’]s)? (concludes|reads|holds|treats|judges|finds|working position|position)|(in|as) (its|a) working position|on the library's reading)/i;
 const MAINSTREAM_OPENING = /^\s*(the (gospels?|bible|scriptures?) (say|says|show|shows)|most christians|traditionally|the usual reading|the library (does not|doesn't|makes no|claims no))/i;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -49,6 +50,8 @@ export function grade(row, res) {
   groups.forEach((g) => { if (!g.some((w) => head.includes(w.toLowerCase()))) fails.push(`headline lacks one of: ${g.join(' / ')}`); });
   if (!(a.against && (a.against.ref || a.against.quote))) fails.push('no passage on the other side');
   if (!(a.mainstream || '').trim()) fails.push('no mainstream reading');
+  if (!(a.reply || '').trim()) fails.push('the other side is not answered');
+  if (LIBRARY_OPENING.test(a.short_answer || '')) fails.push('opens with the library instead of the claim');
   return fails;
 }
 

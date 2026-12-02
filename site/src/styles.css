@@ -319,6 +319,7 @@ a { color: var(--blue); }
 .ans-background { margin: 10px 0; padding: 8px 12px; border: 1px dashed var(--card-border); color: var(--muted); }
 .ans-lens { margin: 12px 0; padding: 10px 14px; background: rgba(31,78,121,0.07); border-left: 3px solid var(--blue); }
 .ans-lens .ans-label { color: var(--blue); }
+.ans-strength { font-family: var(--type); font-size: 11px; letter-spacing: 1px; text-transform: uppercase; color: var(--muted); margin: -4px 0 10px; }
 .ans-lens-tag { font-family: var(--mono); font-size: 10px; text-decoration: none; border-bottom: 1px dotted currentColor; color: var(--blue); margin-left: 2px; cursor: help; vertical-align: super; }
 .ans-expand { margin-top: 6px; padding: 4px 10px; font: inherit; font-size: 13px; color: var(--blue); background: none; border: 1px solid currentColor; cursor: pointer; }
 .ans-expand:disabled { cursor: default; opacity: .7; }

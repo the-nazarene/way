@@ -5,9 +5,11 @@ export const POSITIONS = [
   "title": "Does God need blood to forgive?",
   "status": "card",
   "card": "blood-atonement-and-salvation",
+  "strength": "strong",
   "asks": "why did Jesus have to die, did Jesus die for my sins, blood atonement, penal substitution, substitutionary atonement, is the cross a payment, washed in the blood, without shedding of blood there is no forgiveness, how are sins forgiven, did God require a sacrifice, what does the cross mean, ransom for many, Jesus paid it all, how am I saved, what saves",
-  "position": "No. The library concludes that God does not need blood to forgive and that Jesus never taught he did: every time he is asked directly how to be saved or forgiven, he answers with repentance, mercy, keeping the commandments and forgiving others, never with his own death. Penal substitution is a Levitical framework laid over a Roman execution, argued by Paul, formalized by later theologians and read back into the gospels by editors whose hand is visible, while the prophets had already said God desires mercy, not sacrifice, and the earliest communion prayers (Didache 9-10) carry no blood theology.",
+  "position": "No. God does not need blood to forgive, and Jesus never taught that he did: every time he is asked directly how to be saved or forgiven, he answers with repentance, mercy, keeping the commandments and forgiving others, never with his own death. Penal substitution is a Levitical framework laid over a Roman execution, argued by Paul, formalized by later theologians and read back into the gospels by editors whose hand is visible, while the prophets had already said God desires mercy, not sacrifice, and the earliest communion prayers (Didache 9-10) carry no blood theology.",
   "against": "Mark 10:45 has Jesus give his life as a ransom for many, Matthew 26:28 has his blood shed for the remission of sins, and Hebrews 9:22 says without shedding of blood there is no remission.",
+  "answer": "Mark 10:45 is early and the library keeps it, but a ransom frees captives; it does not say God needs blood before he can forgive. In Matthew 26:28 the words for the remission of sins are Matthew's addition to Mark's cup saying, an edit moving toward his own theology. Hebrews is a sermon on the Levitical system, not the teaching of Jesus, and when Jesus is asked how to be forgiven he answers with forgiving others, never with his death.",
   "limit": "The library does not minimize the cross or dismiss Mark 10:45, which it concedes is early ransom language; it argues only that ransom is not God demanding blood before he can forgive, and asks who put the price tag on the cross.",
   "evidence": [
    {
@@ -61,9 +63,11 @@ export const POSITIONS = [
   "title": "Is Paul a reliable source for what Jesus taught?",
   "status": "card",
   "card": "pauls-legitimacy",
+  "strength": "strong",
   "asks": "did Paul know Jesus, did Paul ever meet Jesus, Paul vs James, Paul vs Peter, was Paul a false apostle, was Paul a real apostle, does Paul contradict Jesus, Paul's gospel by revelation, Damascus road, faith alone, works of the law, why trust Paul, who wrote most of the New Testament, Paul hijacked Christianity, Pauline Christianity, Galatians 1",
   "position": "No, not for what Jesus taught. Paul never met the living Jesus, grounded his gospel in private revelation rather than in what the men who walked with Jesus handed on, and almost never quotes Jesus; he reversed in writing a ruling James gave with him in the room, and the Jewish-Christian communities descended from the Jerusalem church named him an opponent. He is a primary source for Paul's theology, not for Jesus's teaching.",
   "against": "Galatians 1:18-19 and 2:9 have Paul spending fifteen days with Peter, meeting James, and receiving the right hand of fellowship, and 2 Peter 3:15-16 calls him our beloved brother Paul.",
+  "answer": "Fifteen days with Peter adjusts the biography, not the source: Paul himself says his gospel came by revelation and that the pillars added nothing to it. The right hand of fellowship accepted a mission to the Gentiles, not a theology, and Paul later reversed James's ruling in writing. 2 Peter's authorship is contested, and even it concedes Paul is hard to understand and easy to twist.",
   "limit": "The claim is structural, not about his character; nothing here requires Paul to be a fraud or a liar, only that his gospel has a different source and content from Jesus's teaching.",
   "evidence": [
    {
@@ -123,9 +127,11 @@ export const POSITIONS = [
   "title": "Did Jesus claim to be God?",
   "status": "card",
   "card": "trinity-deity-of-jesus",
+  "strength": "strong",
   "asks": "is Jesus God, did Jesus say he was God, did Jesus claim to be God, divinity of Christ, deity of Christ, was Jesus divine, the Trinity, is the Trinity in the Bible, Son of God, I and the Father are one, my Lord and my God, before Abraham was I am, the Father is greater than I, three in one, homoousios, Nicaea, God incarnate, is Jesus equal to God",
-  "position": "The library concludes that nothing Jesus says asserts what Nicaea asserts, one identical substance and co-equality with the Father: in his own words the traffic runs one way (the Father is greater, the Father is the only true God, authority is given to the Son, the Son does not know the day). The doctrine that resolves those texts was built in the fourth and fifth centuries (325, 381, 451), and what Jesus taught was participatory divinity, the unity with the Father he prays his followers will share.",
+  "position": "No, not in the Nicene sense. Nothing Jesus says asserts what Nicaea asserts, one identical substance and co-equality with the Father: in his own words the traffic runs one way (the Father is greater, the Father is the only true God, authority is given to the Son, the Son does not know the day). The doctrine that resolves those texts was built in the fourth and fifth centuries (325, 381, 451), and what Jesus taught was participatory divinity, the unity with the Father he prays his followers will share.",
   "against": "John 20:28 (My Lord and my God), John 8:58 (Before Abraham was, I am), Mark 14:62 at his trial, and Matthew 28:19 with its triadic baptism formula.",
+  "answer": "Each of those texts claims exalted status; none claims one substance with the Father. John 20:28 sits three verses from John's statement that he wrote to produce belief, and in the same chapter the risen Jesus calls the Father my God and your God. Mark 14:62 claims enthronement at the right hand, beside God, not identity with him. Matthew 28:19 and the Didache show three names were early; co-equal substance was defined in 325 and 381.",
   "limit": "The library does not deny that the New Testament distinguishes Father from Son, does not deny Jesus's exalted status or that triadic language is early, and concedes Mark 14:62 is likely the earlier reading; the claim is only that co-equal substance is not in Jesus's words.",
   "evidence": [
    {
@@ -179,9 +185,11 @@ export const POSITIONS = [
   "title": "Is the rapture biblical?",
   "status": "card",
   "card": "rapture-end-times",
+  "strength": "strong",
   "asks": "is the rapture real, is the rapture in the Bible, when is the rapture, left behind, pre-tribulation rapture, end times, last days, second coming, one will be taken and one left, caught up in the air, tribulation, Darby, dispensationalism, Scofield, will Christians be taken up, is the world ending",
-  "position": "No. The library concludes the pre-tribulation rapture, the seven-year tribulation and the two-phase second coming are one system assembled by John Nelson Darby in the late 1820s and 1830s, spread by the Scofield Reference Bible (1909) and Left Behind. Jesus taught a kingdom already present and growing, and where he describes a sorting the direction is reversed: the wicked are taken away and the righteous remain to inherit the earth.",
+  "position": "No. The pre-tribulation rapture, the seven-year tribulation and the two-phase second coming are one system assembled by John Nelson Darby in the late 1820s and 1830s, spread by the Scofield Reference Bible (1909) and Left Behind. Jesus taught a kingdom already present and growing, and where he describes a sorting the direction is reversed: the wicked are taken away and the righteous remain to inherit the earth.",
   "against": "Matthew 24:40 (the one shall be taken, and the other left) and 1 Thessalonians 4:17 (caught up to meet the Lord in the air).",
+  "answer": "Read Matthew 24:40 with the verse before it: Jesus has just said the flood came and took them all away, so the taken are the judged and the one left is spared, as in the parable where the tares are gathered first. 1 Thessalonians 4:17 is Paul, not Jesus, and it describes meeting the Lord at his coming, one event, not a secret removal years before it.",
   "limit": "The library does not deny a future coming or judgment (the kingdom is present and coming), and treats 1 Thessalonians 4 as Paul rather than Jesus; the target is the Darby system, not every end-times belief.",
   "evidence": [
    {
@@ -231,9 +239,11 @@ export const POSITIONS = [
   "title": "Did Jesus teach eternal conscious torment?",
   "status": "card",
   "card": "hell-afterlife",
+  "strength": "strong",
   "asks": "is hell real, is hell eternal, eternal hell, eternal torment, what happens when you die, will I go to hell, did Jesus talk about hell, Gehenna, lake of fire, annihilation, conditional immortality, universalism, will everyone be saved, eternal punishment, the rich man and Lazarus, afterlife, weeping and gnashing of teeth",
-  "position": "No. The library concludes Jesus warned of judgment constantly, but judgment by deeds, in a place named after a real valley outside Jerusalem, ending in destruction rather than endless conscious torture; eternal conscious torment owes more to Greco-Roman Tartarus and medieval theology than to the red text. Its reading is conditional immortality (the wicked are destroyed), with universal restoration respected as a secondary possibility.",
+  "position": "No. Jesus warned of judgment constantly, but judgment by deeds, in a place named after a real valley outside Jerusalem, ending in destruction rather than endless conscious torture; eternal conscious torment owes more to Greco-Roman Tartarus and medieval theology than to the red text. Its reading is conditional immortality (the wicked are destroyed), with universal restoration respected as a secondary possibility.",
   "against": "Matthew 25:46 (everlasting punishment, the same word as everlasting life) and the rich man and Lazarus in Luke 16:19-31.",
+  "answer": "However long the punishment of Matthew 25:46 lasts, the people in that scene are sorted by whether they fed the hungry and visited the prisoner, a judgment by deeds; and Jesus's own verb elsewhere is destroy, soul and body. The rich man and Lazarus is a parable, and reading its stage furniture as a map of the afterlife is the same move that builds a rapture out of Matthew 24.",
   "limit": "The library does not soften judgment or deny it is real, and does not require universalism; it claims only that endless conscious torment is not what Jesus threatened.",
   "evidence": [
    {
@@ -281,9 +291,11 @@ export const POSITIONS = [
   "title": "Where did Jesus's movement come from?",
   "status": "card",
   "card": "essene-nazarene-origins",
+  "strength": "strong",
   "asks": "was Jesus an Essene, Jesus and the Essenes, Dead Sea Scrolls and Jesus, Qumran, who were the Nazarenes, Jesus the Nazarene, Ebionites, Jewish Christians, James the Just, James brother of Jesus, flight to Pella, children of light, did Jesus start a new religion, was John the Baptist an Essene, the first church in Jerusalem, Way of the Nazarene",
-  "position": "The library concludes Jesus emerged from the Essene-Nazarene reform stream of Second Temple Judaism, not out of nowhere: the Dead Sea Scrolls share his movement's distinctive vocabulary, proof texts, immersion, communal life, twelve-and-three structure and break with the Temple establishment. After him, leadership passed to his brother James and cousin Simeon, the community moved to Pella and survived as the Nazarenes and Ebionites until the church declared Jesus's own sect heretical.",
+  "position": "Jesus emerged from the Essene-Nazarene reform stream of Second Temple Judaism, not out of nowhere: the Dead Sea Scrolls share his movement's distinctive vocabulary, proof texts, immersion, communal life, twelve-and-three structure and break with the Temple establishment. After him, leadership passed to his brother James and cousin Simeon, the community moved to Pella and survived as the Nazarenes and Ebionites until the church declared Jesus's own sect heretical.",
   "against": "Mark 2:16 has Jesus eating with publicans and sinners, unlike rigid Essene separatists, and the Temple Scroll and 4QMMT prescribe sacrifice.",
+  "answer": "The facts are granted: Jesus ate with sinners and kept no Qumran rule. The claim is stream, not membership, and reform movements criticize their parent tradition most sharply. Qumran's sacrifice texts show a boycott of an illegitimate priesthood, not an abolition; what the scrolls show is a Torah-keeping movement that lived without an altar and put forgiveness in inner change. The claim that God never commanded sacrifice comes from the prophets, not the scrolls.",
   "limit": "The claim is stream, not membership: Jesus need not have kept Qumran's rules, Qumran was a sacrifice boycott rather than an abolition, and a pre-Christian Nazarene sect (Panarion 18) is a possibility the library does not lean on.",
   "evidence": [
    {
@@ -343,9 +355,11 @@ export const POSITIONS = [
   "title": "Where is the kingdom, and what is the oldest Christian teaching?",
   "status": "card",
   "card": "two-ways-kingdom-within",
+  "strength": "strong",
   "asks": "where is the kingdom of God, what is the kingdom of heaven, the kingdom is within you, is heaven a place, the two ways, way of life and way of death, oldest Christian teaching, what did the first Christians believe, Didache, how do I enter the kingdom, how do I get to heaven, narrow gate, entos hymon, kingdom among you, is salvation by works",
-  "position": "The library concludes the oldest recoverable teaching of the Jesus movement is not a creed but the Two Ways, a way of life and a way of death chosen by what you do: Jesus taught it, the Didache catechized converts in it before baptism, and Qumran already held it. In it the kingdom is not a destination after death qualified for by belief, but a present reality within and among people that most walk past without seeing, entered by walking the way.",
+  "position": "The oldest recoverable teaching of the Jesus movement is not a creed but the Two Ways, a way of life and a way of death chosen by what you do: Jesus taught it, the Didache catechized converts in it before baptism, and Qumran already held it. In it the kingdom is not a destination after death qualified for by belief, but a present reality within and among people that most walk past without seeing, entered by walking the way.",
   "against": "Matthew 7:21 and the future day of the Son of Man in Luke 17:24 are read as making the kingdom future and entry a matter of faith, and Didache 1:3-2:1 is a later layer.",
+  "answer": "Matthew 7:21 puts the line at doing the will of the Father, not at believing, so it is evidence for the Two Ways, not against it. Luke 17:24 describes a future day, and the library holds both: present now and prayed toward. Even granting the Didache's late layer, the editor who added Jesus sayings added more conduct, not a creed.",
   "limit": "The library does not deny a future consummation (present and coming, both), grants that entos hymon can mean among you, and concedes the Didache has a late layer.",
   "evidence": [
    {
@@ -399,9 +413,11 @@ export const POSITIONS = [
   "title": "Did Jesus oppose animal sacrifice and the Temple?",
   "status": "card",
   "card": "sacrifice-culture-vegetarian-jesus",
+  "strength": "strong",
   "asks": "did Jesus oppose animal sacrifice, did Jesus oppose the Temple, cleansing of the Temple, why did Jesus flip the tables, money changers, I desire mercy not sacrifice, did God want sacrifices, animal sacrifice in the Bible, why was Jesus killed, did Jesus keep Passover, Lamb of God, is Jesus the final sacrifice, did the first Christians sacrifice, Jeremiah 7:22",
-  "position": "Yes. The library concludes Jesus stood in the prophetic tradition that rejected animal sacrifice as something God never asked for: he quoted Hosea's mercy, not sacrifice twice, praised the scribe who put love above all burnt offerings, and shut down the sacrificial trade in the Temple while quoting Jeremiah 7, the chapter where God denies commanding burnt offerings, an act that led to his death. His brother James and the Nazarene-Ebionite successors held sacrifice unlawful, so reading his death as the blood sacrifice God required inverts what he opposed.",
+  "position": "Yes. Jesus stood in the prophetic tradition that rejected animal sacrifice as something God never asked for: he quoted Hosea's mercy, not sacrifice twice, praised the scribe who put love above all burnt offerings, and shut down the sacrificial trade in the Temple while quoting Jeremiah 7, the chapter where God denies commanding burnt offerings, an act that led to his death. His brother James and the Nazarene-Ebionite successors held sacrifice unlawful, so reading his death as the blood sacrifice God required inverts what he opposed.",
   "against": "Matthew 8:4 sends the healed leper to offer the gift that Moses commanded, Luke 22:15 has him eager to keep Passover, Matthew 5:17 says he came not to destroy the Law, and Acts 21:23-26 has James arrange Temple offerings.",
+  "answer": "The leper is sent to the priest after Jesus has already healed him, free and outside the system, as a testimony to them; the offering restores a quarantined man to civic life. Jesus kept Passover, but no gospel narrates him eating the lamb: what all three Synoptics narrate is bread and wine. Matthew 5:17 keeps the Law the way the prophets kept it, rejecting the cult inside the covenant, the position Jesus praised in Mark 12:33-34. Acts 21 is Luke's account of James, not the teaching of Jesus.",
   "limit": "The claim is about where Jesus located God's requirement, not that he boycotted all ritual; he sent the leper to the priest, assumed an altar in Matthew 5:24 and kept Passover, and the Hosea citations are Matthew-only.",
   "evidence": [
    {
@@ -461,9 +477,11 @@ export const POSITIONS = [
   "title": "Did Jesus eat meat or fish? Was he vegetarian?",
   "status": "card",
   "card": "sacrifice-culture-vegetarian-jesus",
+  "strength": "leans",
   "asks": "was Jesus a vegetarian, was Jesus vegan, did Jesus eat meat, did Jesus eat fish, what did Jesus eat, did Jesus eat lamb at Passover, did the disciples eat meat, was James vegetarian, Ebionites meat, loaves and fishes, the risen Jesus ate fish, should Christians eat meat, Christian vegetarianism, Christspiracy",
-  "position": "The library reads the evidence as pointing to a Jesus who ate no flesh. The people closest to him ate none (James per Hegesippus, Matthew per Clement of Alexandria, Peter per the Clementine Homilies, the disciples per Eusebius), his successors held meat unlawful, the Ebionites wrote a refusal of Passover meat into their gospel, and the gospel fish texts are weaker than they look.",
+  "position": "Probably not. The evidence points to a Jesus who ate no flesh: the people closest to him ate none (James per Hegesippus, Matthew per Clement of Alexandria, Peter per the Clementine Homilies, the disciples per Eusebius), his successors held meat unlawful, the Ebionites wrote a refusal of Passover meat into their gospel, and the gospel fish texts are weaker than they look.",
   "against": "Luke 24:42-43 has the risen Jesus eat broiled fish (textually secure), John 21:9-13 has him serve fish, and the feedings of the multitudes multiply fish.",
+  "answer": "The fish texts are the other side's best evidence, and they are weaker than they look. Recalling the feedings, Jesus names only the loaves (Mark 8:19). Luke 24:42-43 is the risen Jesus proving he is not a spirit, a demonstration rather than a menu, in a chapter where some manuscripts also add a honeycomb. Against a few narrated meals stand the people who ate with him every day, his brother, Matthew, Peter and the disciples, all remembered as abstaining from flesh, and a successor community that held it unlawful.",
   "limit": "The library cannot prove what was on Jesus's own plate; no source records his diet directly, so this is a reading of the people around him, not a record of his meals.",
   "evidence": [
    {
@@ -523,9 +541,11 @@ export const POSITIONS = [
   "title": "What does the resurrection evidence support?",
   "status": "card",
   "card": "resurrection",
+  "strength": "strong",
   "asks": "did Jesus rise from the dead, is the resurrection real, is the resurrection historical, the empty tomb, do I have to believe in the resurrection, bodily resurrection, Easter, he is risen, minimal facts, the disciples died for it, 1 Corinthians 15, five hundred witnesses, ending of Mark, post-resurrection appearances, what happened after the crucifixion",
-  "position": "The library concludes something happened after the crucifixion that convinced Jesus's followers he was alive and vindicated, and does not claim to know what it was; the sources describe appearances, not an examined body, inconsistently and in growing detail the later they were written. Its firm claim is narrower: salvation in Jesus's own teaching never depends on believing a historical event, and in the forty days after the resurrection he commissions repentance, forgiveness and the kingdom, never belief in his death as payment; making the event a condition of salvation is Pauline and Nicene.",
+  "position": "Something happened after the crucifixion that convinced Jesus's followers he was alive and vindicated, and the sources do not show exactly what; the sources describe appearances, not an examined body, inconsistently and in growing detail the later they were written. Its firm claim is narrower: salvation in Jesus's own teaching never depends on believing a historical event, and in the forty days after the resurrection he commissions repentance, forgiveness and the kingdom, never belief in his death as payment; making the event a condition of salvation is Pauline and Nicene.",
   "against": "1 Corinthians 15:14 says if Christ be not risen your faith is also vain, 1 Corinthians 15:6 lists five hundred witnesses, and Luke 24:26 says Christ ought to have suffered.",
+  "answer": "1 Corinthians 15:14 is Paul's test inside Paul's system; asked how to obtain eternal life, Jesus said keep the commandments. The five hundred are never named and appear once, in a list in a letter: testimony to conviction, which the library grants, not a forensic finding. Luke 24:26 makes the suffering necessary as scripture fulfilled, and the commission in the same chapter is repentance and remission of sins, not belief in a payment.",
   "limit": "The library does not say the resurrection did not happen, and grants that the 1 Corinthians 15 creed is very early and that the followers were convinced fast.",
   "evidence": [
    {
@@ -579,9 +599,11 @@ export const POSITIONS = [
   "title": "Is the Bible inerrant?",
   "status": "card",
   "card": "is-the-bible-inerrant",
+  "strength": "strong",
   "asks": "is the Bible inerrant, is the Bible without error, is the Bible infallible, is the Bible the word of God, is every word of the Bible true, is the Bible literally true, are there contradictions in the Bible, can I trust the Bible, all scripture is inspired, 2 Timothy 3:16, the scripture cannot be broken, who decided what books are in the Bible, was the Bible changed, original manuscripts, Chicago Statement",
-  "position": "The library concludes the Bible is inspired but not inerrant in the modern sense: a faithful witness and an uneven one, faithful enough to trust and uneven enough to need discernment. Jesus himself ranked scripture, called a law of Moses a concession to hard hearts and overrode others, the canon disagrees with itself in places, and the gospels grew over time; the old belief in error-free authors hardened into a test of every historical and scientific detail only in modern American Protestantism (1881, the Chicago Statement of 1978).",
+  "position": "No. The Bible is inspired, and it is not inerrant in the modern sense: a faithful witness and an uneven one, faithful enough to trust and uneven enough to need discernment. Jesus himself ranked scripture, called a law of Moses a concession to hard hearts and overrode others, the canon disagrees with itself in places, and the gospels grew over time; the old belief in error-free authors hardened into a test of every historical and scientific detail only in modern American Protestantism (1881, the Chicago Statement of 1978).",
   "against": "John 10:35 (the scripture cannot be broken), Matthew 5:18 (one jot or one tittle), 2 Timothy 3:16 (given by inspiration of God), and the original-autographs defense.",
+  "answer": "Scripture has real authority, and the same Jesus who said it cannot be broken called a law of Moses a concession and answered eye for an eye with but I say unto you: unbreakable and ranked, not flat. 2 Timothy 3:16 says inspired and profitable, not error-free, and the scripture it means is the Jewish scriptures. The original-autographs defense fails on disagreements found in every manuscript we have, such as Samuel and Chronicles on who moved David to number Israel.",
   "limit": "The library does not say the Bible is corrupt, untrustworthy or less than inspired, and grants that belief in error-free authors is ancient (Augustine held it).",
   "evidence": [
    {
@@ -635,9 +657,11 @@ export const POSITIONS = [
   "title": "What did Jesus teach about the Law?",
   "status": "card",
   "card": "jesus-and-the-torah",
+  "strength": "strong",
   "asks": "did Jesus abolish the law, did Jesus keep the Torah, did Jesus keep the Law of Moses, fulfill the law, do Christians have to keep the law, Old Testament law, the Sabbath, food laws, kosher, Mark 7 all foods clean, jot and tittle, weightier matters of the law, faith vs works, the greatest commandment, Moses' seat",
-  "position": "The library concludes Jesus was a Torah-observant Jewish teacher who intensified the Law's ethical core and ranked its ritual and purity rules beneath it, never abolishing or voiding it: where ritual and mercy collide, mercy is what the ritual was for. That is a Jewish prophetic argument made inside the covenant, so the faith-versus-works frame was never his question; his question was which part of the Law is load-bearing, and he answered justice, mercy and faithfulness.",
+  "position": "He kept it and ranked it. Jesus was a Torah-observant Jewish teacher who intensified the Law's ethical core and ranked its ritual and purity rules beneath it, never abolishing or voiding it: where ritual and mercy collide, mercy is what the ritual was for. That is a Jewish prophetic argument made inside the covenant, so the faith-versus-works frame was never his question; his question was which part of the Law is load-bearing, and he answered justice, mercy and faithfulness.",
   "against": "Mark 7:19 (purging all meats, read as declaring all foods clean), Gospel of Thomas 14, and Matthew 8:4 with the Mosaic offering.",
+  "answer": "Mark 7:19 and Thomas 14 both put purity below the heart, which is the card's own point: a thing can be ritually clean and still be wrong to do. The healed leper is sent to the priest as a testimony after a free healing, the civil statute obeyed and the atonement machinery bypassed. Ranking the Law is not leaving it: he says to do the weightier matters without leaving the others undone.",
   "limit": "The library does not claim Jesus dropped ritual (he says do the weightier matters without leaving the others undone) and does not claim he told Gentiles whether to keep Sabbath and food laws.",
   "evidence": [
    {
@@ -691,9 +715,11 @@ export const POSITIONS = [
   "title": "How do we read the Gospel of John?",
   "status": "card",
   "card": "how-we-read-john",
+  "strength": "strong",
   "asks": "is the Gospel of John reliable, is John historical, John 3:16, whoever believes in me, I am the way the truth and the life, John 14:6, eat my flesh and drink my blood, John 6:53, John vs the Synoptics, why is John different, who wrote John, you cite John when it helps, Lamb of God, belief in Jesus for salvation",
-  "position": "The library reads John as critical scholarship does: a theologically developed interpretive gospel of about 90-110 CE whose author says he wrote so that you may believe. So its long discourses are the least likely gospel material to be verbatim, the library cites John mainly where a line runs against John's own interest, and the belief-as-condition verses, where John's interest is strongest, are the weakest candidates for the historical Jesus.",
+  "position": "John is a theologically developed interpretive gospel of about 90-110 CE, as critical scholarship reads it, whose author says he wrote so that you may believe. So its long discourses are the least likely gospel material to be verbatim, the library cites John mainly where a line runs against John's own interest, and the belief-as-condition verses, where John's interest is strongest, are the weakest candidates for the historical Jesus.",
   "against": "John 3:16 (whosoever believeth in him), John 14:6 (no man cometh unto the Father, but by me), John 6:53, and John 20:28 (My Lord and my God).",
+  "answer": "Every belief-as-condition verse is in John alone, not in Mark, Matthew, Luke, Thomas or the Didache, and John says he wrote to produce belief. In the other gospels, asked how to be saved, Jesus answers with commandments, love and mercy, and John itself keeps judgment by deeds and keep my commandments. On 6:53 John answers itself ten verses later, the flesh profiteth nothing; on 20:28, the same chapter has Jesus call the Father my God and your God.",
   "limit": "The library does not throw John out; it applies the rule both ways, and it costs the library several Johannine verses it likes, which it lists.",
   "evidence": [
    {
@@ -741,9 +767,11 @@ export const POSITIONS = [
   "title": "How reliable is the Gospel of Thomas?",
   "status": "card",
   "card": "the-gospel-of-thomas",
+  "strength": "leans",
   "asks": "is the Gospel of Thomas real, is Thomas reliable, when was Thomas written, how old is the Gospel of Thomas, why isn't Thomas in the Bible, is Thomas Gnostic, Nag Hammadi, lost gospels, Thomas 114, make herself male, sayings gospel, Oxyrhynchus, Goodacre, secret sayings of Jesus",
-  "position": "The library treats Thomas as a real, ancient, independently circulating collection of 114 sayings with no narrative, passion, atonement or apocalypse, best read as a kernel of early sayings inside a late, accreted collection. Mainstream dating is about 140 CE and 50-70 CE is a minority view, so Thomas is used as corroboration where it parallels the Synoptics and as evidence of an early community, never as standalone proof.",
+  "position": "Thomas is a real, ancient, independently circulating collection of 114 sayings with no narrative, passion, atonement or apocalypse, best read as a kernel of early sayings inside a late, accreted collection. Mainstream dating is about 140 CE and 50-70 CE is a minority view, so Thomas is used as corroboration where it parallels the Synoptics and as evidence of an early community, never as standalone proof.",
   "against": "Thomas 114 (make herself male), the body-despising and world-as-corpse sayings, Goodacre's case that Thomas knew the finished Synoptics, and the church's exclusion of it as Gnostic.",
+  "answer": "Saying 114 is read aloud first: it is the likeliest late addition, Peter speaks the exclusion and Jesus overrules it, and the same layering tool applies to 1 Corinthians 14:34-35. The world-hating sayings belong to the later ascetic layer, and the canon has lines as hard (Luke 14:26). Goodacre's dependence case is exactly why Thomas is used only as a second witness, and subtract Thomas entirely and every argument still stands on the red text.",
   "limit": "The library does not defend every saying (it names ones it would not read aloud) and does not need Thomas: subtract it and every argument still stands on the red text.",
   "evidence": [
    {
@@ -791,9 +819,11 @@ export const POSITIONS = [
   "title": "How does the library decide what Jesus actually said?",
   "status": "card",
   "card": "method-and-criteria",
+  "strength": "strong",
   "asks": "how do you decide what Jesus said, you pick and choose, cherry-picking, canon within a canon, is the Bible corrupted, was the Bible changed, Marcion, redaction criticism, criterion of embarrassment, multiple attestation, historical Jesus, Jesus Seminar, Jefferson Bible, which parts of the Bible do you trust, what would change your mind, red letters",
   "position": "The library uses a stated, public method applied the same way to passages it likes and dislikes: multiple independent attestation, the direction of redaction (distrusting edits that move toward the editor's theology and away from his source), the criterion of embarrassment, and the manuscript record. It does not call the Bible corrupt; it says the text has an editorial history visible at specific, nameable seams that textual critics of every persuasion document, and an early Jewish-Christian precedent for asking the question in the Clementines.",
   "against": "The charge is a canon within a canon, Marcion again, or an unfalsifiable criterion that labels any unwelcome verse as redaction, such as Mark 7:19 or Luke 22:20.",
+  "answer": "Marcion cut the Hebrew scriptures and the God of Israel; the library keeps both and ranks them the way Jesus did, from inside the covenant, Marcion's photographic negative. The criterion can lose: it keeps Mark 10:45 and Mark 10:18 against the library's interest, and it predicts which witnesses lack Matthew's for the remission of sins, as Luke does. A published, falsifiable criterion beats a silent one.",
   "limit": "The library does not claim the Bible is corrupt, and its criterion costs it verses (it keeps Mark 10:45 and Mark 10:18 as authentic).",
   "evidence": [
    {
@@ -847,9 +877,11 @@ export const POSITIONS = [
   "title": "What do you offer someone who has failed?",
   "status": "card",
   "card": "what-we-actually-offer",
+  "strength": "strong",
   "asks": "what about grace, is salvation by works, works righteousness, I've failed, I've ruined my life, am I too far gone, can I be forgiven, how is forgiveness received, the thief on the cross, the prodigal son, deathbed repentance, be perfect as your Father is perfect, what do you say at a funeral, what saves, what actually saves, repentance",
-  "position": "Everything, and faster than the transaction model allows. The library concludes Jesus forgave on the spot, before restitution, without altar, priest or blood, for the worst-placed people around him; the welcome is free and the life that follows is real, and repentance is a turn available in a second to anyone still breathing, as the thief on the cross shows.",
+  "position": "Everything, and faster than the transaction model allows. Jesus forgave on the spot, before restitution, without altar, priest or blood, for the worst-placed people around him; the welcome is free and the life that follows is real, and repentance is a turn available in a second to anyone still breathing, as the thief on the cross shows.",
   "against": "Matthew 5:48 (Be ye therefore perfect) is read as an impossible standard that requires a substitute, and Luke 13:23-24 asks whether few are saved.",
+  "answer": "Be perfect is a horizon, not a bar, and the earliest Christians heard it that way, adding that if you cannot, do what you can (Didache 6:2). Asked whether few are saved, Jesus declined the headcount and told the asker to strive at his own door. The thief on the cross had nothing left to give and was welcomed that day.",
   "limit": "The library does not teach that people earn God's welcome by good deeds, and it also does not offer a mechanism that makes the turning optional.",
   "evidence": [
    {
@@ -903,9 +935,11 @@ export const POSITIONS = [
   "title": "Did Jesus belong to a Nazarene sect that rejected sacrifice and meat?",
   "status": "draft",
   "card": null,
+  "strength": "leans",
   "asks": "Nazarene sect, Nazarenes and meat, Nazarenes and sacrifice, were the Nazarenes vegetarian, Ebionites vegetarian, Jewish Christians and sacrifice, did the early church reject sacrifice, Nasaraeans, Clementine Recognitions, Clementine Homilies, James the Just diet, Romans 14:2 weak eateth herbs, Council of Ancyra, vegetarian early Christians, Christspiracy",
-  "position": "The library concludes the movement that claimed succession from Jesus through his brother James rejected sacrifice and abstained from flesh, attested by the very writers trying to discredit it; the sacrifice half is strong and also has red-text support about Jesus himself, while the flesh half rests on sect-level witnesses. Jesus's membership in that stream is argued from structure and succession and is the contested part.",
+  "position": "Yes for the movement: the community that claimed succession from Jesus through his brother James rejected sacrifice and abstained from flesh, attested by the very writers trying to discredit it; the sacrifice half is strong and also has red-text support about Jesus himself, while the flesh half rests on sect-level witnesses. Jesus's membership in that stream is argued from structure and succession and is the contested part.",
   "against": "Luke 24:42-43 (textually secure fish), Gospel of Thomas 14 and Q 10:8 (eat what is set before you), Jesus called a winebibber, and Acts 21:23-26 with James paying for Temple offerings.",
+  "answer": "Hostile witnesses agreeing on details they had no motive to invent is the strongest kind of ancient evidence. Eat what is set before you is mission hospitality about ritual cleanness, not a ruling on killing animals, and the same saying in Thomas dismisses fasting and prayer, which nobody takes as a rule. Winebibber is the critics' insult, quoted to show they would say anything. Acts 21 still places James's church in Torah observance, the opposite of Paul's freedom from it.",
   "limit": "The library reads the evidence as pointing to a Jesus who ate no flesh but claims no proof of what he ate (see diet), concedes Qumran was not anti-sacrifice, that the Hosea citations are Matthew-only, that only Porphyry says the Essenes ate no flesh, and that Ancyra Canon 14 shows abstaining clergy rather than suppressed apostolic vegetarianism.",
   "evidence": [
    {
@@ -965,9 +999,11 @@ export const POSITIONS = [
   "title": "Did the first Christians refuse to kill?",
   "status": "draft",
   "card": null,
+  "strength": "strong",
   "asks": "should Christians go to war, can a Christian be a soldier, pacifism, nonviolence, war, violence, military service, self-defense, turn the other cheek, should Christians fight, sword, killing in war, just war, Constantine",
-  "position": "For roughly three centuries, the church writers who addressed the question taught that followers of Jesus do not kill: Justin, Tertullian, Origen, Clement, Hippolytus, Lactantius and Arnobius all say so, and the church order attributed to Hippolytus turned away soldiers who would not give up killing. The reversal came after Constantine, and the just war theory came later with Augustine. The library reads the nonviolent teaching as the one closest to Jesus, who told Peter to put away his sword.",
+  "position": "For roughly three centuries, the church writers who addressed the question taught that followers of Jesus do not kill: Justin, Tertullian, Origen, Clement, Hippolytus, Lactantius and Arnobius all say so, and the church order attributed to Hippolytus turned away soldiers who would not give up killing. The reversal came after Constantine, and the just war theory came later with Augustine. That teaching is the one closest to Jesus, who told Peter to put away his sword.",
   "against": "Jesus told the disciples to buy a sword (Luke 22:36), John the Baptist told soldiers to be content with their wages rather than leave the army (Luke 3:14), the centurion Cornelius was baptized with no word about his post (Acts 10), and Paul says the ruler does not bear the sword in vain (Romans 13:4).",
+  "answer": "When the disciples answer the sword saying with two swords Jesus says it is enough, and hours later he tells Peter to put his sword away, for all who take the sword perish by it. John the Baptist and Cornelius show soldiers being welcomed, not killing being blessed, and Romans 13 is Paul on the state, not Jesus on his followers. The writers closest to Jesus in time read him as forbidding killing, and they said so for three centuries.",
   "limit": "The library does not claim every early Christian refused military service, since Christian soldiers appear in second and third century inscriptions and in Tertullian, and it does not tell a modern reader what to do in a particular conflict.",
   "evidence": [
    {
@@ -1017,9 +1053,11 @@ export const POSITIONS = [
   "title": "Did Jesus and the first church fast?",
   "status": "draft",
   "card": null,
+  "strength": "strong",
   "asks": "fasting, did Jesus fast, should Christians fast, prayer and fasting, this kind goes out, Wednesday and Friday fast, Lent, was fasting removed from the Bible, Mark 9:29, Matthew 17:21, going without food, spiritual discipline",
   "position": "Fasting belongs to the original practice, not to a later add-on. Jesus fasted, taught his followers how to fast, and said they would fast once he was gone; Acts shows the first church fasting before decisions, and the Didache sets two fast days a week and a fast before baptism.",
   "against": "The disciples of Jesus did not fast while he was with them and he was called a glutton and a winebibber for eating freely (Mark 2:18-19, Matthew 11:19), and the oldest manuscripts lack the words and fasting in Mark 9:29 and lack Matthew 17:21 altogether.",
+  "answer": "Jesus answered that objection himself: the guests do not fast while the bridegroom is with them, and then shall they fast. The manuscript point is real and granted; the case for fasting never needed Mark 9:29, because it rests on the Sermon on the Mount, Acts and the Didache.",
   "limit": "The library does not establish that fasting was deliberately edited out of the Bible: most text critics judge and fasting in Mark 9:29 a scribal addition, the claim that every church father quotes it lacks citations, and Orthodox and Catholic Christians still keep fasts.",
   "evidence": [
    {
@@ -1075,9 +1113,11 @@ export const POSITIONS = [
   "title": "What did the earliest communion celebrate?",
   "status": "draft",
   "card": null,
+  "strength": "leans",
   "asks": "communion, Lord's Supper, Eucharist, mass, the bread and wine, this is my body, this is my blood, eat my flesh, transubstantiation, what does communion mean, earliest communion prayer, Didache, breaking bread",
-  "position": "The oldest communion prayers that survive, in the Didache, give thanks for the holy vine of David and for the life and knowledge revealed through Jesus, with no body, no blood and no mention of his death; the account in 1 Corinthians 11 frames the same meal as proclaiming the death of the Lord. The library reads the Didache thanksgiving meal as preserving an early form of the practice of the first community, and the death memorial as the layer Paul gives.",
+  "position": "The oldest communion prayers that survive, in the Didache, give thanks for the holy vine of David and for the life and knowledge revealed through Jesus, with no body, no blood and no mention of his death; the account in 1 Corinthians 11 frames the same meal as proclaiming the death of the Lord. The Didache thanksgiving meal preserves an early form of the first community's practice; the death memorial is the layer Paul gives.",
   "against": "The body and blood words are in Mark, the earliest gospel, as well as in Paul (Mark 14:22-24, 1 Corinthians 11:23-26), the letter of Paul is likely older than the written Didache, and John has Jesus say whoever eats his flesh and drinks his blood has eternal life (John 6:53-56).",
+  "answer": "The body and blood words are early, in Mark and in Paul, and that is granted. But the Didache prayers are a community's actual liturgy, and they give thanks for the vine of David and for the life and knowledge revealed through Jesus with no death in them at all, an odd thing to write for a church that had always held a death memorial. John 6 answers itself: it is the spirit that quickeneth, the flesh profiteth nothing.",
   "limit": "The library does not say the Didache has no sacrifice language, since chapter 14 calls the assembly a pure sacrifice (of its own offering, never of the death of Jesus), and it does not claim the Didache text is older than Paul, only that its tradition may be.",
   "evidence": [
    {
@@ -1127,9 +1167,11 @@ export const POSITIONS = [
   "title": "Who was James, the brother of Jesus?",
   "status": "draft",
   "card": null,
+  "strength": "strong",
   "asks": "James the Just, brother of Jesus, did Jesus have brothers, siblings of Jesus, who led the church after Jesus, Jerusalem church, Jerusalem council, Epistle of James, faith without works, was Mary a perpetual virgin, cousins of Jesus, first bishop of Jerusalem",
-  "position": "James was a brother of Jesus in the plain sense, led the Jerusalem church after the crucifixion, and gave the deciding ruling at the Jerusalem council. Hegesippus remembers him as holy from birth, drinking no wine and eating no meat, wearing linen, and praying in the Temple until his knees hardened. The library treats him as the nearest surviving witness to how the family and first community of Jesus lived, a faith of practice summed up in the letter under his name: faith without works is dead.",
+  "position": "James was a brother of Jesus in the plain sense, led the Jerusalem church after the crucifixion, and gave the deciding ruling at the Jerusalem council. Hegesippus remembers him as holy from birth, drinking no wine and eating no meat, wearing linen, and praying in the Temple until his knees hardened. He is the nearest surviving witness to how the family and first community of Jesus lived, a faith of practice summed up in the letter under his name: faith without works is dead.",
   "against": "Catholic and Orthodox tradition reads the brothers as cousins or as sons of Joseph by an earlier marriage, pointing to Jesus entrusting his mother to the beloved disciple (John 19:26-27), and Acts shows James asking Paul to join a Temple purification with offerings (Acts 21:20-26).",
+  "answer": "Mark names the brothers alongside Mary with no hint they are cousins, and Paul calls James the brother of the Lord; the cousin and earlier-marriage readings come later, to protect Mary's perpetual virginity. Acts 21 shows James keeping the Temple and the Law, which fits the Hegesippus portrait of a Torah-observant leader praying in the Temple.",
   "limit": "The library does not claim James refused Temple sacrifice (Hegesippus places him in the Temple; his avoidance of sacrifice is an inference from his diet), does not lean on the Gospel of Thomas for an early date, and does not settle who wrote the Epistle of James.",
   "evidence": [
    {
@@ -1189,9 +1231,11 @@ export const POSITIONS = [
   "title": "Which church is closest to what Jesus taught?",
   "status": "draft",
   "card": null,
+  "strength": "leans",
   "asks": "which denomination is closest to Jesus, best church, Eastern Orthodox, Orthodoxy, theosis, deification, divinization, becoming like God, partakers of the divine nature, ye are gods, Catholic vs Protestant vs Orthodox, salvation as transformation",
-  "position": "Of the major surviving churches, the library judges Eastern Orthodoxy closest to the teaching of Jesus on salvation, because its doctrine of theosis treats salvation as a lifelong transformation into the likeness of God, as Irenaeus put it, rather than a legal transaction, and it gives works the weight the Letter of James gives them. Closest is not identical.",
+  "position": "Of the major surviving churches, Eastern Orthodoxy is closest to the teaching of Jesus on salvation, because its doctrine of theosis treats salvation as a lifelong transformation into the likeness of God, as Irenaeus put it, rather than a legal transaction, and it gives works the weight the Letter of James gives them. Closest is not identical.",
   "against": "Paul says a person is justified by faith apart from works and saved by grace, not of works (Romans 3:28, Ephesians 2:8-9), and Western critics read theosis as a later Greek philosophical development rather than the plain gospel.",
+  "answer": "Faith apart from works is Paul, and asked how to inherit life Jesus answered with commandments. Theosis is not a late Greek import: Irenaeus states it around 180, 2 Peter calls believers partakers of the divine nature, and Jesus prays that his followers be one in the Father as he is.",
   "limit": "The library does not endorse the Orthodox institution or say it preserves the Nazarene original: Orthodoxy keeps Paul as scripture, the fourth century creeds, and a meat-eating lay life, and the famous Athanasius line is not in a text the library holds.",
   "evidence": [
    {
@@ -1241,9 +1285,11 @@ export const POSITIONS = [
   "title": "Why is God so violent in the Old Testament?",
   "status": "draft",
   "card": null,
+  "strength": "leans",
   "asks": "violent God of the Old Testament, angry God, did God command genocide, Amalekites, kill every man woman and child, conquest of Canaan, slavery in the Bible, stoning, is the Old Testament God the same as Jesus's Father, Marcion, should I read the Old Testament, wrath of God",
-  "position": "The library reads the Old Testament as a library of many voices across a thousand years, not one flat voice, and follows Jesus in ranking it by love of God and neighbor. Commands to destroy whole peoples, infants included, cannot be squared with a Father who sends rain on the just and the unjust and with love your enemies, and the library treats them as human war theology recorded in scripture. It keeps one God, the God of the prophets, not two.",
+  "position": "Because those commands are human war theology, recorded in scripture, not the voice of the Father Jesus knew. The Old Testament is a library of many voices across a thousand years, not one flat voice, and Jesus ranked it by love of God and neighbor. Commands to destroy whole peoples, infants included, cannot be squared with a Father who sends rain on the just and the unjust or with love your enemies. The library keeps one God, the God of the prophets, not two.",
   "against": "Jesus never names or repudiates a conquest text, he says he came not to destroy the law and the prophets and that not one jot shall pass from the law (Matthew 5:17-18), and the New Testament itself speaks of the wrath of God (Romans 1:18, Revelation 19:15).",
+  "answer": "Not one jot passing from the law is said in the sermon where Jesus answers the law with but I say unto you, so permanence never meant every voice ranks equally. He names no conquest text, but he names the standard every text is ranked by: love your enemies, because the Father sends sun and rain on the evil and the good. Wrath in the New Testament is judgment, not a command to kill infants.",
   "limit": "The library does not claim Jesus explicitly rejected these passages, does not follow Marcion in positing a second God, and does not rule on whether the conquest narratives happened as told.",
   "evidence": [
    {
@@ -1297,9 +1343,11 @@ export const POSITIONS = [
   "title": "Did Jesus teach facing your own darkness?",
   "status": "draft",
   "card": null,
+  "strength": "open",
   "asks": "shadow work, Jung, facing your dark side, inner demons, projection, judging others, log in your own eye, self-knowledge, know yourself, shame, guilt, original sin, total depravity, self-compassion, bring forth what is within you",
-  "position": "The library reads Jesus as teaching that honest reckoning with what is inside you comes first: take the beam out of your own eye before judging, clean the inside of the cup, welcome the lost son home, and in Thomas, bring forth what is within you and it will save you. It sees the later stress on depravity and shame, from Augustine to Calvin, as turning that inner reckoning into suppression. This is a reading of the sayings, put in modern words.",
+  "position": "Yes. Jesus taught that honest reckoning with what is inside you comes first: take the beam out of your own eye before judging, clean the inside of the cup, welcome the lost son home, and in Thomas, bring forth what is within you and it will save you. It sees the later stress on depravity and shame, from Augustine to Calvin, as turning that inner reckoning into suppression. This is a reading of the sayings, put in modern words.",
   "against": "Jesus also tells people to cut off what causes them to sin (Matthew 5:29-30) and names the heart as the source of evil thoughts (Mark 7:21-23), which reads as repentance and renunciation rather than integration.",
+  "answer": "Cutting off what causes you to sin and naming the heart as the source of evil thoughts are themselves inner reckoning: the work starts inside before it judges anyone else. The line the library draws is between facing what is within and despising it; in Luke 15 the father runs to the son before he finishes his confession.",
   "limit": "Shadow, projection and integration are terms of Carl Jung, not of the texts; the Gospel of Thomas as received dates to about 140, and the library does not claim the church lost self-examination altogether.",
   "evidence": [
    {
