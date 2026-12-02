@@ -3204,8 +3204,10 @@
     var p = $('helpPanel'), want = on == null ? p.hidden : on;
     if (want === !p.hidden) return;
     p.hidden = !want;
-    $('btnHelp').setAttribute('aria-expanded', want ? 'true' : 'false');
-    $('btnHelp').classList.toggle('is-on', want);
+    ['btnHelp', 'btnControls'].forEach(function (id) {
+      $(id).setAttribute('aria-expanded', want ? 'true' : 'false');
+      $(id).classList.toggle('is-on', want);
+    });
     if (want) $('helpClose').focus();
     else if (p.contains(document.activeElement)) $('btnHelp').focus();
   }
@@ -3217,10 +3219,11 @@
       for (var i = 0; i < mods.length; i++) mods[i].textContent = '⌘';
     }
     $('btnHelp').addEventListener('click', function () { toggleHelp(); });
+    $('btnControls').addEventListener('click', function () { toggleHelp(); });
     $('helpClose').addEventListener('click', function () { toggleHelp(false); });
     document.addEventListener('pointerdown', function (e) {
       if ($('helpPanel').hidden) return;
-      if ($('helpPanel').contains(e.target) || $('btnHelp').contains(e.target)) return;
+      if ($('helpPanel').contains(e.target) || $('btnHelp').contains(e.target) || $('btnControls').contains(e.target)) return;
       toggleHelp(false);
     }, true);
   }
