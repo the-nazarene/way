@@ -17,6 +17,7 @@ Numbered oldest-first by upload date.
 | 05 | `05-rescuing-fauci-lab-beagles.md` | Rescuing Fauci Lab Beagles During My Brother's Murder Trial |
 | 06 | `06-ufc-champion-stopped-eating-meat.md` | The Real Reason This UFC Champion Stopped Eating Meat |
 | 07 | `07-vegan-bodybuilder-bet-with-god.md` | This Vegan Bodybuilder Made a Bet With God. Then He Won His Pro Card. |
+| 08 | `08-nazdogs-03-thanksgiving-lie-last-supper-cover-up.md` | The Thanksgiving Lie & the Last Supper Cover-Up \| NazDogs Episode 3 (livestream, 2026-11-29, 4:28:12; **notes**: the fish stories, a wineless Eucharist, the Passover lamb) |
 
 ## Guest appearances
 
