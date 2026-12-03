@@ -31,6 +31,8 @@ const EP = 'kam-08';
 const notes = {
 
   q: N('q', 'DID JESUS EAT FISH?\n\n' +
+    'Probably not. The people who ate with him every day are remembered eating no ' +
+    'flesh, and the gospel fish texts are weaker than they look.\n\n' +
     'One verse in the four gospels says he did: Luke 24:42-43, after the resurrection. ' +
     'Every other fish in the gospels is caught by someone else, handed out, or left in ' +
     'the net.\n\n' +
@@ -47,7 +49,8 @@ const notes = {
     'inside the same section, not in a pile at the end.\n\n' +
     'Press → to walk it. Click any card to read the whole source.', 470),
 
-  short: N('short', 'THE SHORT ANSWER\n\n' +
+  short: N('short', 'THE SHORT ANSWER · the evidence points this way\n\n' +
+    'Probably not. Here is why.\n\n' +
     '1. LUKE WROTE IT. After the resurrection, Luke says, "they gave him a piece of a ' +
     'broiled fish ... And he took it, and did eat before them" (Luke 24:42-43). Some ' +
     'people argue a later copyist slipped the fish into Luke. The oldest Greek text ' +
@@ -65,8 +68,10 @@ const notes = {
     'when the feedings are recalled, only the loaves are named.\n\n' +
     '4. THE PEOPLE CLOSEST TO HIM are remembered abstaining from flesh: his brother ' +
     'James, and Peter and Matthew in later tradition.\n\n' +
-    'What that adds up to: the case that Jesus ate fish rests on one verse whose stated ' +
-    'purpose is to prove a body. It does not prove he never ate fish. Nothing could.', 560),
+    'What that adds up to: the case that Jesus ate fish rests on one verse, written to ' +
+    'prove he had a body. Against it stand the people who ate with him every day. No ' +
+    'source records what was on his own plate, so this is a reading of the people ' +
+    'around him, and every one of them points the same way.', 560),
 
   /* 1 · the one verse */
   luke1: N('luke1', 'NO COPYIST ADDED THE FISH\n\n' +
@@ -270,8 +275,10 @@ const notes = {
     'disciples he was not a ghost. Every other fish is one he hands out, or one his ' +
     'first followers leave behind. When the earliest writers remember his meals by ' +
     'name, they remember bread, and his own brother is remembered never eating flesh.\n\n' +
-    'None of that proves he never ate fish. It does mean the case that he did rests on ' +
-    'one verse that was written to make a different point.', 420),
+    'So the answer is probably not. The case that he did rests on one verse that was ' +
+    'written to make a different point. The case that he did not rests on the people ' +
+    'closest to him. No source records his own meals, and this board does not pretend ' +
+    'one does.', 420),
 
   acq: N('acq', 'TEXTS THE LIBRARY DOES NOT HOLD YET\n\n' +
     'Each of these would let an argument on this board be checked:\n\n' +
