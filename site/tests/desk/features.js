@@ -107,10 +107,13 @@ const CASE = 'sacrifice-culture-vegetarian-jesus';
   }, CASE);
   const caseInfo = await a.evaluate(c => fetch('data.json').then(r => r.json()).then(d => {
     const card = d.cards.filter(x => x.slug === c)[0];
-    return { n: card.sources.length, title2: card.sources[2].title || card.sources[2].ref, question: card.question };
+    const p = card.position || {};
+    const glue = ((p.position || card.finding) ? 1 : 0) + (card.oneLiners && card.oneLiners.length ? 1 : 0) + (p.against && p.answer ? 1 : 0);
+    return { n: card.sources.length, glue, title2: card.sources[2].title || card.sources[2].ref, question: card.question };
   }), CASE);
-  ok('arrival laid out the whole case', arr.q && arr.nodes === caseInfo.n + 1, arr.nodes + ' nodes for ' + caseInfo.n + ' sources');
-  ok('arrival tied every source to the question', arr.strings === caseInfo.n, arr.strings);
+  /* The case arrives with its argument: up to three notes (see caseGlue). */
+  ok('arrival laid out the whole case', arr.q && arr.nodes === caseInfo.n + 1 + caseInfo.glue, arr.nodes + ' nodes for ' + caseInfo.n + ' sources + ' + caseInfo.glue + ' notes');
+  ok('arrival tied every source to the question', arr.strings === caseInfo.n + caseInfo.glue, arr.strings);
   ok('arrival cleared the hash', arr.hash === '', arr.hash);
   ok('arrival opened the case in the tray', arr.trayOpen && arr.trayQ === caseInfo.question, arr.trayQ);
   ok('tray lists every source on the case', arr.trayPins === caseInfo.n, arr.trayPins);
@@ -124,7 +127,7 @@ const CASE = 'sacrifice-culture-vegetarian-jesus';
   await a.goto(BASE + 'canvas.html#pull=' + CASE, { waitUntil: 'load' });
   await a.waitForSelector('.tray-case');
   await sleep(1500);
-  ok('arriving again duplicates nothing', (await ids(a)).length === caseInfo.n + 1, (await ids(a)).length);
+  ok('arriving again duplicates nothing', (await ids(a)).length === caseInfo.n + 1 + caseInfo.glue, (await ids(a)).length);
 
   /* ---------- 2. browse and drag from the tray ---------- */
   const t = await fresh();
@@ -169,12 +172,14 @@ const CASE = 'sacrifice-culture-vegetarian-jesus';
   await carry(t, fromHead, drop2);
   await sleep(600);
   const st2 = await state(t);
+  const baGlue = await t.evaluate(c => fetch('data.json').then(r => r.json()).then(d => { const card = d.cards.filter(x => x.slug === c)[0], p = card.position || {};
+    return ((p.position || card.finding) ? 1 : 0) + (card.oneLiners && card.oneLiners.length ? 1 : 0) + (p.against && p.answer ? 1 : 0); }), BA);
   const baInfo = await t.evaluate(c => fetch('data.json').then(r => r.json()).then(d => d.cards.filter(x => x.slug === c)[0].sources.length), BA);
   const ids2 = await ids(t);
-  ok('dragging the case head lays out the whole case', ids2.length === baInfo + 2 && /* the case, its question, and the starting note */ ids2.indexOf('q:' + BA) >= 0, ids2.length + ' for ' + baInfo);
+  ok('dragging the case head lays out the whole case', ids2.length === baInfo + 2 + baGlue && /* the case, its question, the starting note, and its argument notes */ ids2.indexOf('q:' + BA) >= 0, ids2.length + ' for ' + baInfo + ' + ' + baGlue);
   ok('the source already down was tied, not moved', tied(st2, 'q:' + BA, s0) &&
     JSON.stringify(await t.evaluate(id => { const e = document.querySelector('.nodes [data-id="' + id + '"]'); return [e.style.left, e.style.top]; }, s0)) === JSON.stringify(before0));
-  ok('every source tied to the question', st2.ln.length === baInfo, st2.ln.length);
+  ok('every source tied to the question', st2.ln.length === baInfo + baGlue, st2.ln.length);
 
   /* A source clicked in the tray of a case whose question is down ties to it. */
   await t.click('#trayOpen .tray-back');
@@ -203,7 +208,16 @@ const CASE = 'sacrifice-culture-vegetarian-jesus';
     }
     return null;
   });
-  const busy = await t.evaluate(id => { const e = document.querySelector('.nodes [data-id="' + id + '"]'); const r = e.getBoundingClientRect(); return { x: r.left + r.width / 2, y: r.top + r.height / 2 }; }, s0);
+  /* Aim at a card that is on screen inside the desk: a case's argument notes
+     make the board taller, so the first source can sit outside the view. */
+  const busy = await t.evaluate(() => {
+    const sr = document.getElementById('surface').getBoundingClientRect();
+    for (const e of document.querySelectorAll('.nodes .node')) {
+      const r = e.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + Math.min(r.height / 2, 20);
+      if (x > sr.left + 20 && x < sr.right - 20 && y > sr.top + 20 && y < sr.bottom - 20 && e.contains(document.elementFromPoint(x, y))) return { x, y };
+    }
+    return null;
+  });
   await carry(t, freeRow, busy);
   await sleep(700);
   const ov2 = await overlaps(t, freeRow.slug);

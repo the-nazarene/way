@@ -353,6 +353,26 @@
     });
   }
 
+  var STRENGTH_WORDS = { strong: 'the evidence carries it', leans: 'the evidence points this way', open: 'the best reading of a thin record' };
+
+  /* The notes a case brings to the desk (see pullCase), from the card and its
+     entry in POSITIONS.md. */
+  function caseGlue(card) {
+    var p = card.position || {}, out = [];
+    var head = 'THE SHORT ANSWER' + (STRENGTH_WORDS[p.strength] ? ' · ' + STRENGTH_WORDS[p.strength] : '');
+    var ans = head + '\n\n' + (p.position || card.finding || '');
+    if (p.limit) ans += '\n\nWHERE IT STOPS\n\n' + p.limit;
+    if (p.position || card.finding) out.push({ col: 'other', text: ans });
+    if (card.oneLiners && card.oneLiners.length) {
+      out.push({ col: 'for', text: 'THE CASE, POINT BY POINT\n\n' +
+        card.oneLiners.map(function (t, i) { return (i + 1) + '. ' + t; }).join('\n\n') });
+    }
+    if (p.against && p.answer) {
+      out.push({ col: 'against', text: 'THEIR BEST CASE\n\n' + p.against + '\n\nTHE ANSWER\n\n' + p.answer });
+    }
+    return out;
+  }
+
   /* Is the block a case would fill, with its top-left at `at`, free of every
      card that is not already part of this case? Heights are not known before
      render, so each new card is reckoned at a generous 150. */
@@ -363,8 +383,8 @@
       var side = card.sources[i].side || 'for';
       per[per[side] != null ? side : 'other']++;
     }
-    var tall = Math.max(per.for, per.other, per.against);
-    if (!tall && has('q:' + card.slug)) return true;
+    var tall = Math.max(per.for, per.other, per.against) + 3;   // + the notes of caseGlue
+    if (tall === 3 && has('q:' + card.slug)) return true;
     var x1 = at.x - 10, y1 = at.y - 10, x2 = at.x + COL * 3, y2 = at.y + 200 + tall * 150;
     for (var k = 0; k < items.length; k++) {
       var it = items[k];
@@ -410,7 +430,23 @@
       if (!linkExists(qid, sid)) links.push({ a: qid, b: sid });
     }
 
-    if (q && !added && links.length === linksBefore) {
+    /* The glue: the argument arrives with its evidence. The short answer sits
+       under the question, the library's case heads its column, and the other
+       side's best case heads its own, answered. They are ordinary notes, so a
+       reader can rewrite them on their own desk; a note already down with the
+       same words is not laid twice. */
+    var glued = 0;
+    caseGlue(card).forEach(function (g) {
+      if (items.some(function (o) { return o.t === 'note' && o.text === g.text; })) return;
+      var n = addNote(at.x, at.y, g.text);
+      n.w = SRC_W;
+      cols[g.col].unshift(n);
+      links.push({ a: qid, b: n.id });
+      added++; glued++;
+    });
+    added -= glued;
+
+    if (q && !added && !glued && links.length === linksBefore) {
       cancelUndo();
       flash(qid);
       hint('Every source from ' + card.call + ' is already on the desk.');
@@ -424,6 +460,7 @@
     var top = at.y + (qe ? qe.offsetHeight + 60 : 140);
     hint(added + ' source' + (added === 1 ? '' : 's') + ' pinned from ' + card.call +
       (moved ? ', laid out below the desk because the space was taken' : '') +
+      (glued ? ', with the argument on top of each column: the short answer, the case, and their best case answered' : '') +
       '. The string ties each one back to the question. Click any card to follow its thread.');
     flowAndSettle([
       { list: cols.for, x: at.x, y: top },

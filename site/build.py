@@ -284,6 +284,25 @@ def build_objections(cards, problems):
     return {"objections": rows, "briefs": data["briefs"]}
 
 
+def attach_positions(cards):
+    """Each card stated in POSITIONS.md (status: card <slug>) carries its
+    position there: the claim, how strongly it is held, the other side's best
+    case and the answer to it, and where it stops. The Desk lays these down
+    with the case as notes, so the evidence arrives with its argument."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("build_positions", ROOT / "scripts" / "build-positions.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    by_slug = {}
+    for t in mod.parse((ROOT / "POSITIONS.md").read_text(encoding="utf-8")):
+        m = re.match(r"card\s+([a-z0-9-]+)", t.get("status", ""))
+        if m:
+            by_slug[m[1]] = {k: t.get(k, "") for k in ("strength", "position", "against", "answer", "limit")}
+    for c in cards:
+        if c["slug"] in by_slug:
+            c["position"] = by_slug[c["slug"]]
+
+
 def main():
     check_only = "--check" in sys.argv
     problems = []
@@ -291,6 +310,7 @@ def main():
     for p in sorted(CARDS.glob("*.json")):
         card = json.loads(p.read_text(encoding="utf-8"))
         cards.append(build_card(card, problems))
+    attach_positions(cards)
     obj = build_objections(cards, problems)
     raised = sum(1 for o in obj["objections"] if o["kind"] == "raised")
     prepared = len(obj["objections"]) - raised
