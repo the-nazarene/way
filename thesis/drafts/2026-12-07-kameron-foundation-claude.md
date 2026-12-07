@@ -1,6 +1,6 @@
 # DRAFT: The Thesis (from Kam's foundation)
 
-**Status:** DRAFT for Rex, Matt and Kam. Written 2026-12-07 by Claude (Fable 5.2) from `thesis/brief-kameron-foundation-2026-12-07.md`. Not approved, not on the site. Gemini is writing from the same brief. Every quotation was copied from a text the repo holds.
+**Status:** DRAFT for the whole group. Written 2026-12-07 by Claude (Fable 5.2) from `thesis/brief-kameron-foundation-2026-12-07.md`. Not approved, not on the site. Gemini is writing from the same brief. Every quotation was copied from a text the repo holds.
 **Contributed by:** Kameron Waters (Kam), 2026-12-07 (the foundation and structure)
 
 Two labels run through this page. **Commitment** means what this community holds and practises. **Finding** means what the sources show, at the strength they show it. Findings can change. The commitment is the part Kam says we don't retreat on.
@@ -79,7 +79,7 @@ We expect to be corrected on these and will change the page when we are.
 - **The Clementines are late.** They are third- or fourth-century books built on older Jewish-Christian material. They show what that community taught. They are not a transcript of Peter.
 - **Panarion 18.** The Nasaraeans there held it "unlawful to eat meat or to offer sacrifice" (18,1,4a, Wescoe), but Epiphanius says they "existed before Christ and did not know Christ" (29,6,1). They show the stream ran through Judaism before Jesus. They are not his followers.
 
-**Where this goes further than our cards:** the cards rate Jesus's vegetarianism "leans" and treat diet as a finding. This page makes abstaining the mark of being in The Way. That is a decision for the stewards. The evidence alone does not make it.
+**Where this goes further than our cards:** the cards rate Jesus's vegetarianism "leans" and treat diet as a finding. This page makes abstaining the mark of being in The Way. That is a decision for the group. The evidence alone does not make it.
 
 ---
 

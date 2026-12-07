@@ -1,6 +1,6 @@
 # DRAFT: The Thesis
 
-**Status:** DRAFT for Rex and Matt. Written 2026-12-07 by Claude (Fable 5.2) from `POSITIONS.md` and the question cards, at the strength each card argues. Not approved, not on the site. A second draft from Gemini is being written separately so the two can be compared. Every quotation below was copied from a held text (KJV; Thomas in Lambdin's translation).
+**Status:** DRAFT for the whole group. Written 2026-12-07 by Claude (Fable 5.2) from `POSITIONS.md` and the question cards, at the strength each card argues. Not approved, not on the site. A second draft from Gemini is being written separately so the two can be compared. Every quotation below was copied from a held text (KJV; Thomas in Lambdin's translation).
 
 ---
 
@@ -81,7 +81,7 @@ We are not tearing Christianity down. We are trying to recover it, and we publis
 
 ---
 
-## One thing Rex and Matt need to decide
+## One thing the group needs to decide
 
 The contributors to this library agree on everything above. They do not all agree on what comes next, and the thesis page should either hold both views or choose one.
 

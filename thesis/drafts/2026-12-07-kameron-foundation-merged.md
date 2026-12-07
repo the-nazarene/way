@@ -1,6 +1,6 @@
 # DRAFT: The Thesis (merged)
 
-**Status:** DRAFT for Rex, Matt and Kameron. Merged 2026-12-07 by Claude (Fable 5.2) from the Claude and Gemini drafts in this folder, both written from `thesis/brief-kameron-foundation-2026-12-07.md`. Not approved, not on the site. Every quotation was checked word for word against a text the repo holds.
+**Status:** DRAFT for the whole group. Merged 2026-12-07 by Claude (Fable 5.2) from the Claude and Gemini drafts in this folder, both written from `thesis/brief-kameron-foundation-2026-12-07.md`. Not approved, not on the site. Every quotation was checked word for word against a text the repo holds.
 **Contributed by:** Kameron Waters (Kam), 2026-12-07 (the foundation and structure)
 
 The page has two parts. **The short thesis** is what a visitor reads. **The full case** is what stands behind it.
@@ -109,7 +109,7 @@ We expect to be corrected on these and will change the page when we are.
 - **The Clementines are late.** They are third- or fourth-century books built on older Jewish-Christian material. They show what that community taught. They are not a transcript of Peter.
 - **Panarion 18.** The Nasaraeans there held it "unlawful to eat meat or to offer sacrifice" (18,1,4a, Wescoe), but Epiphanius says they "existed before Christ and did not know Christ" (29,6,1). They show the stream ran through Judaism before Jesus. They are not his followers, and Epiphanius says nothing about the diet of the Christian Nazoraeans (Sect 29).
 
-**Where this goes further than our cards.** The cards rate Jesus's own vegetarianism "leans" and treat diet as a finding. This page makes abstaining the mark of being in The Way, and calls killing the root. Those are decisions for the stewards. The evidence alone does not make them.
+**Where this goes further than our cards.** The cards rate Jesus's own vegetarianism "leans" and treat diet as a finding. This page makes abstaining the mark of being in The Way, and calls killing the root. Those are decisions for the group. The evidence alone does not make them.
 
 ---
 

@@ -1,6 +1,6 @@
 # The Thesis
 
-What this library argues, in one place: the core message, and how the Jesus of this library differs from the Jesus most people were taught. This folder is where the thesis is drafted, compared and refined until Rex, Matt and Kameron approve a version for the site.
+What this library argues, in one place: the core message, and how the Jesus of this library differs from the Jesus most people were taught. This folder is where the thesis is drafted, compared and refined until the group agrees on a version for the site.
 
 **Nothing here is approved yet.** There is no current thesis. Everything below is a draft.
 
@@ -23,7 +23,7 @@ If Matt has other versions that aren't in the repo yet, add them to `drafts/` an
 1. **A draft goes in `drafts/`**, named `YYYY-MM-DD-topic-author.md`, with a status line at the top saying it's a draft and who wrote it, and a `**Contributed by:**` line.
 2. **Add a row to the table above.**
 3. **Mark up the merged draft**, or write a new one. Don't edit someone else's draft; make a new file so the versions can be compared.
-4. **When the stewards agree on a version**, it is copied to `thesis/THESIS.md`, this README says which draft it came from, and the site page and the "Core Thesis" in `CLAUDE.md` are brought into line with it.
+4. **When the group agrees on a version**, it is copied to `thesis/THESIS.md`, this README says which draft it came from, and the site page and the "Core Thesis" in `CLAUDE.md` are brought into line with it.
 
 ## Rules every draft follows
 
