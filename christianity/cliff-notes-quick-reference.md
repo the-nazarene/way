@@ -14,7 +14,7 @@ What Jesus actually taught -- presence, forgiveness, the Kingdom within, self-kn
 
 This is the backbone of the entire project. The discovery that launched everything else was simple and devastating: *what Jesus actually taught and what the church teaches in his name are two dramatically different things.* Not slightly different. Not "emphasis" different. Structurally, theologically, practically different.
 
-Jesus taught that the Kingdom of God is within you -- here, now, not a future destination. He taught forgiveness as a reciprocal spiritual law ("Forgive and you will be forgiven" -- Luke 6:37). He taught that keeping the commandments and loving your neighbor is how you enter eternal life (Matthew 19:17). He taught self-knowledge, direct experience of God, anti-institutional religion, and -- if the Essene and Nazarene evidence holds -- vegetarianism, fasting, and communion with nature. He never once said "confess me as Lord and Savior," "believe in my blood sacrifice," or "my death pays your debt." Paul said all of that. And the church followed Paul.
+Jesus taught that the Kingdom of God is within you -- here, now, not a future destination. He taught forgiveness as a reciprocal spiritual law ("Forgive and you will be forgiven" -- Luke 6:37). He taught that keeping the commandments and loving your neighbor is how you enter life (Matthew 19:17). He taught self-knowledge, direct experience of God, anti-institutional religion, and -- if the Essene and Nazarene evidence holds -- vegetarianism, fasting, and communion with nature. He never once said "confess me as Lord and Savior," "believe in my blood sacrifice," or "my death pays your debt." Paul said all of that. And the church followed Paul.
 
 This matters because billions of people who sincerely want to follow Jesus are actually following a theology built by a man who never met him, who contradicted him on core issues, and who admitted to having "a messenger of Satan" in his flesh (2 Corinthians 12:7). The research here is not anti-Christian. It is radically pro-Jesus. The goal is recovery -- getting back to what the teacher actually said before the institution rewrote his message.
 
@@ -26,7 +26,7 @@ This matters because billions of people who sincerely want to follow Jesus are a
 
 *"The kingdom is inside of you, and it is outside of you. When you come to know yourselves, then you will become known, and you will realize that it is you who are the sons of the living father."* -- Gospel of Thomas, Saying 3
 
-**This is the single most important teaching in the entire project.** Jesus did not teach the Kingdom as a future event, a physical place, or something that arrives after death. He taught it as a present reality -- already spread across the earth, already within and among you, accessible right now through transformed perception. When his disciples asked "When will the Kingdom come?" he said: *"What you look forward to has already come, but you do not recognize it"* (Thomas 51). Luke 17:21: *"The Kingdom of God is within you."* Thomas 113: *"The Father's kingdom is spread out upon the earth, and people don't see it."* The problem is not the Kingdom's absence. The problem is our blindness.
+**This is the single most important teaching in the entire project.** Jesus did not teach the Kingdom as a future event, a physical place, or something that arrives after death. He taught it as a present reality -- already spread across the earth, already within and among you, accessible right now through transformed perception. When his disciples asked "When will the repose of the dead come about, and when will the new world come?" he said: *"What you look forward to has already come, but you do not recognize it"* (Thomas 51). Luke 17:21: *"The Kingdom of God is within you."* Thomas 113: *"The Father's kingdom is spread out upon the earth, and people don't see it."* The problem is not the Kingdom's absence. The problem is our blindness.
 
 ### 2. Jesus vs. Paul -- The Great Divergence
 
@@ -96,7 +96,7 @@ The Feminine Divine named by Jesus himself -- the Earthly Mother as co-equal wit
 
 Jesus's actual soteriology in six words. No blood. No sacrifice. No confession of faith. Reciprocal spiritual law. This is what salvation looks like before Paul reframed it.
 
-> *"If you want to enter eternal life, keep the commandments."* -- Matthew 19:17
+> *"If you want to enter life, keep the commandments."* -- Matthew 19:17
 
 When directly asked "What must I do to inherit eternal life?", Jesus did not say "Believe in my death and resurrection." He said keep the commandments. This is in the canonical Bible.
 
@@ -161,7 +161,7 @@ The Ethiopian Orthodox canon (81 books) preserves a Christianity that branched o
 
 Two key Trinitarian proof-texts in the Western Bible were proven to be fabrications -- by Isaac Newton himself, in his manuscript *An Historical Account of Two Notable Corruptions of Scripture* (kept secret because anti-Trinitarianism was illegal in his time):
 
-**1 Timothy 3:16 -- the altered verse.** The original Greek read OC ("who was manifest in the flesh"). A single horizontal stroke was added to change it to ΘC ("God was manifest in the flesh" -- ΘΣ being the abbreviation for Theos/God). One pen stroke turned a verse about a person appearing in human form into a declaration that Jesus IS God. Newton's words: *"The word 'God' was not in this text originally... The reading 'God was manifest in the flesh' was changed from 'who was manifest in the flesh' -- and the change was deliberate."*
+**1 Timothy 3:16 -- the altered verse.** The original Greek read OC ("who was manifest in the flesh"). A horizontal stroke was added inside the letter, along with the overline that marks a sacred-name abbreviation, to change it to ΘC ("God was manifest in the flesh" -- ΘΣ being the abbreviation for Theos/God). Two pen strokes turned a verse about a person appearing in human form into a declaration that Jesus IS God. Newton's words: *"The word 'God' was not in this text originally... The reading 'God was manifest in the flesh' was changed from 'who was manifest in the flesh' -- and the change was deliberate."*
 
 **1 John 5:7-8 -- the Comma Johanneum.** The clause "the Father, the Word, and the Holy Ghost: and these three are one" does not appear in any early Greek manuscript. It was inserted centuries later. Newton's argument: *"In all the vehement universal and lasting controversy about the Trinity in Jerome's time and both before and long enough after it, this text of the 'three in heaven' was never once thought of."* If it existed, they would have used it at the Council of Nicaea. They did not. Because it was not there yet. The strongest Trinitarian proof-text in the Bible is a forgery.
 

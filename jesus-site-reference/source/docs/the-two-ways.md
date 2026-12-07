@@ -76,7 +76,7 @@ Paul taught the opposite: "A person is justified by faith apart from works of th
 
 Martin Luther recognized the contradiction plainly: **"Many sweat hard at reconciling James with Paul but unsuccessfully. 'Faith justifies' stands in flat contradiction to 'Faith does not justify.' If anyone can harmonize these sayings, I'll put my dunce cap on and let him call me a fool."**
 
-Luther's solution was to call James "an epistle of straw" and try to remove it from the Bible. He chose Paul over Jesus's own brother. The church followed him.
+Luther's solution was to call James "an epistle of straw" and move it to the back of his New Testament with a preface questioning it. He never removed it. He chose Paul over Jesus's own brother. The church followed him.
 
 ---
 

@@ -18,21 +18,21 @@ This matters because it reframes everything. If the Nazarene sect predated Jesus
 
 Epiphanius of Salamis, writing around 374 CE, provides the most detailed account. In *Panarion* Section 18, he describes a pre-Christian Jewish sect called the Nasaraioi:
 
-> "They are Jews by nationality, originally from Gilead, Bashan, and the Trans-Jordan... They claimed to be descendants of Israel himself." — Epiphanius, *Panarion* 18.1
+> "they are Jews by race, originating from Gileaditis and Bashanitis and the lands beyond the Jordan... the sect springs from Israel itself" — Epiphanius, *Panarion* 18,1,1 (trans. Wescoe)
 
 Their core beliefs, as Epiphanius documents them:
 
 | Belief | Source |
 |--------|--------|
-| Opposition to animal sacrifice | *Panarion* 18 — "In their eyes it was unlawful to eat meat or make sacrifices with it" |
-| Vegetarianism | *Panarion* 18 — They "would not offer sacrifice or eat meat" |
-| Torah observance (with reform) | *Panarion* 18 — "Though they were Jews who kept all the Jewish observances" |
-| Rejection of sacrificial Torah texts as forgeries | *Panarion* 18 — "They claimed these books are forgeries" |
+| Opposition to animal sacrifice | *Panarion* 18,1,4 (trans. Wescoe) — "among them it was unlawful to eat meat or to offer sacrifice" |
+| Vegetarianism | *Panarion* 18,1,4 — "they would not offer sacrifice or partake of anything that has life" |
+| Torah observance (with reform) | *Panarion* 18,1,4 — "being Jews, they keep all the observances of the Jews" |
+| Rejection of sacrificial Torah texts as forgeries | *Panarion* 18,1,4 — "they used to say that these books are fabricated" |
 | Water baptism for sin remission | Replacing blood atonement with water purification |
 | Nonviolence and pacifism | Consistent across Essene-type groups |
 | Communal living | Attested by Josephus, Philo, and Pliny for related Essene communities. (Communal living only — see the corrected witness table below before extending any of these three to *diet*.) |
 
-**Epiphanius gives multiple contradictory origin stories for the Nazarenes** — that they were named after Nazareth, that the name came from messianic prophecies, and that the sect originated from the Flight to Pella. This confusion is telling. He's trying to explain a movement that existed before his theological framework could account for it.
+**Epiphanius is not consistent about the name.** He derives it from Nazareth (*Panarion* 29,5,6; 29,7,1) but elsewhere glosses it "holy" (78,7,7), and glosses the Nasaraeans' name "rebels" (Anaceph. I 19,1); the Pella passage (29,7,7-8) is about where the sect began, not the name. This confusion is telling. He's trying to explain a movement that existed before his theological framework could account for it.
 
 ---
 
@@ -84,7 +84,7 @@ Every distinctive Nazarene belief appears in Jesus's recorded teachings:
 | Nazarene Belief | Jesus's Teaching |
 |----------------|-----------------|
 | Opposition to animal sacrifice | Cleansed the temple; quoted Hosea 6:6 — "I desire mercy, not sacrifice" (Matthew 12:7) |
-| Rejection of Torah corruption | Implied in Jeremiah 8:8 — "The lying pen of the scribes has made it into a lie" |
+| Rejection of Torah corruption | Implied in Jeremiah 8:8 — "The lying pen of the scribes has made it into a lie" (ESV wording; KJV: "the pen of the scribes is in vain") |
 | Water baptism over blood atonement | Baptized by John; replaced Passover lamb with bread and wine |
 | Vegetarianism | His brother James was vegetarian from birth (Hegesippus); replaced animal sacrifice at Last Supper |
 | Nonviolence | "Love your enemies" (Matthew 5:44); "Turn the other cheek" (Matthew 5:39) |
@@ -133,4 +133,4 @@ If Jesus emerged from an existing Nazarene tradition, three consequences follow:
 
 ## Source Verification
 
-All primary sources cited are independently accessible: Epiphanius's *Panarion* is available in multiple translations (Frank Williams translation, Brill); Josephus's works are standard classical texts; the Dead Sea Scrolls are published and catalogued. No claims in this note depend on secondary interpretation — every assertion traces to a named ancient source with a specific citation.
+All primary sources cited are independently accessible: Epiphanius's *Panarion* is available in multiple translations (the text held here is Craig Wescoe's, from Holl: `Incoming/epiphanius-panarion-book-1-full-text.md`); Josephus's works are standard classical texts; the Dead Sea Scrolls are published and catalogued. Not every claim in this note traces to a named ancient source: the table rows on water baptism and on nonviolence cite none.

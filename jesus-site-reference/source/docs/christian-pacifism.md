@@ -1,6 +1,6 @@
 # 300 Years of Christian Pacifism
 
-For approximately 300 years — from Jesus's ministry through the early 4th century — the dominant Christian position was that followers of Jesus could not participate in warfare or kill other human beings. This wasn't a fringe view. It was the mainstream, attested by the church's own theologians. Every major pre-Constantinian church father who addressed the question took the same position.
+For approximately 300 years — from Jesus's ministry through the early 4th century — the dominant Christian position was that followers of Jesus could not participate in warfare or kill other human beings. This wasn't a fringe view. It was the mainstream, attested by the church's own theologians. Among the pre-Constantinian church fathers who addressed the question, it was the consensus.
 
 Then Constantine changed everything.
 
@@ -22,7 +22,7 @@ The Didache — the earliest surviving Christian instruction manual, dated to ap
 
 ## What the Church Fathers Said
 
-Every major pre-Constantinian theologian who addressed the question took the same position. The consistency is striking:
+The pre-Constantinian theologians who addressed the question held a 300-year consensus. The consistency is striking:
 
 ### Tertullian (c. 155–220 CE)
 
@@ -67,7 +67,7 @@ In 312 CE, Constantine reportedly saw a vision of the cross before the Battle of
 | Period | Christian Position on War |
 |--------|--------------------------|
 | 30–100 CE | Jesus teaches nonviolence; Didache mandates enemy love |
-| 100–250 CE | Church fathers unanimously reject military service and killing |
+| 100–250 CE | The consensus of the church fathers rejects military service and killing |
 | 312 CE | Constantine conquers under the cross |
 | 380 CE | Christianity becomes state religion (Theodosius I) |
 | 416 CE | **Only Christians** may serve in the Roman military (Theodosius II) |

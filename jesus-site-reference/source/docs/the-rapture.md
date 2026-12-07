@@ -2,7 +2,7 @@
 
 Most of what tens of millions of American evangelicals believe about "the end times" was invented by one man in the 1830s.
 
-Not ancient. Not apostolic. Not even from the Reformation. The rapture, the seven-year tribulation, the Antichrist as a future political figure, the idea that true Christians will be secretly snatched away before the suffering starts — **none of this existed before 1830.**
+Not ancient. Not apostolic. Not even from the Reformation. The rapture, the seven-year tribulation, the Antichrist as a future political figure, the idea that true Christians will be secretly snatched away before the suffering starts — **none of this existed as a sustained doctrine, a system, or a movement with a following before 1830.**
 
 ---
 
@@ -39,7 +39,7 @@ Luther, Calvin, and Knox read Revelation as a commentary on **church history**, 
 - **The "gap" in Daniel's prophecy** — a 2,000+ year pause inserted between verses that no one had ever read that way
 - **A two-phase second coming** — one secret (the rapture), one public (the actual return)
 
-None of these ideas had ever been taught by anyone, anywhere, in the history of Christianity.
+Before Darby, none of these ideas had been a sustained doctrine, a system, or a movement with a following in the history of Christianity.
 
 ---
 
@@ -47,7 +47,7 @@ None of these ideas had ever been taught by anyone, anywhere, in the history of 
 
 ### The Scofield Reference Bible (1909)
 
-**Cyrus I. Scofield** — a man convicted of forgery, who abandoned his wife and children, who conferred a doctorate on himself with no institutional recognition — published a Bible with extensive interpretive footnotes printed **on the same page as Scripture.**
+**Cyrus I. Scofield** — a man who abandoned his wife and children, who conferred a doctorate on himself with no institutional recognition — published a Bible with extensive interpretive footnotes printed **on the same page as Scripture.**
 
 Published by Oxford University Press, the Scofield Bible made it nearly impossible for ordinary readers to tell where the Bible ended and Scofield's opinions began. His footnotes taught Darby's dispensational framework as if it were what the text obviously meant.
 
@@ -99,7 +99,7 @@ This is not a conspiracy theory. It's a bibliography.
 Dispensationalism teaches the rapture is **imminent** — it could happen at any second. But it also teaches elaborate "signs of the times" to watch for. If signs must come first, the rapture isn't imminent. If it's imminent, watching for signs is pointless. Both cannot be true.
 
 ### Every generation has been "the last"
-Darby thought he was in the end times in the 1830s. Scofield in 1909. Lindsey predicted the rapture by 1988. LaHaye wrote as if it was imminent in 1995. Y2K. Blood moons. Each generation was certain *they* were the final one. Each was wrong.
+Darby thought he was in the end times in the 1830s. Scofield in 1909. Edgar Whisenant's *88 Reasons* predicted the rapture for 1988. LaHaye wrote as if it was imminent in 1995. Y2K. Blood moons. Each generation was certain *they* were the final one. Each was wrong.
 
 ### The Greek tells a different story
 The word translated "to meet" in "to **meet** the Lord in the air" (1 Thessalonians 4:17) is ***apantesis***. In the Roman world, this was a technical term for a **civic reception** — when a king approached a city, citizens would go **out** to meet him and then **escort him back in.**
@@ -141,7 +141,7 @@ Dispensationalism is the singular outlier — the one framework that makes the p
 
 The rapture wasn't taught by Jesus. It wasn't taught by the apostles. It wasn't taught by the early church. It wasn't taught by Augustine. It wasn't taught by Luther, Calvin, or Wesley.
 
-It was invented by one man recovering from a horse injury in 1827, packaged by a convicted forger in 1909, institutionalized through seminaries, and sold to the world through bestselling fiction.
+It was invented by one man recovering from a horse injury in 1827, packaged by C.I. Scofield in 1909, institutionalized through seminaries, and sold to the world through bestselling fiction.
 
 The question isn't whether you believe in the rapture. The question is: **why would you?**
 

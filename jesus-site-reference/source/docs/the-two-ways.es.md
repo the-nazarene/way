@@ -76,7 +76,7 @@ Pablo enseñó lo opuesto: "El hombre es justificado por la fe sin las obras de 
 
 Martín Lutero reconoció la contradicción claramente: **"Muchos sudan duramente tratando de reconciliar a Santiago con Pablo pero sin éxito. 'La fe justifica' está en franca contradicción con 'la fe no justifica.' Si alguien puede armonizar estos dichos, me pondré mi gorro de burro y dejaré que me llame tonto."**
 
-La solución de Lutero fue llamar a Santiago "una epístola de paja" e intentar eliminarla de la Biblia. Eligió a Pablo sobre el propio hermano de Jesús. La iglesia lo siguió.
+La solución de Lutero fue llamar a Santiago "una epístola de paja" y moverla al final de su Nuevo Testamento con un prefacio que la cuestionaba. Nunca la eliminó. Eligió a Pablo sobre el propio hermano de Jesús. La iglesia lo siguió.
 
 ---
 

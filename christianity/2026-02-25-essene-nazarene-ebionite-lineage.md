@@ -54,18 +54,18 @@ Jesus's actual movement. "Jesus of Nazareth" / "the Nazarene."
 > ~~"The Nazarene sect was before Christ."~~
 > ~~"All Christians were called Nazarenes once."~~
 
-Neither had a section number, neither appears anywhere else in the repo, and there is **no *Panarion* text in this collection to check them against.** Tracing them, they come from an auto-caption transcript of a podcast episode (`podcast-archive/the-jesus-way/026-responding-to-john-davis.md`) — a host said them on air, the caption captured them, and they were lifted into this file with quotation marks added. That is the whole failure pathway the "pointers, not proof" rule exists to prevent.
+Neither had a section number, neither appears anywhere else in the repo, and at the time there was **no *Panarion* text in this collection to check them against** (it is held now, trans. Wescoe: `Incoming/epiphanius-panarion-book-1-full-text.md`; see the next three points). Tracing them, they come from an auto-caption transcript of a podcast episode (`podcast-archive/the-jesus-way/026-responding-to-john-davis.md`) — a host said them on air, the caption captured them, and they were lifted into this file with quotation marks added. That is the whole failure pathway the "pointers, not proof" rule exists to prevent.
 
 **What is defensible, stated carefully:**
 
-- Epiphanius does report that Christians were once called Nazarenes (*Panarion* 29.1.3, 29.6.2 — **verify in a published edition before using**). That is the second line's likely origin and it is probably sound.
-- The first line is **not** safely attributable. Epiphanius's pre-Christian Trans-Jordan sect in *Panarion* **18** is the **Nasaraeans** — a different catalogue entry from the Christian **Nazoraeans** of *Panarion* **29**. He treats them as distinct groups; this file collapses them, and so do three others. See the terminology warning below.
-- Epiphanius also gives **three incompatible etymologies** for the name, one of which is simply "after Nazareth." He is a usable witness to groups existing in his own day, and an unreliable one on origins.
+- Epiphanius does report that Christians were once called Nazarenes (*Panarion* 29,1,3; 29,6,2, held, trans. Wescoe: "At that time all Christians were likewise called Nazoraeans"). That is the second line's likely origin and it is probably sound.
+- The first line is a real sentence, misapplied: "Nor did they call themselves Nasaraeans; for the sect of the Nasaraeans existed before Christ and did not know Christ" (*Panarion* 29,6,1, trans. Wescoe). Epiphanius says it of the **Nasaraeans**, his pre-Christian Trans-Jordan sect in *Panarion* **18**, to deny that the Christian **Nazoraeans** of *Panarion* **29** are that sect. He treats them as distinct groups; this file collapses them, and so do three others. See the terminology warning below.
+- Epiphanius derives the name from Nazareth (29,5,6; 29,7,1) but elsewhere glosses it "holy" (78,7,7), and glosses the Nasaraeans' name "rebels" (Anaceph. I 19,1). He is a usable witness to groups existing in his own day, and an unreliable one on origins.
 
 **Do not say "the Nazarene sect was before Christ" as a quotation.** The claim that a pre-Christian Nazarene sect existed is a *possibility worth naming and declining to lean on* — nothing in the broader thesis needs it.
 
 Key characteristics — identical to the Essenes:
-- Vegetarian (James "drank no wine... nor did he eat meat" — Hegesippus, 2nd c.)
+- Vegetarian (James "drank no wine... nor did he eat flesh" — Hegesippus, 2nd c.)
 - Anti-sacrifice ("I desire mercy, not sacrifice" — Jesus quoting Hosea)
 - Torah-observant
 - Led by James the Just for ~30 years after Jesus
@@ -81,7 +81,7 @@ The continuation of the Jerusalem church after Rome destroyed the temple and sca
 
 The name comes from ordinary biblical Hebrew: **Ebion / Ebionim = "the poor ones"** (cf. "Blessed are the poor"). **Corrected 2026-10-06:** this sentence previously ended ~~"— the same self-designation used in the Dead Sea Scrolls"~~. That is **unverified** — no "Ebionim" or "poor ones" self-designation appears in this repo's Dead Sea Scrolls texts. See the note under the Essene section above.
 
-**Epiphanius:** "Nazarenes/Ebionites: In their eyes, it was unlawful to eat flesh or sacrifice."
+**Epiphanius** (*Panarion* 30,15,3, trans. Wescoe): "Ebion himself and the Ebionites abstain from these things entirely" (animate creatures, meats, and food prepared from flesh). **Corrected 2026-12-07:** this line previously read ~~"Nazarenes/Ebionites: In their eyes, it was unlawful to eat flesh or sacrifice."~~ That is his sentence about the Nasaraeans (18,1,4), a different group; he says nothing about the diet of the Nazoraeans (*Panarion* 29).
 
 Core beliefs (consistent across all hostile sources):
 - Vegetarian
@@ -118,7 +118,7 @@ This lineage matters for the vegetarian question because it establishes **chain 
 
 1. **The Essenes rejected animal sacrifice** — directly attested by Philo (1st c.), and consistent with the Qumran community's withdrawal from the Temple cult. **The vegetarian claim is weaker and must be stated separately:** no first- or second-century source says the Essenes abstained from animal food. The only ancient text that says it is **Jerome** (393 CE), crediting Josephus, who doesn't (**corrected 2026-10-10**: Porphyry was named here, and he doesn't say it either; see `Incoming/witnesses-on-flesh-and-sacrifice-selected-texts.md`). **Corrected 2026-10-06** — this line previously read ~~"The Essenes were vegetarian — four independent historians confirm this"~~. Pliny says nothing about diet; Philo's claim is about sacrifice; Josephus's "dish of vegetables with salt" is likely a conflation with Philo's Therapeutae (*Contempl.* 37). **One witness, not four.** See the witness breakdown at the top of this file.
 2. **James the Just was vegetarian from birth** — meaning the household Jesus grew up in was vegetarian (Hegesippus, 2nd c.)
-3. **The apostles were documented as vegetarian** — The broadest claim comes from one source: **Eusebius (*Demonstratio Evangelica*, Book 3, 4th c.): "The twelve apostles embraced abstinence from wine and meat."** Individual apostles are attested separately: Matthew (Clement of Alexandria, *Paedagogus* 2.1, 2nd c.), Thomas (Acts of Thomas, 1st-2nd c.), Peter (Clementine Homilies 12.6, 2nd-3rd c.). These are not 12 independent confirmations — it's one blanket statement from Eusebius plus three individual attestations from texts of varying reliability. Still strong, but should be stated precisely.
+3. **The apostles were documented as vegetarian** — The broadest claim comes from one source: **Eusebius (*Demonstratio Evangelica* 3.5, 4th c.)**, who says the disciples of Jesus "embraced and persevered in a strenuous and a laborious life, with fasting and abstinence from wine and meat" (trans. Ferrar; `Incoming/witnesses-on-flesh-and-sacrifice-selected-texts.md`). Individual apostles are attested separately: Matthew (Clement of Alexandria, *Paedagogus* 2.1, 2nd c.), Thomas (Acts of Thomas, 1st-2nd c.), Peter (Clementine Homilies 12.6, 2nd-3rd c.). These are not 12 independent confirmations — it's one blanket statement from Eusebius plus three individual attestations from texts of varying reliability. Still strong, but should be stated precisely.
 4. **The Ebionites maintained vegetarianism** — the community with the most direct line of transmission from Jesus insisted on it
 5. **The Council of Ancyra (314 CE) had to force priests to eat meat** — you don't legislate against something nobody is doing
 

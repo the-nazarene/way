@@ -96,11 +96,11 @@ Lo que Jesús hizo sobre el sacrificio:
 
 Lo que la propia familia de Jesús practicaba:
 
-- **Santiago el Justo** — el hermano de Jesús, líder de la iglesia de Jerusalén después de la crucifixión — fue un **vegetariano de por vida desde su nacimiento** (Hegesipo, preservado por Eusebio). Se oponía al sacrificio animal.
+- **Santiago el Justo** — el hermano de Jesús, líder de la iglesia de Jerusalén después de la crucifixión — fue un **vegetariano de por vida desde su nacimiento** (Hegesipo, preservado por Eusebio). Que se oponía al sacrificio animal es nuestra inferencia a partir de esto; Hegesipo no lo dice.
 
 Lo que la comunidad de Jesús creía:
 
-- Los [esenios en Qumrán](the-evidence.md#the-dead-sea-scrolls) practicaban la **"oración como sacrificio"** — la Regla de la Comunidad (1QS 9:4-5) describe reemplazar las ofrendas animales con la ofrenda de una vida justa
+- Los [esenios en Qumrán](the-evidence.md#the-dead-sea-scrolls) practicaban la **oración como sacrificio** — la Regla de la Comunidad (1QS 9:4-5) describe reemplazar las ofrendas animales con la ofrenda de una vida justa
 - Los [ebionitas](https://mrpronoia.com/esoteric-knowledge/christianity/00-overview/) — la continuación de la iglesia de Jerusalén — eran vegetarianos, anti-sacrificio, y rechazaban la teología de Pablo por completo
 
 Jesús no estaba reformando el sistema sacrificial. Lo estaba terminando.
@@ -114,7 +114,7 @@ Jesús no estaba reformando el sistema sacrificial. Lo estaba terminando.
 | **Trasfondo** | Tradición esenia-nazarena — anti-Templo, anti-sacrificio | Fariseo — formado en la teología del Templo bajo Gamaliel |
 | **Sobre el sacrificio** | "Misericordia quiero, no sacrificio" (Mat 9:13) | "Sin sangre, no hay perdón" (Heb 9:22) |
 | **Sobre el perdón** | Directo — "Perdonad, y seréis perdonados" (Luc 6:37) | A través de la sangre — la crucifixión como expiación |
-| **Sobre el Templo** | Volcó las mesas, liberó a los animales | Reinterpretó el sistema del Templo — el cuerpo de Jesús como el nuevo Templo (1 Cor 3:16) |
+| **Sobre el Templo** | Volcó las mesas, liberó a los animales | Reinterpretó el sistema del Templo — los creyentes como el templo de Dios (1 Cor 3:16) |
 | **La crucifixión** | Una ejecución romana de un reformador | El sacrificio definitivo — el cordero de Dios |
 
 Ambos eran judíos. Pero venían de extremos opuestos del pensamiento judío. Jesús venía de la tradición que estaba **dejando atrás el sacrificio.** Pablo venía de la tradición que **no podía imaginar el perdón sin él.**

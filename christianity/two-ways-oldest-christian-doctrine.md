@@ -31,10 +31,7 @@ The Dead Sea Scrolls contain the direct antecedent of the Didache's Two Ways doc
 
 **4Q473 -- "The Two Ways"**
 
-> "...two ways, one good and one evil. If you walk on the good way, he will bless you. If you walk on the evil way, he will bring upon you destruction."
-> -- 4Q473
-
-This fragment from Cave 4 at Qumran presents the binary choice in its simplest form -- good and evil, blessing and destruction, with the outcome determined by which way you walk.
+This fragment from Cave 4 at Qumran presents the binary choice in its simplest form -- good and evil, blessing and destruction, with the outcome determined by which way you walk. The surviving text is a heavily bracketed reconstruction and no edition of it is held in this repo, so it is cited here at reference level and not quoted.
 
 **Community Rule (1QS) 3:13-4:26 -- "The Two Spirits"**
 

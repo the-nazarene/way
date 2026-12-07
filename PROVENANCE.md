@@ -2,6 +2,8 @@
 
 A record of where the content in this repo came from, what was copied, what was excluded, and why. So future-you (or future collaborators) can reason about drift, updates, and trust.
 
+> **Note, 2026-12-07.** This is the historical record of the May 2026 assembly and is left as written. The repo has changed since: it is now public at `the-nazarene/way`, has collaborators, and has grown well beyond the original snapshot. Lines below such as "Visibility: Private" and "Collaborators: None yet" describe the repo on 2026-05-16, not today.
+
 ---
 
 ## Assembled

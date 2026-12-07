@@ -2,7 +2,7 @@
 
 **Date:** 2026-03-12
 **Type:** Research synthesis
-**Sources:** Clementine Recognitions (c. 2nd century CE), Clementine Homilies (c. 2nd century CE), Epistle of Clement to James, Two Epistles on Virginity (Pseudo-Clement); Epiphanius — *Panarion* 30 (c. 374 CE); Clement of Alexandria — reference to "Travels of Peter" as authoritative; Robert Eisenman — *James the Brother of Jesus* (1997); Hans-Joachim Schoeps — *Jewish Christianity* (1969); F.C. Baur — *Paul, the Apostle of Jesus Christ* (1845); Jeremiah 8:8; Hosea 6:6; Acts 15:13-29
+**Sources:** Clementine Recognitions and Clementine Homilies (3rd–4th century CE in their present form, preserving earlier traditions), Epistle of Clement to James, Two Epistles on Virginity (Pseudo-Clement); Epiphanius — *Panarion* 30 (c. 374 CE); Clement of Alexandria — reference to "Travels of Peter" as authoritative; Robert Eisenman — *James the Brother of Jesus* (1997); Hans-Joachim Schoeps — *Jewish Christianity* (1969); F.C. Baur — *Paul, the Apostle of Jesus Christ* (1845); Jeremiah 8:8; Hosea 6:6; Acts 15:13-29
 
 ---
 
@@ -10,7 +10,7 @@
 
 The Clementine literature — primarily the *Recognitions* and *Homilies* — are a collection of writings attributed to Clement of Rome, narrating Peter's travels and teachings. The church has treated them as late, legendary fiction. Modern scholarship tells a different story: the **kernel** of these texts likely dates to the 1st–2nd century CE and preserves the beliefs and practices of the original Nazarene Jewish Christians.
 
-Multiple scholars — Robert Eisenman, Hans-Joachim Schoeps, and F.C. Baur — argue that the traditions preserved in the Clementine texts trace back to the 1st century, even though the texts as we have them date to the 3rd–4th century CE. Clement of Alexandria (c. 150–215 CE) referred to the "Travels of Peter" as ancient, authoritative apostolic scripture. Epiphanius, writing to condemn the Nazarenes, treated the Clementine material as reliable testimony about apostolic beliefs — inadvertently preserving evidence he meant to discredit.
+Multiple scholars — Robert Eisenman, Hans-Joachim Schoeps, and F.C. Baur — argue that the traditions preserved in the Clementine texts trace back to the 1st century, even though the texts as we have them date to the 3rd–4th century CE. Clement of Alexandria (c. 150–215 CE) referred to the "Travels of Peter" as ancient, authoritative apostolic scripture. Epiphanius, writing against the Ebionites, says their *Travels of Peter*, "supposedly, written by Clement," falsify the contents, "though leaving a few true things" (*Panarion* 30,15,1, trans. Wescoe). What he preserves is their claim that Peter "abstained from animate creatures and from meats," which he calls "telling lies against Peter" (30,15,3). He is a hostile witness to what Ebionite books said about Peter, not a witness that the books were reliable.
 
 ---
 
@@ -30,7 +30,7 @@ And on sacrifice specifically, the Recognitions have Peter describe baptism as w
 
 **A caution on a quote in circulation.** A line reading *"The Torah was falsified by 'the lying pen of the scribes' to institute sacrifices"* has been attributed to the Clementine Recognitions in this collection and elsewhere. **It is not in either Clementine text** — a search of the full Recognitions and Homilies returns nothing. It appears to be a paraphrase of Jeremiah 8:8 that acquired a Clementine attribution somewhere along the way. Use Homilies 2.38 for the corruption-of-the-law point and cite Jeremiah 8:8 as Jeremiah.
 
-Jeremiah 8:8 itself is real and says: "How can you say, 'We are wise, and the law of the Lord is with us'? But behold, the lying pen of the scribes has made it into a lie." Note that the verse establishes scribal falsification of written law; applying it specifically to the *sacrificial* legislation is an inference from Jeremiah 7:21-22, not something the verse states. It also aligns with Jesus quoting Hosea 6:6 twice: "I desire mercy, not sacrifice."
+Jeremiah 8:8 itself is real and says: "How can you say, 'We are wise, and the law of the Lord is with us'? But behold, the lying pen of the scribes has made it into a lie" (ESV wording; the KJV reads "the pen of the scribes is in vain"). Note that the verse establishes scribal falsification of written law; applying it specifically to the *sacrificial* legislation is an inference from Jeremiah 7:21-22, not something the verse states. It also aligns with Jesus quoting Hosea 6:6 twice: "I desire mercy, not sacrifice."
 
 The Clementine position is that Moses gave the Ten Commandments and the ethical law. The elaborate sacrificial system was added later by scribes influenced by surrounding pagan cultures — particularly during and after the Babylonian captivity.
 
@@ -52,11 +52,11 @@ This directly supports the original reading of Mark 9:29 — "This kind cannot b
 
 ### Demons Insert Thoughts That Feel Like Your Own
 
-The *Epistle of Clement to James* contains a remarkably precise description of how negative spiritual entities operate:
+The *Recognitions* contain a remarkably precise description of how negative spiritual entities operate:
 
-> "There is therefore a measure of the works of faith which if it be perfect drives all dark forces perfectly from the soul. But if it has any defect, something on the part of the demon still remains... it suggests inharmonious thoughts to one's mind. Not knowing their origin, one might believe their suggestions as if they were the thoughts of their own souls." — Epistle of Clement to James
+> "There is therefore a measure of faith, which, if it be perfect, drives the demon perfectly from the soul; but if it has any defect, something on the part of the demon still remains in the portion of infidelity... For if he remains in any quarter, when he gets an opportunity, he suggests thoughts to men's hearts; and they, not knowing whence they come, believe the suggestions of the demons, as if they were the perceptions of their own souls." — *Clementine Recognitions* 4.18 (trans. Smith)
 
-This 2nd-century text describes exactly what modern clinical research into intrusive thoughts and what contemplative traditions call "discernment of spirits" address — the difficulty of distinguishing one's own thoughts from external negative influences.
+This text describes exactly what modern clinical research into intrusive thoughts and what contemplative traditions call "discernment of spirits" address — the difficulty of distinguishing one's own thoughts from external negative influences.
 
 ### Paul as "Enemy" of the True Teaching
 
@@ -73,7 +73,7 @@ The *Homilies* depict Peter in ongoing theological debate with "Simon Magus" —
 | **F.C. Baur** (1845) | First to identify Simon Magus in the *Homilies* as a literary cipher for Paul; argued the Clementines preserve genuine 1st-century Jewish Christian traditions |
 | **Hans-Joachim Schoeps** (1969) | *Jewish Christianity* — systematically demonstrated that Clementine theology reflects pre-Pauline Jewish Christianity |
 | **Robert Eisenman** (1997) | *James the Brother of Jesus* — dated the kernel Clementine texts to the 1st century based on internal evidence and parallel with Dead Sea Scrolls |
-| **Epiphanius** (374 CE) | Hostile witness — his use of Clementine material as evidence about Nazarene beliefs inadvertently confirms the texts' connection to that community |
+| **Epiphanius** (374 CE) | Hostile witness — says the Ebionites used a Clementine *Travels of Peter* that he calls falsified (*Panarion* 30,15,1-3); evidence that such a book circulated among them by c. 375 |
 | **Clement of Alexandria** (c. 200 CE) | Treated the "Travels of Peter" as ancient, authoritative apostolic scripture — suggesting the texts were already old and respected by 200 CE |
 
 ---
@@ -93,7 +93,7 @@ The *Homilies* depict Peter in ongoing theological debate with "Simon Magus" —
 
 ## Why This Matters for the Knowledge Base
 
-The Clementine literature is not some obscure curiosity. It is **the primary surviving window into what the original Jewish followers of Jesus actually believed and practiced.** When the Recognitions describe Peter's vegetarianism, or the Homilies detail Nazarene demonology, or the Epistle of Clement explains how dark forces insert thoughts — these are not later inventions. They are echoes of a living tradition that knew Jesus, was led by his brother, and was nearly erased from history.
+The Clementine literature is not some obscure curiosity. It is **the primary surviving window into what the original Jewish followers of Jesus actually believed and practiced.** When the Recognitions describe Peter's vegetarianism, or the Homilies detail Nazarene demonology, or the Recognitions explain how the demon suggests thoughts — these are not later inventions. They are echoes of a living tradition that knew Jesus, was led by his brother, and was nearly erased from history.
 
 Every time this knowledge base cites "Clementine literature" as a source, this is what it refers to: a body of texts written down in the 3rd–4th century CE but preserving traditions that multiple independent scholars trace to the 1st–2nd century, that hostile church fathers inadvertently authenticated, and that preserve the Christianity that existed before Paul and before Rome.
 

@@ -16,7 +16,7 @@ Eusebius records:
 
 Epiphanius confirms:
 
-> "This sect of Nazarenes is to be found in Berea near Pella... since all the disciples had settled in Pella after their removal from Jerusalem, Christ having told them to abandon Jerusalem... It was from this that the Nazarene sect had its origin." — Epiphanius, *Panarion* 29.7
+> "This sect of the Nazoraeans is found at Beroea in the region of Coele Syria, in the Decapolis in the district of Pella, and in Bashanitis, at a place named Kokabe... For from there it took its beginning, after all the disciples had moved from Jerusalem and were living at Pella, since Christ had told them to leave Jerusalem and withdraw on account of the siege that was coming upon it... From that point the sect of the Nazoraeans had its beginning." — Epiphanius, *Panarion* 29,7,7-8 (trans. Wescoe)
 
 This is the **golden thread** — the direct, traceable line connecting Jesus's original disciples to the Nazarene and Ebionite communities that survived for centuries in the Trans-Jordan region. It is one of the most important and most ignored facts in Christian history.
 
@@ -39,7 +39,7 @@ James is the critical link. He led the Jerusalem church for approximately 30 yea
 - **Vegetarian from birth** — "He drank no wine nor strong drink, nor did he eat flesh" (Hegesippus, in Eusebius 2.23)
 - **Perpetually in prayer** — "His knees became hard like a camel's from his constant kneeling in prayer" (Hegesippus)
 - **So righteous that even enemies respected him** — He was called "the Just" by everyone, including non-Christians
-- **Appointed by Jesus himself** — "It is for James that the whole universe has come into being" (Gospel of Thomas, Saying 12)
+- **Appointed by Jesus himself** — "you are to go to James the righteous, for whose sake heaven and earth came into being" (Gospel of Thomas, Saying 12, trans. Lambdin)
 - **Died like his brother** — While being stoned to death, he cried out: "Forgive them, Father, they know not what they do" (Hegesippus)
 
 If James was raised vegetarian in the Nazarene tradition by Mary and Joseph, the implication is clear: Jesus almost certainly was too. Paul never deploys the "mic drop" argument that Jesus ate meat against James's faction — suggesting that argument wasn't available because Jesus didn't.
@@ -56,10 +56,10 @@ The communities at Pella and surrounding areas maintained Nazarene beliefs with 
 
 | Belief | Attestation |
 |--------|------------|
-| Jesus was the Messiah but not God incarnate | Epiphanius, *Panarion* 29–30 |
+| Jesus was the Messiah but not God incarnate | Ebionites: Jesus born of Joseph and chosen (Epiphanius, *Panarion* 30,2,2; 30,16,3). Nazoraeans: Epiphanius says he cannot tell (29,7,6) |
 | Salvation through keeping commandments + works of love | Consistent with James 2:14-26 |
-| Rejection of Paul as an apostate | Epiphanius records their hostility to Paul |
-| Vegetarianism and opposition to animal sacrifice | Epiphanius, *Panarion* 18; Clementine literature |
+| Rejection of Paul as an apostate | Ebionites only: Irenaeus, *Against Heresies* 1.26.2; Eusebius, *Church History* 3.27.4; Epiphanius, *Panarion* 30,16,8-9. Epiphanius records no Nazoraean rejection of Paul |
+| Vegetarianism and opposition to animal sacrifice | Ebionites: Epiphanius, *Panarion* 30,15,3; 30,16,5; Anaceph. II 30,3. Nazoraeans: Epiphanius says nothing about their diet. Clementine literature: Peter's diet (Homilies 12.6; Recognitions 7.6) |
 | Use of the "Hebrew Gospel" (not Greek Matthew) | Epiphanius, Jerome |
 | Continuation of Jewish observances | Epiphanius, *Panarion* 29 |
 
@@ -87,7 +87,7 @@ The Trans-Jordan connection is not coincidental. Every major figure and event in
 | Feeding of the 4,000 | Trans-Jordan/Decapolis region |
 | "On this rock" declaration | Caesarea Philippi, near Mount Hermon |
 | Flight to Pella | Pella is in the Decapolis, Trans-Jordan |
-| Nazarene communities (2nd–5th century) | "Berea near Pella" (Epiphanius) |
+| Nazarene communities (2nd–5th century) | Beroea in Syria, the Pella district and Kokabe (Epiphanius, *Panarion* 29,7,7) |
 
 ---
 
@@ -107,4 +107,4 @@ In each case, the blood relatives or closest disciples preserved one version of 
 
 ## Source Verification
 
-The primary sources for the Flight to Pella are Eusebius (*Church History* 3.5.3) and Epiphanius (*Panarion* 29.7), both quoting or relying on the earlier work of Hegesippus (c. 170 CE). Hegesippus was a Jewish Christian who traveled extensively to verify the apostolic succession — his testimony is considered highly reliable for 1st–2nd century Jewish Christianity. All texts are independently accessible in standard translations.
+The primary sources for the Flight to Pella are Eusebius (*Church History* 3.5.3) and Epiphanius (*Panarion* 29,7,7-8; 30,2,7), neither of whom names a source for it. Hegesippus (c. 170 CE), whom Eusebius quotes elsewhere, was a Jewish Christian who traveled extensively to verify the apostolic succession — his testimony is considered highly reliable for 1st–2nd century Jewish Christianity. All texts are independently accessible in standard translations.

@@ -30,7 +30,7 @@ Cualquiera que enseñe un evangelio diferente — incluso un ángel — es anate
 
 > **"Cuando Pedro vino a Antioquía, le resistí cara a cara, porque era de condenar."** — Gálatas 2:11
 
-Pablo confrontó públicamente a Pedro — el hombre a quien Jesús llamó "la roca sobre la cual edificaré mi iglesia" (Mateo 16:18) — y lo llamó hipócrita por seguir las leyes dietéticas judías cuando otros judíos estaban observando.
+Pablo confrontó públicamente a Pedro — el hombre a quien Jesús dijo "sobre esta roca edificaré mi iglesia" (Mateo 16:18) — y lo llamó hipócrita por seguir las leyes dietéticas judías cuando otros judíos estaban observando.
 
 Pedro estaba haciendo lo que el hermano de Jesús, [Santiago](the-paul-problem.md) — el líder de la iglesia de Jerusalén — le dijo que hiciera. Pablo anuló a ambos basándose en su propia autoridad.
 

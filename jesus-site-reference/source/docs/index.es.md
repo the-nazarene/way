@@ -201,7 +201,7 @@ Esta no fue una declaración aislada. Fue el centro de todo lo que enseñó:
 
 > "Si alguno te golpea en la mejilla derecha, **vuélvele también la otra.**" — Mateo 5:39
 
-Durante [300 años después de Jesús](christian-pacifism.md), cada padre de la iglesia que abordó la cuestión dijo lo mismo: los cristianos no pueden matar. Tertuliano, Justino Mártir, Orígenes, Clemente, Lactancio — unánimes. A los soldados que se convertían se les decía que rechazaran las órdenes de matar.
+Durante [300 años después de Jesús](christian-pacifism.md), el consenso entre los padres de la iglesia que abordaron la cuestión fue que los cristianos no pueden matar. Tertuliano, Justino Mártir, Orígenes, Clemente, Lactancio — un consenso de 300 años. A los soldados que se convertían se les decía que rechazaran las órdenes de matar.
 
 Entonces Constantino conquistó bajo la cruz en 312 d.C. En un siglo, *solo* los cristianos podían servir en el ejército romano. La inversión completa de lo que Jesús enseñó.
 
@@ -211,7 +211,7 @@ Hoy, guerras se libran en su nombre. El nombre del hombre que sanó la oreja de 
 
 ## ¿Sabías Que?
 
-**El rapto fue [inventado en la década de 1830](the-rapture.md#john-nelson-darby--the-man-who-changed-everything).** Un solo hombre — John Nelson Darby — creó todo el sistema mientras se recuperaba de una lesión por caballo. Durante [1.800 años](the-rapture.md#1800-years-of-christians-who-never-heard-of-it), ningún cristiano había oído hablar de él. Ni la iglesia primitiva. Ni Agustín. Ni Lutero. Ni Calvino. Se difundió a través de la [Biblia de Referencia Scofield](the-rapture.md#how-it-spread) (1909), escrita por un falsificador convicto, que imprimió las notas de Darby en la misma página que las Escrituras — haciendo casi imposible distinguir dónde terminaba la Biblia y dónde comenzaban las opiniones de un solo hombre.
+**El rapto fue [inventado en la década de 1830](the-rapture.md#john-nelson-darby--the-man-who-changed-everything).** Un solo hombre — John Nelson Darby — creó todo el sistema mientras se recuperaba de una lesión por caballo. Durante [1.800 años](the-rapture.md#1800-years-of-christians-who-never-heard-of-it), ningún cristiano había oído hablar de él. Ni la iglesia primitiva. Ni Agustín. Ni Lutero. Ni Calvino. Se difundió a través de la [Biblia de Referencia Scofield](the-rapture.md#how-it-spread) (1909), que imprimió las notas de Darby en la misma página que las Escrituras — haciendo casi imposible distinguir dónde terminaba la Biblia y dónde comenzaban las opiniones de un solo hombre.
 
 **Isaac Newton [demostró que dos versículos clave de la Trinidad fueron falsificados](the-trinity.md).** 1 Timoteo 3:16 fue alterado físicamente — un solo trazo de pluma cambió "quien" por "Dios." 1 Juan 5:7-8 fue insertado en los manuscritos siglos después del texto original. La mente científica más grande de la historia pasó décadas demostrando esto — y tuvo que mantenerlo en secreto porque cuestionar la Trinidad era ilegal en Inglaterra.
 

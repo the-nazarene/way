@@ -39,10 +39,10 @@ The Trinity was not revealed. It was constructed — gradually, over centuries, 
 | Date | Event | Significance |
 |------|-------|--------------|
 | ~380 BCE | Plato develops the theory of Forms — perfect, eternal, non-material archetypes | Provides the metaphysical framework later applied to Christ |
-| ~330 BCE | Aristotle develops *ousia* (substance) and *hypostasis* (underlying reality) | These terms become the technical vocabulary of Trinitarian theology — but they are philosophical, not biblical |
-| ~150 CE | Justin Martyr uses *ousia* theologically; describes Christ as "another God and Lord subject to the maker of all things" | The first Christian to apply Greek categories to God — and he was a subordinationist, not a Trinitarian |
-| ~213 CE | Tertullian coins the term *trinitas* but calls the Father "the entire substance" and the Son "a derivation or portion" | The first Trinity formula — but Tertullian saw the Son as subordinate. Later condemned as a heretic. |
-| ~230 CE | Origen describes Father, Son, Spirit as three *hypostaseis* but writes: "The Father is superior to every being that exists," including the Son | The first to use *hypostasis* for the divine persons — and explicitly subordinationist. Later condemned as a heretic. |
+| ~330 BCE | Aristotle develops *ousia* (substance); *hypostasis* (underlying reality) enters philosophy later, with the Stoics and later Platonists | These terms become the technical vocabulary of Trinitarian theology — but they are philosophical, not biblical |
+| ~150 CE | Justin Martyr uses *ousia* theologically; describes Christ as "another God and Lord subject to the Maker of all things" (*Dialogue with Trypho* 56, ANF 1) | The first Christian to apply Greek categories to God — and he was a subordinationist, not a Trinitarian |
+| ~213 CE | Tertullian coins the term *trinitas* but calls the Father "the entire substance" and the Son "a derivation or portion" | The first Trinity formula — but Tertullian saw the Son as subordinate. He later joined the Montanists and was never canonized. |
+| ~230 CE | Origen describes Father, Son, Spirit as three *hypostaseis* but ranks the Father as superior to every being that exists, including the Son | The first to use *hypostasis* for the divine persons — and explicitly subordinationist. Later condemned as a heretic. |
 | 325 CE | Council of Nicaea declares the Son *homoousios* (same substance) with the Father | A political settlement under Emperor Constantine, who convened the council to unify the empire |
 | 381 CE | Council of Constantinople revises the creed and adds the Holy Spirit as a full divine person | The doctrine takes something close to its modern form — 350 years after Jesus |
 | 451 CE | Council of Chalcedon defines the hypostatic union: Jesus is one person with two natures | The final piece — over four centuries after Jesus |

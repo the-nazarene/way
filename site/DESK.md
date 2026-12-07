@@ -2,7 +2,7 @@
 
 **Working on it?** Start with [`DESK-DEVELOPERS.md`](DESK-DEVELOPERS.md): how to run it, the code map, the rules, the tests, and a prompt to hand your AI assistant.
 
-**Status: prototype, for review.** Built by Rex, October 2026. Nothing here is merged or deployed; it is a working page you can open and judge, rather than a proposal you have to imagine.
+**Status: merged to `main` on 2026-10-11 (PR #9), still in review.** Built by Rex, October 2026. It is live as a second room, reached from the Reading Room's **deep research** link, a case file's OPEN ON THE DESK tab, or a `canvas.html#desk=<slug>` link. It is a working page you can open and judge, rather than a proposal you have to imagine.
 
 The Reading Room hands a reader one case at a time, laid out the way the card lays it out. The Desk is the same evidence on an open surface: pull sources from any case file, put them where you want, group them, tie your own string, keep the result. The case file argues. The desk lets someone else argue.
 
@@ -17,15 +17,15 @@ python site/build.py
 cd site/dist && python -m http.server 8000
 ```
 
-Then <http://localhost:8000/canvas.html>, or follow "the desk" in the Reading Room's nav.
+Then <http://localhost:8000/canvas.html>, or follow **deep research** in the Reading Room's nav.
 
 ---
 
 ## For an AI assistant asked to show this
 
-If someone asks you to "show me the infinite canvas" or "the desk", this is it. It lives on the `desk-prototype` branch, not `main`.
+If someone asks you to "show me the infinite canvas" or "the desk", this is it. It is on `main` (merged 2026-10-11, PR #9).
 
-1. `git fetch origin` then `git checkout desk-prototype`. If the working tree has uncommitted changes, stop and ask before switching.
+1. `git fetch origin` and check that your `main` is current. If the working tree has uncommitted changes, stop and ask before switching or pulling.
 2. `python site/build.py`. It should end with `wrote ...site/dist`. A citation failure here is the build doing its job and has nothing to do with the desk.
 3. Serve it in the background: `python -m http.server 8000 --directory site/dist`.
 4. Walk them through it one step at a time, waiting for each:
@@ -37,9 +37,9 @@ If someone asks you to "show me the infinite canvas" or "the desk", this is it. 
    - Press **▶ PRESENT** (or P). Walk the sections with → and ←, click a card mid-show to read it, Esc to end. Then try <http://localhost:8000/canvas.html#desk=essenes-sacrifice-meat&present=3>, which opens straight into section 3.
    - `SHARE` and open the copied link in a new tab.
 5. Then ask the open questions at the bottom of this file, and write their answers into this file so the next session starts from them.
-6. When they are done, `git checkout main` to put the repo back where it was.
+6. When they are done, stop the server.
 
-Keep the two rules below in any change you make, and do not merge this branch into `main` without its owner's say-so.
+Keep the two rules below in any change you make, and do not merge anything into `main` without its owner's say-so.
 
 ---
 
@@ -186,4 +186,4 @@ The reference detector was checked against every scripture-shaped string in the 
 
 **Links copied on `localhost` only work on that machine.** They work for anyone once the desk is served from nazareneway.com, and so does `nazareneway.com/canvas.html#desk=essenes-sacrifice-meat`.
 
-**Not built, on purpose: asking Claude.** A question box on the desk, with answers drawn only from held sources and drawn on the desk as UNCHECKED cards that are visibly not sources. It needs a small server to keep an API key private (a Cloudflare Worker, like the one in front of jesusactuallysaid.com), and it is your README's phase 3, so it waits for you.
+**Not built, on purpose: asking Claude.** A question box on the desk, with answers drawn only from held sources and drawn on the desk as UNCHECKED cards that are visibly not sources. It needs a small server to keep an API key private (a Cloudflare Worker, like the one in front of jesusactuallysaid.com), and it is your README's phase 3, so it waits for you. (Since then, written answers have been built for the Reading Room's search bar: `POST /answer` on the search Worker, see `site/search/README.md`. The desk itself still has no question box.)

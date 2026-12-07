@@ -96,11 +96,11 @@ What Jesus did about sacrifice:
 
 What Jesus's own family practiced:
 
-- **James the Just** — Jesus's brother, leader of the Jerusalem church after the crucifixion — was a **lifelong vegetarian from birth** (Hegesippus, preserved by Eusebius). He opposed animal sacrifice.
+- **James the Just** — Jesus's brother, leader of the Jerusalem church after the crucifixion — was a **lifelong vegetarian from birth** (Hegesippus, preserved by Eusebius). That he opposed animal sacrifice is our inference from this; Hegesippus does not say it.
 
 What Jesus's community believed:
 
-- The [Essenes at Qumran](the-evidence.md#the-dead-sea-scrolls) practiced **"prayer as sacrifice"** — the Community Rule (1QS 9:4-5) describes replacing animal offerings with the offering of righteous living
+- The [Essenes at Qumran](the-evidence.md#the-dead-sea-scrolls) practiced **prayer as sacrifice** — the Community Rule (1QS 9:4-5) describes replacing animal offerings with the offering of righteous living
 - The [Ebionites](https://mrpronoia.com/esoteric-knowledge/christianity/00-overview/) — the continuation of the Jerusalem church — were vegetarian, anti-sacrifice, and rejected Paul's theology entirely
 
 Jesus wasn't reforming the sacrificial system. He was ending it.
@@ -114,7 +114,7 @@ Jesus wasn't reforming the sacrificial system. He was ending it.
 | **Background** | Essene-Nazarene tradition — anti-Temple, anti-sacrifice | Pharisee — trained in Temple theology under Gamaliel |
 | **On sacrifice** | "I desire mercy, not sacrifice" (Matt 9:13) | "Without blood, no forgiveness" (Heb 9:22) |
 | **On forgiveness** | Direct — "Forgive and you will be forgiven" (Luke 6:37) | Through blood — the crucifixion as atonement |
-| **On the Temple** | Overturned the tables, freed the animals | Reinterpreted the Temple system — Jesus's body as the new Temple (1 Cor 3:16) |
+| **On the Temple** | Overturned the tables, freed the animals | Reinterpreted the Temple system — believers as the temple of God (1 Cor 3:16) |
 | **The crucifixion** | A Roman execution of a reformer | The ultimate sacrifice — the lamb of God |
 
 Both were Jews. But they came from opposite ends of Jewish thought. Jesus came from the tradition that was **leaving sacrifice behind.** Paul came from the tradition that **couldn't imagine forgiveness without it.**

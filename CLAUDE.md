@@ -71,7 +71,7 @@ When users ask about Christian theology:
 
 **Do not put Pauline epistles in the "what Jesus taught" stack.** They go in the "what Paul taught" stack — a separate question.
 
-**Which files hold that evidence: `VERIFIED-SOURCES.md`.** Quote only from the files listed there (Tier 1 full texts, Tier 2 excerpts), and name the translator. Anything not on that list is our reading of a source, not a source — check it against a listed file before repeating it. Sources we cite but don't hold (the canonical gospels, Josephus, Eusebius, Epiphanius…) are cited at reference level, without quotation marks, until a text is added and registered there.
+**Which files hold that evidence: `VERIFIED-SOURCES.md`.** Quote only from the files listed there (Tier 1 full texts, Tier 2 excerpts), and name the translator. Anything not on that list is our reading of a source, not a source — check it against a listed file before repeating it. Sources we cite but don't hold (Josephus, Tertullian, Philo…; the "Not held" table there is the current list) are cited at reference level, without quotation marks, until a text is added and registered there.
 
 ---
 
@@ -81,11 +81,11 @@ When users ask about Christian theology:
 |---|---|
 | `christianity/` | The main research — overviews, deep dives, primary texts |
 | `gnosticism/` | The Gnostic gospels — Gospel of Thomas, Gospel of Philip, Nag Hammadi (Christianity's mystical wing, suppressed but recovered) |
-| `extended-library/` | Jesus-relevant secondary works — currently just `essene-gospel-of-peace.md` (with provenance caveats) |
+| `extended-library/` | Secondary works and contributors' research: the Essene Gospel of Peace file (with provenance caveats), Christian Florez's research sheets, and our `-notes.md` files on copyrighted books (the full texts are in the private library) |
 | `jesus-site-reference/` | Source for jesusactuallysaid.com + architectural notes |
 | `podcast-archive/` | Raw auto-caption transcripts — The Jesus Way (65 episodes), Dr. James Tabor's "Paul" playlist (77 videos, synthesized) and the rest of his channel (`dr-tabor-channel/`, 321), Scott's Nazarene Way channel (84), Kam Waters' channel (7 videos), and more (see `podcast-archive/README.md`). Notes carry a `**Topics:**` line from `podcast-archive/TOPICS.md`. Working material: **pointers, not proof** — never quote as a source |
 | `site/` | The Reading Room — the public static site over the question cards. `site/build.py` stamps every source HELD / NOT YET HELD by checking the repo, and refuses to build a citation it can't find. Content follows the cards; fix the card first |
-| `questions/` | 14 cards on the hard questions (claim, evidence, questions people raise + responses, one-sentence versions) + `CITATION-NOTES.md`, which logs citations found to be fabricated or reversed. Read that file before quoting |
+| `questions/` | The cards on the hard questions (claim, evidence, questions people raise + responses, one-sentence versions) + `CITATION-NOTES.md`, which logs citations found to be fabricated or reversed. Read that file before quoting |
 | `scripts/` | `semantic-search.py` — meaning-based search over the whole repo (Gemini embeddings). Setup in `scripts/README.md` |
 
 **Scope:** This repo is tight by design — Jesus directly, early Christianity, the distortion, the recovery. Broader perennial-philosophy / comparative-mysticism / Christian-adjacent luminaries (Eckhart, Newton, etc.) live upstream in `mr-pronoia`, not here. Don't propose adding them back without checking with Matt — the 2026-05-18 scope refinement was deliberate.
@@ -112,7 +112,7 @@ When users ask about Christian theology:
 
 - **Matt Fracek** — Founder of Nature Backs, lifelong Jesus question, has been documenting this since 2018+
 - **Rex** — Research partner, co-host of the Mr. Pronoia podcast (with Matt), founder of VJ Academy, digital art and projection mapping artist.
-- **Kameron Waters (Kam)** — Christspiracy filmmaker, runs The Way Skool community. Potential collaborator (not yet invited to this repo).
+- **Kameron Waters (Kam)** — Christspiracy filmmaker, runs The Way Skool community. Contributor and one of the repo's stewards (see `CONTRIBUTING.md`).
 - **Future collaborators** — As they're added, their `CLAUDE.md` context should be appended below.
 
 ---

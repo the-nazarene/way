@@ -73,13 +73,13 @@ El Evangelio de Tomás — una colección de dichos de Jesús encontrada en Egip
 
 ### Dicho 108 — El Objetivo Es Convertirse
 
-> "Quien beba de mi boca **se volverá como yo**; yo mismo **me convertiré en esa persona**, y las cosas ocultas le serán reveladas."
+> "Quien beba de mi boca **se volverá como yo**; yo mismo **me convertiré en él**, y las cosas que están ocultas le serán reveladas."
 
 El maestro se convierte en el estudiante. El estudiante se convierte en el maestro. La distinción se disuelve. Esto solo tiene sentido si Jesús está enseñando un estado de conciencia disponible para todos, no reclamando una identidad reservada solo para él.
 
 ### Dicho 13 — "No Soy Tu Maestro"
 
-> Jesús dijo, **"No soy tu maestro.** Porque has bebido, te has embriagado del manantial burbujeante que yo he cuidado."
+> Jesús dijo, **"No soy tu maestro.** Porque has bebido, te has embriagado del manantial burbujeante que yo he medido."
 
 Jesús le dice directamente a Tomás: has llegado al mismo nivel. La relación ya no es de maestro-estudiante.
 

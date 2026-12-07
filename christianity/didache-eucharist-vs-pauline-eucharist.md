@@ -103,7 +103,7 @@ This is the collection's designated Didache deep dive, and until 2026-10-06 it d
 > "On every Lord's Day — his special day — come together and break bread and give thanks, first confessing your sins so that your **sacrifice** may be pure.
 > Anyone at variance with his neighbor must not join you, until they are reconciled, lest your **sacrifice** be defiled.
 > For it was of this **sacrifice** that the Lord said, 'Always and everywhere offer me a pure **sacrifice**; for I am a great King, says the Lord, and my name is marveled at by the nations.'"
-> -- *Didache* 14 (Richardson translation; verified verbatim in `Incoming/didache-full-text.md`, lines 201-205)
+> -- *Didache* 14 (Richardson translation; verified verbatim in `Incoming/didache-full-text.md`, Chapter 14; search "so that your sacrifice may be pure")
 
 The closing quotation is **Malachi 1:11**, which the Didache community reads as a prophecy of its own weekly assembly.
 

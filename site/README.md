@@ -1,6 +1,6 @@
 # The Reading Room — the public front door
 
-A static site that lets a stranger pull one of the `questions/` cards from a drawer, read the answer, and open every source behind it. No server, no AI, no account. Built from the repo on every merge to `main` and served at the project's GitHub Pages address.
+A static site that lets a stranger pull one of the `questions/` cards from a drawer, read the answer, and open every source behind it. The room itself is static pages with no account, and nothing on a card or a case file is generated. The search bar calls a separate service for whole-library search and written answers (`site/search/README.md`). Built from the repo on every merge to `main` and served at the project's GitHub Pages address.
 
 **The design** came out of a round of mockups (Oct 2026): a night reading room, a card-catalog drawer that holds the *questions*, and a manila case file on the desk that holds the *evidence* for the pulled card, pinned FOR and AGAINST with red string. The catalog navigates; the case file argues. Charcoal and cream, with the string and one yellow legal pad as the only color.
 
@@ -8,7 +8,7 @@ A static site that lets a stranger pull one of the `questions/` cards from a dra
 
 ```
 site/
-├── data/cards/*.json   ← one structured record per questions/ card (all 14; hand-written from the card, build-checked)
+├── data/cards/*.json   ← one structured record per questions/ card on the site (hand-written from the card, build-checked)
 ├── src/                ← index.html, styles.css, app.js (the room)
 ├── build.py            ← checks every source against the repo, writes dist/
 └── dist/               ← build output (git-ignored; the Action builds it)
@@ -46,7 +46,7 @@ cd site/dist && python -m http.server 8000
 
 ## What's deliberately not here
 
-- **No generated answers.** A question with no card gets the nearest cards and an "ask for a card" link that opens a GitHub issue. That issue stream is the gap log for `OPEN-RESEARCH.md`.
+- **No generated text on the cards or in the case files.** Written answers exist only in the search bar (`POST /answer` on the search Worker; see `site/search/README.md`): each is built from held passages, checked, and replaced by the nearest card and the passages when a check fails. A question the library can't answer gets an "ask for a card" link that opens a GitHub issue. That issue stream is the gap log for `OPEN-RESEARCH.md`.
 - **No podcast quotations.** Transcripts are pointers, not proof.
 - **No copyrighted text.** The KJV and the held public-domain files only.
 
@@ -54,4 +54,4 @@ cd site/dist && python -m http.server 8000
 
 `.github/workflows/site.yml` builds on every push to `main` that touches `site/`, `questions/`, or `christianity/`, and deploys `site/dist/` to GitHub Pages. Pages must be set to "GitHub Actions" as the source (Settings → Pages). A custom domain is a CNAME away when there is one.
 
-Phase 2 (a smarter drawer: embeddings over the cards and the whole repo, still returning cards only) and phase 3 (grounded answers for questions with no card, stamped UNCHECKED) are described in `projects/the-nazarene-way/STATUS.md` on Matt's side and are gated on `FIX-LIST.md` P0.
+Phase 2 (a smarter drawer: embeddings over the cards and the whole repo, still returning cards only) and phase 3 (grounded answers for questions with no card, stamped UNCHECKED) were described in `projects/the-nazarene-way/STATUS.md` on Matt's side. Both are now built as the search service: see `site/search/README.md`.

@@ -2,7 +2,7 @@
 
 La mayor parte de lo que 200+ millones de evangélicos estadounidenses creen sobre "el fin de los tiempos" fue inventado por un solo hombre en la década de 1830.
 
-No es antiguo. No es apostólico. Ni siquiera viene de la Reforma. El rapto, la tribulación de siete años, el Anticristo como una figura política futura, la idea de que los verdaderos cristianos serán arrebatados en secreto antes de que comience el sufrimiento — **nada de esto existía antes de 1830.**
+No es antiguo. No es apostólico. Ni siquiera viene de la Reforma. El rapto, la tribulación de siete años, el Anticristo como una figura política futura, la idea de que los verdaderos cristianos serán arrebatados en secreto antes de que comience el sufrimiento — **nada de esto existía como doctrina sostenida, como sistema ni como movimiento con seguidores antes de 1830.**
 
 ---
 
@@ -39,7 +39,7 @@ Lutero, Calvino y Knox leían el Apocalipsis como un comentario sobre **la histo
 - **La "brecha" en la profecía de Daniel** — una pausa de más de 2.000 años insertada entre versículos que nadie había leído así jamás
 - **Una segunda venida en dos fases** — una secreta (el rapto), una pública (el regreso real)
 
-Ninguna de estas ideas había sido enseñada por nadie, en ningún lugar, en toda la historia del cristianismo.
+Antes de Darby, ninguna de estas ideas había sido una doctrina sostenida, un sistema ni un movimiento con seguidores en la historia del cristianismo.
 
 ---
 
@@ -47,7 +47,7 @@ Ninguna de estas ideas había sido enseñada por nadie, en ningún lugar, en tod
 
 ### La Biblia de Referencia Scofield (1909)
 
-**Cyrus I. Scofield** — un hombre condenado por falsificación, que abandonó a su esposa e hijos, que se otorgó a sí mismo un doctorado sin reconocimiento institucional alguno — publicó una Biblia con extensas notas interpretativas impresas **en la misma página que las Escrituras.**
+**Cyrus I. Scofield** — un hombre que abandonó a su esposa e hijos, que se otorgó a sí mismo un doctorado sin reconocimiento institucional alguno — publicó una Biblia con extensas notas interpretativas impresas **en la misma página que las Escrituras.**
 
 Publicada por Oxford University Press, la Biblia Scofield hacía casi imposible que los lectores comunes distinguieran dónde terminaba la Biblia y dónde comenzaban las opiniones de Scofield. Sus notas enseñaban el marco dispensacional de Darby como si fuera lo que el texto obviamente significaba.
 
@@ -99,7 +99,7 @@ Esto no es una teoría conspirativa. Es una bibliografía.
 El dispensacionalismo enseña que el rapto es **inminente** — podría ocurrir en cualquier segundo. Pero también enseña elaboradas "señales de los tiempos" que hay que vigilar. Si las señales deben venir primero, el rapto no es inminente. Si es inminente, vigilar las señales no tiene sentido. Ambas cosas no pueden ser ciertas.
 
 ### Cada generación ha sido "la última"
-Darby creía estar en los últimos tiempos en la década de 1830. Scofield en 1909. Lindsey predijo el rapto para 1988. LaHaye escribió como si fuera inminente en 1995. El Y2K. Las lunas de sangre. Cada generación estaba segura de que *ellos* eran los últimos. Todas se equivocaron.
+Darby creía estar en los últimos tiempos en la década de 1830. Scofield en 1909. *88 Reasons* de Edgar Whisenant predijo el rapto para 1988. LaHaye escribió como si fuera inminente en 1995. El Y2K. Las lunas de sangre. Cada generación estaba segura de que *ellos* eran los últimos. Todas se equivocaron.
 
 ### El griego cuenta una historia diferente
 La palabra traducida como "encontrar" en "salir al **encuentro** del Señor en el aire" (1 Tesalonicenses 4:17) es ***apantesis***. En el mundo romano, este era un término técnico para una **recepción cívica** — cuando un rey se acercaba a una ciudad, los ciudadanos **salían** a recibirlo y luego **lo escoltaban de regreso.**
@@ -141,7 +141,7 @@ El dispensacionalismo es la excepción singular — el único marco que hace irr
 
 El rapto no fue enseñado por Jesús. No fue enseñado por los apóstoles. No fue enseñado por la iglesia primitiva. No fue enseñado por Agustín. No fue enseñado por Lutero, Calvino ni Wesley.
 
-Fue inventado por un solo hombre recuperándose de una lesión a caballo en 1827, empaquetado por un falsificador convicto en 1909, institucionalizado a través de seminarios y vendido al mundo a través de ficción superventas.
+Fue inventado por un solo hombre recuperándose de una lesión a caballo en 1827, empaquetado por C.I. Scofield en 1909, institucionalizado a través de seminarios y vendido al mundo a través de ficción superventas.
 
 La pregunta no es si crees en el rapto. La pregunta es: **¿por qué habrías de creer?**
 

@@ -385,4 +385,4 @@ Scholarly consensus doubts Szekely's claimed sources (Vatican Aramaic and Habsbu
 
 ---
 
-*Source: Edmond Bordeaux Szekely, The Essene Gospel of Peace, Book 1 (1937), Books 2-4 (1974-1981). All passages in this file are from Book 1 unless otherwise noted. Szekely claimed the text was translated from Aramaic (Vatican) and Old Slavonic (Habsburg) manuscripts. Scholarly provenance disputed — no original manuscripts have been independently verified — but thematic connections to Essene practice are substantiated by Dead Sea Scrolls research. Full text at `Incoming/essene-gospel-of-peace-book-1-full-text.md`.*
+*Source: Edmond Bordeaux Szekely, The Essene Gospel of Peace, Book 1 (1928 by his own account; English version 1937), Books 2-4 (1974-1981). All passages in this file are from Book 1 unless otherwise noted. Szekely claimed the text was translated from Aramaic (Vatican) and Old Slavonic (Habsburg) manuscripts. Scholarly provenance disputed — no original manuscripts have been independently verified — but thematic connections to Essene practice are substantiated by Dead Sea Scrolls research. Full text at `Incoming/essene-gospel-of-peace-book-1-full-text.md`.*

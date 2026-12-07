@@ -8,7 +8,7 @@ Three verification passes went into this, one per claim, every quotation grepped
 - **TIER B** — appears only in our own analysis files. No primary text here. **Verify in a published edition before relying on it publicly.**
 - **TIER C** — standard scholarship. Attribute by name, never put in quotation marks.
 
-> **The one structural fact to understand first.** This repo holds six primary texts: the two Clementine works, the Didache, the Gospel of Thomas, a Q reconstruction, the Essene Gospel of Peace, plus a curated Dead Sea Scrolls selection. **There is no Bible, no Josephus, no Philo, no Eusebius, no Epiphanius, and no Hegesippus in it.** So the Clementines and the Scrolls can be verified cold; every patristic citation cannot. That asymmetry decides which parts of this thesis you can defend hard and which you must hold loosely.
+> **The one structural fact to understand first.** This repo holds six primary texts: the two Clementine works, the Didache, the Gospel of Thomas, a Q reconstruction, the Essene Gospel of Peace, plus a curated Dead Sea Scrolls selection. **There is no Bible, no Josephus, no Philo, no Eusebius, no Epiphanius, and no Hegesippus in it.** So the Clementines and the Scrolls can be verified cold; every patristic citation cannot. That asymmetry decides which parts of this thesis you can defend hard and which you must hold loosely. *(That was the position on 2026-10-06, when this pass was written. Since then the KJV, Eusebius's* Church History*, Epiphanius's* Panarion *and excerpts of Josephus, Philo and Hegesippus have been added; see `VERIFIED-SOURCES.md`. The TIER B labels below have not been re-graded.)*
 
 ---
 
@@ -107,7 +107,7 @@ Each of these is cheap, and each buys credibility for the claims that are genuin
 2. **Luke 24:43 has the risen Jesus eating fish**, and it is textually secure in P75, Sinaiticus and Vaticanus. Only the honeycomb is a variant. *Do not* call this verse "textually unstable" — two of our files do, and the claim is false.
 3. **Qumran was not anti-sacrifice.** The Temple Scroll prescribes it; 4QMMT argues about correct practice. Our own card says it best: **"boycott, not abolition"** — situational and eschatologically deferred, driven mainly by the calendar.
 4. **The Hosea citations are Matthew-only** (Matt 9:13 and 12:7, both inserted into Markan pericopes). One of our cards calls them "multiply attested"; that is simply false. **Then win on contra-tendency:** Matthew is the *most* Torah-affirming evangelist — "not the smallest letter" (5:17-19), "without neglecting the others" (23:23). An anti-cult proof text inserted by *that* editor runs against his own programme. That's a strong answer, but only if you say it first.
-5. **The Essene vegetarian case rests on one late source, not four.** Porphyry is the only witness who actually says it, and he is third-century and largely paraphrasing Josephus. Philo attests they *don't sacrifice* — that's claim 2, not claim 3. **Pliny says nothing about diet at all.** Several of our files say "four independent historians." Don't.
+5. **The Essene vegetarian case rests on one late source, not four.** Jerome is the only ancient writer who actually says it (*Against Jovinianus* 2.14, 393 CE), and he credits Josephus, who doesn't say it. Porphyry is often quoted for it and doesn't say it either. Philo attests they *don't sacrifice* — that's claim 2, not claim 3. **Pliny says nothing about diet at all.** Several of our files say "four independent historians." Don't.
 6. **Ancyra Canon 14 (314 CE) permitted abstention once the clergyman had tasted** — its target was clergy abstaining out of contempt for creation. It proves abstaining clergy existed in numbers; it does not prove apostolic vegetarianism was being suppressed.
 7. **A pre-Christian Nazarene sect is a possibility we decline to lean on.** Nothing in the thesis needs it.
 
@@ -199,7 +199,7 @@ And our own file's note at line 288 says: ***"Triple attestation** of the 'eat w
 
 **Why it fails.** The Hegesippus description is a **matched pair**, not a single claim:
 
-> "He drank no wine nor strong drink, **nor** did he eat meat." — Hegesippus, via Eusebius, *Church History* 2.23
+> "he drank no wine nor strong drink, **nor** did he eat flesh" — Hegesippus, via Eusebius, *Church History* 2.23.5 (McGiffert)
 
 If household practice transfers to Jesus, it transfers **both halves** — and Jesus would be a lifelong teetotaler. Q 7:34, in our own primary text, has him "eating and **drinking**" and called a **winebibber**. Anyone can split that sentence in one move, and the inference collapses with some of our credibility attached to it.
 
@@ -211,7 +211,7 @@ Worth being exact about, because this is the strongest single datum in the whole
 
 **It is direct in the sense that matters:** it is an *explicit statement* about James's practice, not something we inferred from a chain of reasoning. Hegesippus says what James ate. Compare that to the vegetarian-Jesus argument, which is inference stacked on inference.
 
-**But know the chain of custody, and say it before you're asked.** Hegesippus wrote around 170 CE — within living memory of people who knew James's community. His five books of *Memoirs* are **lost**. What survives is **Eusebius quoting him** in *Church History* 2.23, around 325 CE. So the chain is: Hegesippus (lost) → Eusebius (extant) → our notes. And **neither Hegesippus nor Eusebius is in this repo** — which makes this **TIER B**: verify it in a published edition (Loeb, or the standard NPNF translation) before leaning on it publicly.
+**But know the chain of custody, and say it before you're asked.** Hegesippus wrote around 170 CE — within living memory of people who knew James's community. His five books of *Memoirs* are **lost**. What survives is **Eusebius quoting him** in *Church History* 2.23, around 325 CE. So the chain is: Hegesippus (lost) → Eusebius (extant) → our notes. Eusebius's *Church History* is now held in this repo (McGiffert, NPNF; `christianity/Incoming/eusebius-church-history-full-text.md`), so the passage can be checked there.
 
 So the honest formulation is: *"Our earliest source on James's practice, writing within living memory and preserved by the church's own first historian, says plainly that he ate no meat."* That is strong, it is accurate, and it survives someone checking it.
 
@@ -225,14 +225,14 @@ Also note the honest caveat: James's profile is **Nazirite-shaped** (Numbers 6 �
 
 | Don't say | Why |
 |---|---|
-| *"The Nazarene sect was before Christ."* — Epiphanius | **Fabricated.** No section number, no *Panarion* in this repo, appears in one analysis file — traced to an auto-caption of podcast episode 026. A host said it on air and it acquired quotation marks. |
+| *"The Nazarene sect was before Christ."* — Epiphanius | **Real sentence, wrong group.** "the sect of the Nasaraeans existed before Christ and did not know Christ" (*Panarion* 29,6,1, Wescoe) is about the **Nasaraeans** (Sect 18), and Epiphanius says it to deny that the Christian Nazoraeans (Sect 29) are that sect. Our wording came from an auto-caption of podcast episode 026: a host said it on air and it acquired quotation marks. |
 | *"The unnatural eating of flesh meats is as polluting as the heathen worship of devils."* — Homilies 12.6 | **Fabricated.** Zero hits in the full text; 12.6 is the bread-and-olives chapter. Now corrected in the file. |
 | *"The lying pen of the scribes"* — Clementines | **Fabricated.** It's Jeremiah 8:8. Zero hits in either Clementine text. |
 | James "never entered the Temple to participate in sacrifice" | **Reversed.** Hegesippus says he *was* admitted to the holy areas. And see Acts 21 above. |
 | *Panarion* 18 as evidence about Jesus's successors | Those are the **Nasaraeans**, Epiphanius's pre-Christian entry. The Christian group is *Panarion* **29**. Four of our files conflate them and use the same passage to prove opposite things. |
 | "The Essenes rejected Temple sacrifice entirely" | Contradicted by the Temple Scroll and by our own DSS file, which names the calendar as the main cause of separation. |
 | Isaiah 11:9's *shachat* "is the same word used for ritual slaughter" | **False.** Isaiah 11:9 is שׁחת (destroy); ritual slaughter is שׁחט. Different roots, identical only in loose transliteration. A homophone error, refutable by anyone with a lexicon. |
-| "Four independent historians confirm Essene vegetarianism" | One does (Porphyry, late and derivative). |
+| "Four independent historians confirm Essene vegetarianism" | One does (Jerome, *Against Jovinianus* 2.14, late, crediting Josephus, who doesn't say it). Porphyry doesn't say it. |
 | Hosea's *lo* is "not a comparison" | 6:6b's parallel uses comparative *min*. Still live in four research files. |
 | The Temple action "disciples blocked doorways… goats, rams and pigeons" | **Invented.** No gospel says it. Mark 11:16 and John 2:15 are the texts. |
 | Thomas dates to 50-70 CE, "many scholars" | Mainstream is c. 120-140; the early date is a real minority position. |
@@ -253,7 +253,7 @@ Also note the honest caveat: James's profile is **Nazirite-shaped** (Numbers 6 �
 ## Go deeper
 
 - `questions/essene-nazarene-origins.md` — the sect claim, with its own honest limits on Epiphanius
-- `questions/sacrifice-culture-vegetarian-jesus.md` — scope-control paragraph is the model; the *Panarion* 18 labelling needs fixing
+- `questions/sacrifice-culture-vegetarian-jesus.md` — scope-control paragraph is the model
 - `questions/CITATION-NOTES.md` — the five fabricated/reversed citations and the do-not-use list
 - `christianity/Incoming/clementine-recognitions-full-text.md` — lines 1386-2041 are the unexploited core
 - `christianity/Incoming/clementine-homilies-full-text.md` — lines 2882, 2990, 3004, 5396, 7208

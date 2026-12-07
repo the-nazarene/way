@@ -28,7 +28,7 @@ La enseñanza real de Jesús sobre el perdón es recíproca — una ley espiritu
 
 ## Guarda los Mandamientos
 
-> "Si quieres entrar en la vida eterna, guarda los mandamientos." — Mateo 19:17
+> "Si quieres entrar en la vida, guarda los mandamientos." — Mateo 19:17
 
 Cuando un hombre le preguntó directamente a Jesús, "¿Qué debo hacer para heredar la vida eterna?", Jesús no dijo "cree en mi muerte y resurrección." Dijo guarda los mandamientos. Ama a Dios. Ama a tu prójimo como a ti mismo. Esto está en la Biblia canónica.
 

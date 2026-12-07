@@ -172,7 +172,7 @@ Luke's version of this passage (Luke 17:34-37) includes a follow-up question the
 
 > The disciples asked him, "Where, Lord?" He replied, "Where there is a dead body, there the vultures will gather." (Luke 17:37)
 
-The disciples ask: where are the "taken" ones going? Jesus's answer: **to where the corpses are.** To where vultures circle dead bodies. This is a reference to judgment and death — not to heaven. As J. Richard Middleton argues: "Luke 17:37 provides decisive textual support. When disciples ask 'Where, Lord?' regarding those taken, Jesus responds with a Gehenna reference — clearly referencing judgment, not heaven."
+The disciples ask: where are the "taken" ones going? Jesus's answer: **to where the corpses are.** To where vultures circle dead bodies. This is a reference to judgment and death — not to heaven. J. Richard Middleton makes the same argument from this verse: the answer to "Where, Lord?" points to judgment, not heaven.
 
 ### The Greek Words
 
@@ -377,7 +377,7 @@ The Gospel of Thomas is the single most important piece of evidence in this deba
 
 **If Thomas is early and independent** (Koester, DeConick, Patterson, Crossan — dating the core layer to ~50-70 CE):
 
-- Thomas contains **zero apocalyptic content**. No Second Coming. No Last Judgment. No tribulation. No rapture. No cosmic destruction.
+- Thomas has **no Second Coming, no rapture, and no tribulation period**.
 - Thomas's Jesus explicitly teaches against watching for future events: "It will not come by watching for it" (Saying 113), "What you are looking for has already come" (Saying 51)
 - Thomas's Kingdom is entirely present, entirely interior, entirely accessible through self-knowledge
 - If this represents an independent tradition as old as or older than Mark, then we have a window into a Jesus movement that was **completely non-apocalyptic** — suggesting the apocalyptic layer was added later

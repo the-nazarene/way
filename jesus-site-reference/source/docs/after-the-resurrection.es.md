@@ -84,7 +84,7 @@ Cuando los discípulos preguntaron: "Señor, ¿restaurarás el reino a Israel en
 | **Juan 21** | ¿Me **amas**? **Apacienta mis ovejas. Sígueme.** | No |
 | **Hechos 1:1-8** | 40 días enseñando sobre **el Reino de Dios** | No |
 
-**Cero de cinco.** En cada aparición post-resurrección a lo largo de los cuatro evangelios y Hechos, el Jesús resucitado no le dice ni una sola vez a nadie que crea en su sacrificio de sangre, no predica teología de expiación, ni explica que su muerte fue un pago por el pecado.
+**Cero de cinco.** En estos cinco pasajes post-resurrección de Mateo, Lucas, Juan y Hechos, el Jesús resucitado no le dice ni una sola vez a nadie que crea en su sacrificio de sangre, no predica teología de expiación, ni explica que su muerte fue un pago por el pecado.
 
 Lo que sí dice: guarden mis mandamientos, arrepiéntanse, ustedes pueden perdonar pecados directamente, ámenme, sirvan a otros, síganme, y el Reino de Dios.
 

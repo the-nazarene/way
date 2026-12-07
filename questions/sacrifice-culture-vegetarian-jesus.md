@@ -30,7 +30,7 @@ He released the sacrificial animals and stopped the flow of goods through the co
 This is the cleanest red-text datum we have and it is rarely quoted. A scribe states the prophetic position out loud — love is worth more than the entire sacrificial system — and Jesus does not correct him, qualify him, or balance him. He commends him and tells him he is close to the kingdom. Pair it with the two Hosea citations and the pattern is consistent: every time the subject of sacrifice comes up in the Synoptics, Jesus comes down on the side that subordinates it or denies it.
 
 ### 4. The people closest to him held the same line
-> "He drank no wine or strong drink, nor did he eat meat." — Hegesippus on James the Just, preserved in Eusebius, *Church History* 2.23 (James practiced this "from his mother's womb")
+> "he drank no wine nor strong drink, nor did he eat flesh" — Hegesippus on James the Just, preserved in Eusebius, *Church History* 2.23.5 (McGiffert). He says James was holy "from his mother's womb"
 
 > "they embraced and persevered in a strenuous and a laborious life, with fasting and abstinence from wine and meat" — Eusebius on the disciples of Jesus, *Demonstratio Evangelica* 3.5 (c. 313 CE; Ferrar). He says *the disciples*, not "the twelve apostles," and the phrase sits inside a longer sentence about their way of life.
 
@@ -40,7 +40,7 @@ This is the cleanest red-text datum we have and it is rarely quoted. A scribe st
 
 That is their gospel's wording, quoted by an enemy to condemn it, so it shows what the community believed he taught, not his own words. Epiphanius adds that "Ebion himself and the Ebionites abstain from these things entirely" (30,15,3), meaning meat.
 
-Same household, same tradition, same practice — and the Nazarene-Ebionite line claimed direct succession through James. Then the institutional confirmation: Canon 14 of the Council of Ancyra (314 CE) had to *order* clergy who abstained from flesh to at least taste it. Councils don't legislate against rare behavior.
+The Nazarene-Ebionite line claimed direct succession through James. Then the institutional confirmation: Canon 14 of the Council of Ancyra (314 CE) had to *order* clergy who abstained from flesh to at least taste it. Councils don't legislate against rare behavior.
 
 ### 5. The earliest communion liturgy has no blood in it
 > "We thank you, our Father, for the holy vine of David, your child, which you have revealed through Jesus, your child." / "We thank you, our Father, for the life and knowledge which you have revealed through Jesus, your child." — Didache 9
@@ -67,7 +67,7 @@ This is the strongest counter-evidence on the board and we name it as such rathe
 If a fifth answer is wanted, there's a chronological one, but flag it as a possibility rather than a claim: the leper episode is in Mark's first chapter and the Temple action is in his last week. A trajectory from participation to confrontation is a reasonable reading. It is not a provable one, and we shouldn't lean on it.
 
 ### "Jesus ate fish — Luke 24:42–43 — and he fed thousands with fish. The vegetarian claim is fiction."
-The anti-sacrifice case doesn't depend on a vegetarian Jesus. But the library does make a case about diet, and it rests on the people around him: his brother James ate no meat (Hegesippus), Clement of Alexandria says Matthew ate seeds, nuts and vegetables without flesh, the Clementine Peter lives on bread and olives, the Ebionites wrote a refusal of Passover meat into their gospel, and in 314 a council had to order abstaining clergy to taste flesh (all under Strongest Evidence §4 and the case file). The library reads that as pointing to a Jesus who ate no flesh, without claiming proof. And the fish texts are shakier than they look: when Jesus himself explains the feeding miracles he mentions only the loaves — "Do you not yet understand about the loaves?" (Mark 8:19–21) — and Luke 24:42 is textually unstable, with some manuscripts adding a honeycomb. Meanwhile the Syriac Peshitta at Luke 21:34 reads "do not let your heart be hardened by eating of flesh and intoxication of wine," a line absent from the Greek.
+The anti-sacrifice case doesn't depend on a vegetarian Jesus. But the library does make a case about diet, and it rests on the people around him: his brother James ate no meat (Hegesippus), Clement of Alexandria says Matthew ate seeds, nuts and vegetables without flesh, the Clementine Peter lives on bread and olives, the Ebionites wrote a refusal of Passover meat into their gospel, and in 314 a council had to order abstaining clergy to taste flesh (all under Strongest Evidence §4 and the case file). The library reads that as pointing to a Jesus who ate no flesh, without claiming proof. And the fish texts are shakier than they look: when Jesus himself explains the feeding miracles he mentions only the loaves — "When I brake the five loaves among five thousand" (Mark 8:19, KJV) — and in Luke 24:42 some manuscripts add a honeycomb (the fish itself is in the earliest Greek text). Meanwhile the Syriac Peshitta at Luke 21:34 reads "do not let your heart be hardened by eating of flesh and intoxication of wine," a line absent from the Greek.
 
 ### "He kept Passover, so he ate the lamb — and John calls him the Lamb of God, which means he fulfilled the sacrificial system, not abolished it."
 No gospel narrates him eating lamb. What all three Synoptics narrate is a substitution: at the central sacrificial meal of the Jewish year he hands out bread and wine (Matthew 26:26–28; Mark 14:22–24; Luke 22:19–20) — the Melchizedek pattern of Genesis 14:18, a priest who offered bread and wine and no animal. "Lamb of God" is the Fourth Gospel's theological framing, not a red-text self-description.
@@ -107,7 +107,7 @@ The modern Christian vegetarian movement is older than Theosophy too: the Bible 
 
 - "He said 'I desire mercy, not sacrifice' — and then he walked into the Temple and let the animals out. That's not a metaphor, that's a policy."
 - "He quoted the one chapter in the Bible where God denies ever asking for sacrifice. Then they decided to kill him. Those two facts are in the same paragraph of Mark."
-- "His brother ate no meat and drank no wine — from birth, per Hegesippus. Same house, same parents, same tradition."
+- "His brother ate no flesh and drank no wine — from birth, per Hegesippus."
 - "The oldest communion prayer we have thanks God for knowledge and a vine. The blood shows up later."
 - "A scribe told him love was worth more than every burnt offering in the Temple. Jesus told him he was close to the kingdom. He didn't say 'close, but.'"
 - "Yes, he sent the leper to the priest — that's how a quarantined man got his life back. He'd already healed him for free, outside the system. Then read Matthew 5:24: leave the gift at the altar and go make peace first. The offering is the part that waits."

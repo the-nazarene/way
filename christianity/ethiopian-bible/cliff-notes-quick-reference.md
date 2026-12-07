@@ -35,9 +35,11 @@ We ran Paul through every uniquely Ethiopian text. The results are devastating.
 > *"He who has sinned understands that he acted wickedly in the sight of the Lord, and remembers the actions he has done, and he repents, and no longer acts wickedly, but does good munificently, and humbles and torments his soul because he has sinned. You see, therefore, that repentance is great wisdom."* — Commandment 4
 
 **The numbers tell the whole story:**
-- **39 references** to keeping commandments / righteous works
-- **46 references** to repentance as the path back to God
-- **1 mention** of the word "grace"
+- **80 uses** of the word "commandment" or "commandments"
+- **159 uses** of "repent" in any form (repentance 66; repent, repented, repents, repenting 93)
+- **1 use** of the word "grace"
+
+(Whole-word counts in the body text of `shepherd-of-hermas.md`, Roberts-Donaldson translation, with headings and the source site's page notes left out.)
 
 **That is the polar opposite of Paul.** The entire Shepherd of Hermas framework is: *do the commandments and you will live to God.* No "saved by grace through faith, not of works" (Ephesians 2:8-9). No faith-alone shortcut. No blood atonement. This is Christianity as a system of righteous action, repentance, and moral transformation. The early church fathers treated this text as scripture. Multiple early Christians read this alongside the Gospels. **This is what Christianity looked like before Paul's theology won.**
 
@@ -77,7 +79,7 @@ Jubilees also preserves the 364-day solar calendar (matching Qumran practice), d
 
 ### 5. Epistula Apostolorum — Jesus Predicts Paul Will "Root Up the Church"
 
-> *"And behold a man shall meet you, whose name is Saul, which being interpreted is Paul... he shall become strong in the faith... the last of the last shall become a preacher unto the Gentiles."* — Chapter 31
+> *"And behold a man shall meet you, whose name is Saul, which being interpreted is Paul... the last of the last shall become a preacher unto the Gentiles."* — Chapter 31
 
 > *"That man will come out of the land of Cilicia unto Damascus of Syria, to root up the church which ye must found there... But that man will I turn back, that he accomplish not his evil desire."* — Chapter 33
 
@@ -114,7 +116,7 @@ The Ethiopian canon preserved the James/Peter/Enochic stream of early Christiani
 | The law is eternal (Jubilees) | You are not under the law (Rom 6:14) |
 | The Twelve hold authority | Paul claims independent revelation (Gal 1:12) |
 | Paul is "our brother" — one voice | Paul is THE voice — 13 of 27 NT books |
-| 92+ commandment/repentance references (Hermas) | 3 grace references per 92 action references |
+| 80 uses of "commandment(s)" and 159 of "repent" in any form (Hermas) | 1 use of the word "grace" in the same text |
 
 **This is not a minor theological disagreement. These are two fundamentally different religions wearing the same name.** The Ethiopian Bible preserves the one that lost the canonical war. What the modern church calls "Christianity" is the Pauline overlay on top of a much older, action-based, commandment-keeping tradition that Jesus actually operated in.
 
@@ -162,7 +164,7 @@ Every element listed above was added later — by Paul or by the councils that e
 | **Two Spirits** — angel of righteousness vs. angel of iniquity (Hermas Cmd 6) | Two Spirits doctrine — Spirit of Truth vs. Spirit of Falsehood (1QS 3:17-21). Same teaching, older source. | Principle of Polarity — "Everything is dual; everything has its pair of opposites" (Kybalion). | Yetzer ha-tov / yetzer ha-ra — the good and evil inclinations in every soul. Direct ancestor tradition. | Positive and negative polarity — the fundamental choice of service-to-others vs. service-to-self. | Nafs (lower self) vs. Ruh (spirit) — the inner struggle (jihad al-nafs). |
 | **Cosmic justice by deeds** — judgment based on actions (1 Enoch, Meqabyan) | "Works of the law" (4QMMT) — righteousness through Torah observance. Same position Paul argued against. | "As above, so below" — action in the material world enacts cosmic law. The Principle of Cause and Effect. | Mitzvot — 613 commandments as spiritual practice. Each deed repairs the world (tikkun olam). | Karma — actions have consequences across incarnations. Service to others is the path. | "God does not look at your forms or your possessions, but at your hearts and your deeds" (Hadith). |
 | **The law is eternal** — no limit of days (Jubilees) | Halakhic rulings as permanently binding (4QMMT, Damascus Document). | The Seven Hermetic Principles as eternal, immutable cosmic law. | Torah as pre-existent — "God looked into the Torah and created the world" (Zohar). | The Law of One — the fundamental law underlying all creation, unchanging. | Shari'ah as divine law reflecting eternal cosmic order. |
-| **Repentance as the path** — 46 references in Hermas | Repentance and return to covenant as the Essene framework. | The Hermetic rebirth — transformation through purification and inner change. | Teshuvah — "return" to God through moral transformation. One of Judaism's highest concepts. | The choice to polarize — the turning point from confusion to conscious evolution. | Tawbah — repentance as turning the heart back toward God. Central to Sufi practice. |
+| **Repentance as the path** — 159 uses of "repent" in any form in Hermas | Repentance and return to covenant as the Essene framework. | The Hermetic rebirth — transformation through purification and inner change. | Teshuvah — "return" to God through moral transformation. One of Judaism's highest concepts. | The choice to polarize — the turning point from confusion to conscious evolution. | Tawbah — repentance as turning the heart back toward God. Central to Sufi practice. |
 | **Fallen angels teaching forbidden knowledge** — Watchers (1 Enoch) | Watcher mythology shapes the entire apocalyptic worldview of Qumran. | Hermetic theme of divine knowledge transmitted through intermediaries. | Angelic hierarchies in Kabbalistic cosmology directly influenced by Enochic literature. | Orion group / negative entities influencing humanity — structural parallel to the Watchers. | Iblis (Satan) and the jinn — beings who interfere with human spiritual development. |
 | **Authority of the teacher / community** — Twelve over Paul | Teacher of Righteousness — the persecuted founder whose authority is transmitted through community. | The master-student chain of transmission — Hermes to his son Tat, to Asclepius. | The Tzaddik — the righteous one whose authority flows from lived righteousness, not claimed revelation. | Wanderers / teachers who incarnate to serve — authority through service, not self-declaration. | The silsila — the unbroken chain of master-to-student transmission. Authority earned, not claimed. |
 

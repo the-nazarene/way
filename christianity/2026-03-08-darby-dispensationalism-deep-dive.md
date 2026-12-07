@@ -63,13 +63,13 @@ Luther, Calvin, and Knox read Revelation through what's called the **historicist
 - **Martin Luther** identified the papacy as the Antichrist. He wrote this into the **Smalcald Articles of 1537**, a formal Lutheran confessional document.
 - **John Calvin** held the same view — the Antichrist was "a present feature in the world of their time, fulfilled in the papacy."
 - **John Knox** concluded the papacy was "the very antichrist, and son of perdition."
-- This view wasn't original to Luther — **John Wycliffe** (c. 1320-1384) promoted it first.
+- This view wasn't original to Luther — **John Wycliffe** (c. 1320-1384) promoted it long before him.
 
 Historicism was the **dominant Protestant eschatological method from the Reformation through the 19th century.** Wycliffe, Luther, Calvin, Cranmer, Knox, Roger Williams, Cotton Mather, Jonathan Edwards, John Wesley — almost all major Protestants held it.
 
 ### The Bottom Line
 
-For 1,800 years, the dominant readings of Revelation were allegorical, amillennial, or historicist. **Nobody taught:**
+For 1,800 years, the dominant readings of Revelation were allegorical, amillennial, or historicist. **Nobody taught, as a sustained doctrine or system:**
 - A secret rapture
 - A seven-year tribulation
 - A dispensational framework dividing history into seven ages
@@ -77,7 +77,7 @@ For 1,800 years, the dominant readings of Revelation were allegorical, amillenni
 - A "gap" in Daniel's prophecy
 - A two-phase second coming
 
-These ideas did not exist until one man invented them.
+These ideas had no sustained doctrine, no system, and no following until one man built them into one.
 
 ---
 
@@ -356,7 +356,7 @@ Inserting a 2,000+ year pause between the 69th and 70th "week" of Daniel require
 ### The Greek Words Tell a Different Story
 
 **Harpazo (1 Thessalonians 4:17):**
-The Greek word translated "caught up" — from which we get "rapture" (via Latin *raptus*). It appears 13 times in the New Testament. It simply means "to seize" or "to snatch." The same word is used for Philip being transported to Azotus (Acts 8:39) and Paul's mystical experience of the third heaven (2 Corinthians 12:2-4). It carries no inherent eschatological meaning — the doctrinal weight comes from Darby's interpretive framework, not from the word itself.
+The Greek word translated "caught up" — from which we get "rapture" (via Latin *raptus*). It appears 14 times in the New Testament. It simply means "to seize" or "to snatch." The same word is used for Philip being transported to Azotus (Acts 8:39) and Paul's mystical experience of the third heaven (2 Corinthians 12:2-4). It carries no inherent eschatological meaning — the doctrinal weight comes from Darby's interpretive framework, not from the word itself.
 
 **Apantesis — N.T. Wright's Devastating Argument:**
 The word translated "to meet" in "to **meet** the Lord in the air" is *apantesis.* In the Greco-Roman world, this was a quasi-technical term for the **formal civic reception of a visiting dignitary.** When a king or emperor approached a city, a delegation of citizens would go **out** to meet the arriving dignitary and then **escort him back into the city** in a triumphal procession.

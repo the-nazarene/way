@@ -61,6 +61,8 @@ From first-century historians:
 - **Philo**: "They do not bring sacrifices of animals"
 - **Porphyry**: "The Essenes abstain from all animal food"
 
+> **Our note (not from the episode):** the Porphyry line is not in *On Abstinence* Book 4 (Taylor), which includes the Essenes but never says they abstained. On air at 1:29:10 it comes with "milk and cheese and vegetables", which no source we have found contains. The only ancient text that says the Essenes abstained from flesh is Jerome, *Against Jovinianus* 2.14, crediting Josephus, who does not say it. See `christianity/Incoming/witnesses-on-flesh-and-sacrifice-selected-texts.md`.
+
 From church fathers:
 - **Jerome**: "Jesus joined the end to the beginning so we are no longer allowed to eat flesh"
 - **Hegesippus** on James: "Holy from his mother's womb. He drank no wine... nor did he eat meat"
@@ -148,7 +150,7 @@ From church fathers:
 | **Origen** | 3rd c. | "The blood of sacrifices was not required by the Most High as the Essenes believed" |
 | **Epistle of Barnabas** | 1st c. | "He [Jesus] abolished the sacrifices" |
 | **Hippolytus** | 3rd c. | Essenes: "No individual property - single fund for all" |
-| **Porphyry** | 3rd c. | "The Essenes abstain from all animal food" |
+| **Porphyry** | 3rd c. | "The Essenes abstain from all animal food" (not in Porphyry's text; see our note under Vegetarianism Evidence) |
 | **Acts of Thomas** | 2nd-3rd c. | Thomas: "Abstaining from flesh, eats only bread with salt, drinks only water" |
 | **Clementine Writings** | 2nd-4th c. | "God did not desire sacrifices, but the heart to be cleansed" |
 | **Gospel of Philip** | Early dating | Nazarene = "keeper/revealer of truth"; condemns animal sacrifice as demonic |

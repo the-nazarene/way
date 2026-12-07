@@ -28,7 +28,7 @@ From the Essene Gospel of Peace, Book 1:
 
 ### Why No Flesh? — The Historical Evidence
 
-This isn't opinion. Every primary source that describes the original movement agrees:
+This isn't opinion. Several primary sources that describe the original movement agree:
 
 | Source | Date | What It Says |
 |--------|------|-------------|
@@ -42,9 +42,9 @@ This isn't opinion. Every primary source that describes the original movement ag
 | **Acts of Thomas** | 3rd c. CE | Thomas "continually fasted and prayed, and abstaining from the eating of flesh... ate only bread with salt." **Not verified in the 2026-10-10 pass**; check against M. R. James (1924) before quoting. |
 
 **Corrected 2026-10-10.** Five rows above quoted their sources inaccurately and have been replaced with the verified wording in `Incoming/witnesses-on-flesh-and-sacrifice-selected-texts.md`: the Josephus "dish of vegetables with salt" (not in *War* 2.8.5; it is Philo's Therapeutae), Philo (paraphrased), Porphyry (the quoted sentence is not in his text), Hegesippus ("meat" for "flesh") and Eusebius (a paraphrase in quotation marks). The Clement row now uses the Wilson translation. The Acts of Thomas date was given as 1st-2nd century; it is generally placed in the 3rd.
-| **Jerome** (Letter 75) | 380 CE | "The Nazarenes also reject animal food." Also: "Jesus joined the end with the beginning so we are no longer allowed to eat animal flesh." |
-| **Epiphanius** (*Panarion*) | 4th c. CE | "The disciples abstain from meat... they say it is unlawful to eat meat for it was not ordained by God." |
-| **Syriac Aramaic Gospel of Luke 24:42** | Early text | "Do not let your hearts be hardened by the drinking of wine or the eating of flesh." (Later Greek manuscripts changed this to "dissipation.") |
+| **Jerome** (*Against Jovinianus* 1.18) | 393 CE | "Jesus joined the end with the beginning so we are no longer allowed to eat animal flesh." |
+| **Epiphanius** (*Panarion*) | 4th c. CE | Of the Ebionites: "Ebion himself and the Ebionites abstain from these things entirely" [animate creatures, meats, food prepared from flesh] (30,15,3, trans. Wescoe); "they abhor the eating of meat" (Anaceph. II 30,3). He says nothing about the diet of the Nazoraeans (Sect 29). |
+| **Syriac Aramaic Gospel of Luke 21:34** | Early text | "Do not let your hearts be hardened by the drinking of wine or the eating of flesh." |
 | **Council of Ancyra** (Canon 14) | 314 CE | Had to force priests to *taste* meat — proving widespread vegetarianism in the early church. |
 
 *Evidence compiled across Episodes 019 and 044, and the repo's biblical-case-for-vegetarian-jesus.md and essene-nazarene-ebionite-lineage research.*
@@ -327,9 +327,6 @@ The diet alone isn't enough. The body needs a signal that it wants to be alive:
 
 This isn't a wellness trend. It's the Golden Rule applied to everything you consume.
 
-> "What God has made alive, let no man kill."
-> — Essene Gospel of Peace, Book 1
-
 **The Three Axioms** (from Episode 019, ~35:00):
 1. **Eat what is alive** — living food produces life; dead food produces death
 2. **Eat what is abundant** — God's table is infinite with plants and fruits
@@ -340,7 +337,7 @@ This isn't a wellness trend. It's the Golden Rule applied to everything you cons
 
 The commitment is spiritual first. Accepting that "do no harm" extends to your plate. The health benefits follow the alignment.
 
-> "Death can only produce death, whereas life can only produce life."
+> "For life comes only from life, and from death comes always death."
 > — Essene Gospel of Peace, Book 1
 
 > "Your body is that which you eat, and your spirit is that which you think."
@@ -361,7 +358,7 @@ The Essene Diet isn't isolated — these principles appear across traditions:
 | **Buddhism** | Eating once daily before noon, mindful chewing, ahimsa (non-harm) — Dhammapada, Vinaya |
 | **Jainism** | Strictest ahimsa — non-harm to all living beings, seasonal eating |
 | **Taoism** | Alignment with natural cycles, simplicity, fasting — Tao Te Ching |
-| **Pythagoras** | Strict vegetarian, saw diet as spiritual discipline — "as long as man continues to be the ruthless destroyer of lower beings, he will never know health or peace" (Ovid, *Metamorphoses* 15) |
+| **Pythagoras** | Strict vegetarian, saw diet as spiritual discipline (see Ovid, *Metamorphoses* 15) |
 | **Genesis** | 1:29 — God's original diet is plant-based. Flesh appears only after the Fall. |
 
 ---
@@ -370,7 +367,7 @@ The Essene Diet isn't isolated — these principles appear across traditions:
 
 The Essene Gospel of Peace was published by Edmond Bordeaux Szekely, who claimed to have found Aramaic manuscripts in the Vatican archives and Slavonic manuscripts in the Habsburg archives. These manuscripts have never been independently verified. Scholarly consensus leans toward 20th-century composition.
 
-**However:** The lifestyle principles in the text — communal simplicity, ritual purity, voluntary poverty, withdrawal from the Temple cult — are consistent with what Josephus, Philo, Pliny, and the Dead Sea Scrolls document about the historical Essenes. **Be careful with the *dietary* half of that sentence (corrected 2026-10-06).** It used to read "the dietary and lifestyle principles ... are fully consistent with what Josephus, Philo, Pliny, and the Dead Sea Scrolls document." On diet specifically: **Pliny says nothing**, **Philo** attests non-*sacrifice*, and **Josephus**'s "dish of vegetables with salt" is probably a conflation with Philo's Therapeutae (*De vita contemplativa* 37). **Porphyry** (3rd c., derivative) is the only ancient writer who asserts Essene abstention from animal food. So: "consistent with" is fair; "documented by four historians" is not. See `../questions/nazarene-sect-sacrifice-and-diet.md`.
+**However:** The lifestyle principles in the text — communal simplicity, ritual purity, voluntary poverty, withdrawal from the Temple cult — are consistent with what Josephus, Philo, Pliny, and the Dead Sea Scrolls document about the historical Essenes. **Be careful with the *dietary* half of that sentence (corrected 2026-10-06).** It used to read "the dietary and lifestyle principles ... are fully consistent with what Josephus, Philo, Pliny, and the Dead Sea Scrolls document." On diet specifically: **Pliny says nothing**, **Philo** attests non-*sacrifice*, and **Josephus**'s "dish of vegetables with salt" is probably a conflation with Philo's Therapeutae (*De vita contemplativa* 37). **Porphyry** (3rd c.) includes the Essenes in a book arguing for abstinence but never says they abstained from animal food; the only ancient text found that says so outright is **Jerome**, *Against Jovinianus* 2.14, crediting Josephus, who does not say it (see `Incoming/witnesses-on-flesh-and-sacrifice-selected-texts.md`). So: "consistent with" is fair; "documented by four historians" is not. See `../questions/nazarene-sect-sacrifice-and-diet.md`.
 
 The teachings also align with cross-tradition wisdom (Ayurveda, Buddhism, Pythagoreanism). Whether the text is ancient or a modern synthesis of authentic traditions, the practices themselves are grounded in verifiable sources.
 
@@ -387,13 +384,13 @@ The teachings also align with cross-tradition wisdom (Ayurveda, Buddhism, Pythag
 - Porphyry, *De Abstinentia*
 - Eusebius, *Demonstratio Evangelica* 3.5; *Ecclesiastical History* 2.23
 - Hegesippus (via Eusebius)
-- Jerome, Letter 75
+- Jerome, *Against Jovinianus* 1.18; 2.14
 - Clement of Alexandria
 - Acts of Thomas
-- Epiphanius, *Panarion* 29.7.5
+- Epiphanius, *Panarion* 30,15,3; Anaceph. II 30,3 (trans. Wescoe)
 - Didache, Chapter 8
 - Gospel of Thomas, Saying 27
 - Council of Ancyra, Canon 14 (314 CE)
-- Syriac Aramaic Gospel of Luke
+- Syriac Aramaic Gospel of Luke 21:34
 - *Nature Metabolism* (2025) — high carb/very low protein study cited in Episode 020
 - The Jesus Way Podcast, Episodes 019, 020, 021, 044 — Aaron Abke & James Benefico
