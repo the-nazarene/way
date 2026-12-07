@@ -3,7 +3,7 @@
 For anyone joining the work on the Desk, the infinite-canvas mode of the Reading Room, and for their AI assistant. Read this first and you can be useful within the hour without asking anyone where things are.
 
 - **What it does, and the open questions for Matt:** [`DESK.md`](DESK.md)
-- **Where the work happens:** branch `desk-prototype` on `the-nazarene/way`, reviewed in [pull request #9](https://github.com/the-nazarene/way/pull/9). `main` is the live site, nazareneway.com, and nothing reaches it without Matt's merge.
+- **Where the work happens:** the Desk was merged to `main` of `the-nazarene/way` on 2026-10-11 ([pull request #9](https://github.com/the-nazarene/way/pull/9)). Work on a branch off `main` and open a pull request. `main` is the live site, nazareneway.com, and nothing reaches it without Matt's merge.
 
 ---
 
@@ -14,7 +14,6 @@ You need Git, Python 3 and a browser. Node is only needed for the tests.
 ```
 git clone https://github.com/the-nazarene/way.git
 cd way
-git checkout desk-prototype
 python site/build.py
 python -m http.server 8000 --directory site/dist
 ```
@@ -36,7 +35,7 @@ Then open:
 
 Paste this into Claude Code (or any assistant) opened in your copy of the repo:
 
-> Read `site/DESK-DEVELOPERS.md` and `site/DESK.md`, then `CLAUDE.md` at the repo root. We're working on the Desk on the `desk-prototype` branch of the-nazarene/way. Check out that branch, run `python site/build.py`, serve `site/dist`, and show me the Desk at `canvas.html#desk=essenes-sacrifice-meat`. Follow the rules in the developer guide: nothing on the desk is generated, `app.js` and `styles.css` stay untouched, build and test before proposing anything, and never push to `main`. Then tell me what you'd suggest improving.
+> Read `site/DESK-DEVELOPERS.md` and `site/DESK.md`, then `CLAUDE.md` at the repo root. We're working on the Desk in the-nazarene/way. It is on `main`; make a branch off it for changes. Run `python site/build.py`, serve `site/dist`, and show me the Desk at `canvas.html#desk=essenes-sacrifice-meat`. Follow the rules in the developer guide: nothing on the desk is generated, `app.js` and `styles.css` stay untouched, build and test before proposing anything, and never push to `main`. Then tell me what you'd suggest improving.
 
 Everything an assistant needs is in this file and the two it links. The rules below aren't style preferences. They're what keeps the site trustworthy.
 
@@ -223,9 +222,9 @@ Two things that bite when writing tests: Chrome doesn't paint background tabs, s
 
 ## Branches and pull requests
 
-- Work on `desk-prototype`, or a branch off it for anything sizeable. Never push to `main`; that's the live site.
+- Work on a branch off `main`. Never push to `main`; that's the live site.
 - Before pushing: `python site/build.py` passes and `npm test` is green.
-- Say what you changed and why in the commit message. Matt reviews in PR #9.
+- Say what you changed and why in the commit message. Matt reviews the pull request.
 - New files in Matt's areas (cards, research files, `questions/`) follow the repo's `CONTRIBUTING.md`.
 
 ---

@@ -82,19 +82,19 @@ Her key insight: *"God loved me. God did not judge me. Judgment is the opposite 
 
 ### The Baptist Preacher
 
-A Baptist preacher who dedicated his life to ministry experienced an NDE in which he pled his case before God, listing his lifetime of service. God's response was devastating: *"Your faith is dead. Your works are in vain. The life that you lived and offered to me as a life of Christian service is an abomination that I rejected in a Pharisee."*
+A Baptist preacher who dedicated his life to ministry experienced an NDE in which he pled his case before God, listing his lifetime of service. God's response, as the account is told, was devastating: his faith was dead, his works were in vain, and the life he had offered as Christian service was rejected.
 
-The reason: *"You didn't do those works for me. You did them for a false god -- SELF."* And: *"Yes, you called me Lord every day. But you never MADE me Lord."*
+The reason: he had not done those works for God but for a false god, self. He had called God Lord every day but had never made him Lord.
 
 The lesson was not that works do not matter -- it was that **motive** matters. Works performed for self-glorification, even religious self-glorification, register as nothing.
 
 ### The Devout Baptist Man
 
-A lifelong Baptist was seized by dark entities during his NDE despite his Christian faith. When he protested -- "I'm a Christian, I'm saved" -- the entities laughed. He was shown a list of sins he had never addressed. Jesus intervened and told him he could enter heaven, but as "the lowest of all saints," because his motives had been consistently self-serving.
+A lifelong Baptist was seized by dark entities during his NDE despite his Christian faith. When he protested that he was a Christian and saved, the entities laughed. He was shown a list of sins he had never addressed. Jesus intervened and told him he could enter heaven, but as the lowest of all saints, because his motives had been consistently self-serving.
 
 ### The Female Pastor
 
-A female pastor and evangelist experienced a hellish NDE. The reason was not doctrinal error or insufficient faith -- it was **unforgiveness**, specifically toward her husband. Upon returning, she delivered a pointed warning: *"The biggest lie in hell is 'once saved, always saved.'"*
+A female pastor and evangelist experienced a hellish NDE. The reason was not doctrinal error or insufficient faith -- it was **unforgiveness**, specifically toward her husband. Upon returning, she delivered a pointed warning: that "once saved, always saved" is the biggest lie in hell.
 
 ### Mellen-Thomas Benedict (Atheist)
 
@@ -136,7 +136,7 @@ The contrast with Paul's soteriological framework is equally consistent:
 | "By grace you have been saved through faith... not a result of works" | Ephesians 2:8-9 | NDE life reviews focus entirely on works -- actions taken, love given, harm done |
 | "The wages of sin is death" | Romans 6:23 | NDE experiencers report unconditional love from the divine presence, not wages or punishment |
 | "There is no one righteous, not even one" | Romans 3:10 | NDE of Mellen-Thomas Benedict: humans are shown as "pure light, pure love, pure perfection" at their core |
-| "Once saved, always saved" (derived from Romans 8:38-39) | Romans 8:38-39 | Devout lifelong Christians report hellish experiences; a female pastor explicitly called this "the biggest lie in hell" |
+| "Once saved, always saved" (derived from Romans 8:38-39) | Romans 8:38-39 | Devout lifelong Christians report hellish experiences; a female pastor explicitly called this the biggest lie in hell |
 | Eternal conscious torment in hell | (Developed from Pauline/Augustinian tradition) | Hell in NDEs is consistently temporary and corrective -- people are rescued when they cry out for help |
 
 The argument is not that Paul's theology is "wrong" in some abstract doctrinal sense. The argument is narrower and more specific: **if Paul's soteriology were an accurate description of how the afterlife actually works, at least some NDE accounts would reflect it.** Some experiencers would report being asked about their beliefs. Some would describe justification by faith. Some would encounter a God concerned with doctrinal correctness.

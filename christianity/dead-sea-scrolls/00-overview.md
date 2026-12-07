@@ -54,9 +54,7 @@ The founding charter of the Yahad. Rules for admission, initiation, communal lif
 
 ### 2. Thanksgiving Hymns (1QHa / Hodayot) -- The Devotional Heart
 
-A collection of poetic hymns, many written in the first person, expressing profound personal devotion, spiritual anguish, and mystical communion with God. Some scholars attribute several hymns to the Teacher of Righteousness himself. The language is extraordinary:
-
-> *"I have reached the inner vision, and through thy spirit in me, I have heard thy wondrous secret. Through thy mystic insight, thou hast caused a spring of knowledge to well up within me, a fountain of power pouring forth living waters, a flood of love and all-embracing wisdom like the splendor of eternal light."*
+A collection of poetic hymns, many written in the first person, expressing profound personal devotion, spiritual anguish, and mystical communion with God. Some scholars attribute several hymns to the Teacher of Righteousness himself.
 
 This is not dry legalism. This is mystical experience -- the author describing direct encounter with God. The Hodayot reveal that the Essene community was not only a rule-following sect but a contemplative tradition with deep interior spiritual life.
 
@@ -134,13 +132,13 @@ This is the centerpiece. Dr. James Tabor (PhD, University of Chicago; Professor 
 
 Beyond Tabor's 12 points, several additional connections reinforce the link:
 
-**"Spirit of Truth."** The Community Rule describes the cosmic struggle between the "Spirit of Truth" and the "Spirit of Falsehood" (1QS 3:18-19). The phrase "Spirit of Truth" appears outside the Dead Sea Scrolls in only one other ancient text tradition -- the Gospel of John: "When the Spirit of Truth comes, he will guide you into all truth" (John 14:17; 16:13). This is not a generic phrase. It is Essene vocabulary appearing verbatim in the mouth of Jesus.
+**"Spirit of Truth."** The Community Rule describes the cosmic struggle between the "Spirit of Truth" and the "Spirit of Falsehood" (1QS 3:18-19). The phrase "Spirit of Truth" also appears in the Gospel of John: "When the Spirit of Truth comes, he will guide you into all truth" (John 14:17; 16:13). It is not exclusive to the scrolls and John: it is also in 1 John 4:6 and in the Testaments of the Twelve Patriarchs (T. Judah 20). The claim is the density and cluster of shared vocabulary, not exclusivity. In John, the Essene phrase is in the mouth of Jesus.
 
 **Sacred meals of bread and wine.** The Community Rule describes a communal meal where bread and wine are blessed by a priest (1QS 6:4-5). The Messianic Rule (1QSa 2:17-21) describes the Messiah presiding over this meal in the end times. The Last Supper is not an invention -- it is an Essene ritual meal given messianic interpretation.
 
 **John the Baptist as Essene connection.** John operates in the wilderness near the Jordan, close to Qumran. He practices water immersion for repentance. He quotes Isaiah 40:3 -- the Essene mission statement. He wears ascetic clothing. He has disciples. Luke 1:80 says he "was in the wilderness until the day of his manifestation to Israel." Some scholars propose he was raised in or near the Qumran community.
 
-**James the Just.** Jesus's brother and successor ([Gospel of Thomas](../../gnosticism/gospel-of-thomas/00-overview.md), Saying 12: "Go to James the Just, for whose sake heaven and earth came into being"). Hegesippus records that James was a vegetarian from birth, wore only linen (no wool), was found frequently on his knees praying in the Temple, and was called "the Righteous One." His vegetarianism, his Torah-observance, his priestly asceticism, and his opposition to Paul's teaching all align with the Essene profile.
+**James the Just.** Jesus's brother and successor ([Gospel of Thomas](../../gnosticism/gospel-of-thomas/00-overview.md), Saying 12: "you are to go to James the righteous, for whose sake heaven and earth came into being," trans. Lambdin). Hegesippus records that James was a vegetarian from birth, wore only linen (no wool), was found frequently on his knees praying in the Temple, and was called "the Righteous One." His vegetarianism, his Torah-observance, his priestly asceticism, and his opposition to Paul's teaching all align with the Essene profile.
 
 **Geographic proximity.** Qumran sits near where John baptized in the Jordan valley. Jesus's temptation in the wilderness and his early ministry overlap with Essene territory. The first followers of Jesus came from John's movement -- which was already operating in Essene space.
 
@@ -215,13 +213,13 @@ Josephus himself compared the Essenes to the Pythagoreans. The structural parall
 | Daily purification rituals | Daily ritual immersion (mikveh) |
 | Belief in the soul's immortality | Belief in the soul's immortality |
 
-Scholar Joan Taylor's *Pythagoreans and Essenes: Structural Parallels* documents these connections. The implication is a possible transmission chain: **Pythagoras --> Essenes --> Early Christianity --> Christian Monasticism.**
+Scholar Justin Taylor's *Pythagoreans and Essenes: Structural Parallels* documents these connections. The implication is a possible transmission chain: **Pythagoras --> Essenes --> Early Christianity --> Christian Monasticism.**
 
 See `../../luminaries/pythagoras/pythagoras-connections-to-traditions.md` (The Essene Connection section).
 
 ### Kabbalistic Mysticism
 
-The Hodayot's language of mystical communion -- "the inner vision," "a spring of knowledge," "living waters," "all-embracing wisdom like the splendor of eternal light" -- anticipates the later Kabbalistic concept of devekut (cleaving to God). The Qumran community may represent an early Jewish mystical tradition that fed into both Christianity and the Kabbalistic lineage. The merkavah (divine chariot) mysticism that later became central to Kabbalah has roots in the same Second Temple Jewish milieu that produced the Dead Sea Scrolls.
+The Hodayot's language of mystical communion anticipates the later Kabbalistic concept of devekut (cleaving to God). The Qumran community may represent an early Jewish mystical tradition that fed into both Christianity and the Kabbalistic lineage. The merkavah (divine chariot) mysticism that later became central to Kabbalah has roots in the same Second Temple Jewish milieu that produced the Dead Sea Scrolls.
 
 See `../../kabbalah/00-overview.md`.
 

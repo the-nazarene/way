@@ -17,7 +17,7 @@ The major sections:
 | **Wisdom Literature** | Psalms, Proverbs, Ecclesiastes, Job, Song of Solomon | Poetry, philosophy, practical wisdom. The most internally diverse section — ranges from sublime mysticism to bitter despair. |
 | **Prophetic Books** | Isaiah, Jeremiah, Ezekiel, Hosea, Amos, Micah, etc. | The prophets — God's critics of institutional religion. This is the section Jesus quoted most and aligned with most directly. |
 
-These texts were not written as a unified whole. They were composed by different people, in different centuries, with different — and often contradictory — understandings of God, morality, and worship. The priestly editors who assembled the final version had their own institutional interests. Jeremiah said so explicitly: "The lying pen of the scribes has made it into a lie" (Jeremiah 8:8).
+These texts were not written as a unified whole. They were composed by different people, in different centuries, with different — and often contradictory — understandings of God, morality, and worship. The priestly editors who assembled the final version had their own institutional interests. Jeremiah said so explicitly: "The lying pen of the scribes has made it into a lie" (Jeremiah 8:8, ESV wording; the KJV reads "the pen of the scribes is in vain").
 
 Understanding this is not an attack on the Bible. It's the key to reading it honestly.
 
@@ -247,7 +247,7 @@ The Nag Hammadi texts (discovered in Egypt in 1945) preserve multiple Gnostic pe
 
 ### The Nazarenes and Ebionites
 
-Jesus's own family and earliest followers took a different approach. They kept the ethical and prophetic parts of the Old Testament and rejected the sacrificial legislation, believing it had been added by corrupt scribes. Epiphanius records that the Nazarenes "believe Moses received some legislation, but not this legislation" — they accepted ethical commandments but denied that God ever commanded animal sacrifice. James the Just, Jesus's brother and leader of the Jerusalem church, was a vegetarian who never participated in Temple sacrifice (Eusebius, *Church History* 2.23, citing Hegesippus).
+Jesus's own family and earliest followers took a different approach. They kept the ethical and prophetic parts of the Old Testament and rejected the sacrificial legislation, believing it had been added by corrupt scribes. Epiphanius records of the Nasaraeans, a pre-Christian Transjordan sect he keeps distinct from the Nazarenes (*Panarion* 18; 29,6,1), that the sect "confessed Moses and believed he had been given a code of law, yet not this code, it says, but a different one" (18,1,3, trans. Wescoe), and that they would not offer sacrifice (18,1,4). James the Just, Jesus's brother and leader of the Jerusalem church, was a vegetarian (Eusebius, *Church History* 2.23, citing Hegesippus). The same passage has him permitted to enter the holy place and praying in the Temple, so the claim that he never took part in Temple sacrifice is an inference, not something Hegesippus says.
 
 This position didn't require two Gods. It just required recognizing that the Old Testament was edited by humans with agendas — which is exactly what Jeremiah said.
 
@@ -318,8 +318,8 @@ That's not a direct quote. But it's what every recorded word of Jesus points tow
 - [Does Paul Pass the Biblical Test for a False Prophet?](paul-false-prophet-deuteronomy-18-test.md) — How Paul's theology diverges from Jesus's teaching
 - [Blood Atonement: Logical Incoherence](blood-atonement-logical-incoherence.md) — Why "Jesus died for your sins" doesn't hold up
 - [What Jesus Actually Said](what-jesus-actually-said.md) — The one-pager distilling Jesus's core teaching
-- [James the Just: Key to Understanding Jesus](james-the-just-key-to-understanding-jesus.md) — Jesus's brother who rejected the sacrificial system
+- [James the Just: Key to Understanding Jesus](james-the-just-key-to-understanding-jesus.md) — Jesus's brother, the vegetarian leader of the Jerusalem church
 
 ---
 
-*Sources: Hebrew Bible (NRSV, ESV); Greek New Testament (NA28); Gospel of Thomas (Lambdin translation); Epiphanius, Panarion 30 (Williams translation, Brill, 1987); Eusebius, Church History 2.23 (Loeb Classical Library); Hegesippus, as quoted by Eusebius; Marcion of Sinope, reconstructed from Tertullian's Adversus Marcionem and Epiphanius's Panarion; Julius Wellhausen, Prolegomena to the History of Israel (Edinburgh, 1885); Bart Ehrman, Lost Christianities: The Battles for Scripture and the Faiths We Never Knew (Oxford, 2003); Elaine Pagels, The Gnostic Gospels (Random House, 1979); James D. Tabor, Paul and Jesus: How the Apostle Transformed Christianity (Simon & Schuster, 2012); Idan Dershowitz, The Dismembered Bible (Mohr Siebeck, 2021)*
+*Sources: Hebrew Bible (NRSV, ESV); Greek New Testament (NA28); Gospel of Thomas (Lambdin translation); Epiphanius, Panarion 18 (trans. Craig Wescoe, from Holl; `Incoming/epiphanius-panarion-book-1-full-text.md`); Eusebius, Church History 2.23 (Loeb Classical Library); Hegesippus, as quoted by Eusebius; Marcion of Sinope, reconstructed from Tertullian's Adversus Marcionem and Epiphanius's Panarion; Julius Wellhausen, Prolegomena to the History of Israel (Edinburgh, 1885); Bart Ehrman, Lost Christianities: The Battles for Scripture and the Faiths We Never Knew (Oxford, 2003); Elaine Pagels, The Gnostic Gospels (Random House, 1979); James D. Tabor, Paul and Jesus: How the Apostle Transformed Christianity (Simon & Schuster, 2012); Idan Dershowitz, The Dismembered Bible (Mohr Siebeck, 2021)*

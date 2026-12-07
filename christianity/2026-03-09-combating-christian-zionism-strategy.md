@@ -66,7 +66,7 @@ Plant seeds with facts they can verify themselves. Don't argue theology — pres
 
 1. **"The rapture is 200 years old."** — "Name one person in the first 1,800 years of Christianity who believed in a secret rapture. You can't. It was invented by John Nelson Darby in the 1830s." This is irrefutable. It's just a date.
 
-2. **Scofield's biography.** — "Did you know the man who wrote the footnotes in the Scofield Bible — the ones that say Genesis 12:3 means 'support modern Israel' — was convicted of forgery, abandoned his wife and kids, served jail time, and never went to seminary? And he gave himself a fake doctorate?" Let them look it up.
+2. **Scofield's biography.** — "Did you know the man who wrote the footnotes in the Scofield Bible — the ones that say Genesis 12:3 means 'support modern Israel' — was indicted for forgery, abandoned his wife and kids, served jail time, and never went to seminary? And he gave himself a fake doctorate?" Let them look it up.
 
 3. **Genesis 12:3 — what it actually says.** — "Did you know the name 'Israel' doesn't appear in Genesis 12:3? God is speaking to Abraham personally. Jacob — who gets renamed Israel — hasn't been born yet. Scofield took a personal covenant with one man and applied it to a modern political state 4,000 years later. That's a footnote, not Scripture."
 
@@ -76,7 +76,7 @@ Plant seeds with facts they can verify themselves. Don't argue theology — pres
 
 6. **The Blackstone Memorial (1891).** — "Did you know J.P. Morgan, Rockefeller, and a future president signed a petition for a Jewish state in Palestine five years before Herzl — the founder of Zionism — even had the idea? The theological groundwork for Israel was laid by dispensationalists funded by industrial capital."
 
-7. **Modern Israel ≠ biblical Israel.** — Biblical Israel was a Roman-occupied province under Herod (a puppet king who wasn't even Jewish — he was Idumean). Modern Israel is a secular state founded by European political activists in 1948. The conflation exists because Scofield's footnotes told people to read it that way.
+7. **Modern Israel ≠ biblical Israel.** — Biblical Israel was a Roman-occupied province under Herod (a puppet king who was Idumean by descent, though Jewish by religion and practice). Modern Israel is a secular state founded by European political activists in 1948. The conflation exists because Scofield's footnotes told people to read it that way.
 
 **The approach:** Plant one fact and walk away. "Have you ever looked into who wrote the footnotes in the Scofield Bible?" Don't wait for a debate. The question does the work over time.
 

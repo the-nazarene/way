@@ -1,6 +1,6 @@
 # Does an Ancient Deuteronomy Without Animal Sacrifice Exist?
 
-An ancient copy of Deuteronomy discovered in the 1800s contains the Ten Commandments, blessings, and curses — but completely omits the fourteen chapters of animal sacrifice and ritual purity laws found in the standard biblical text. Known as the Shapira Scroll (or Moses Scroll), this document was dismissed as a forgery by Victorian-era scholars and its discoverer died in disgrace. Sixty-five years later, the Dead Sea Scrolls vindicated every physical characteristic the critics had called impossible.
+An ancient copy of Deuteronomy discovered in the 1800s contains the Ten Commandments, blessings, and curses — but completely omits the fifteen chapters of animal sacrifice and ritual purity laws found in the standard biblical text. Known as the Shapira Scroll (or Moses Scroll), this document was dismissed as a forgery by Victorian-era scholars and its discoverer died in disgrace. Sixty-five years later, the Dead Sea Scrolls vindicated every physical characteristic the critics had called impossible.
 
 If this text is authentic — and a growing body of scholarship argues it is — it means the oldest known version of Deuteronomy contained no instructions for animal sacrifice whatsoever. That changes everything about how we understand Moses, the prophets, Jesus, and the origins of temple worship.
 
@@ -56,7 +56,7 @@ The Moses Scroll contains a version of Deuteronomy that flows from the opening c
 - The Shema: "Hear O Israel, the Lord your God is one" (Deuteronomy 6:4)
 - The Ten Commandments in expanded form
 - Internal commandments addressing the heart and mind (not just external behavior)
-- Both blessings AND curses (standard Deuteronomy contains only curses in that section)
+- Both blessings AND curses (in standard Deuteronomy the list in 27:15-26 has only curses; its blessings come separately, in 28:1-14)
 - The prophecy that God "will raise up a prophet like me [Moses]" (Deuteronomy 18:15)
 - Uses "Elohim" throughout the main body, with YHWH only in opening and closing lines
 - Found in two nearly identical copies (42 columns total)
@@ -68,7 +68,7 @@ The Moses Scroll contains a version of Deuteronomy that flows from the opening c
 - The 600+ ritual purity laws
 - The "cult laws" governing temple worship
 
-This is not a matter of a few verses being absent. Fourteen full chapters — the bulk of what scholars call the Deuteronomic law code — simply do not exist in this text. The scroll flows smoothly without them, suggesting they were added later rather than removed.
+This is not a matter of a few verses being absent. Fifteen full chapters — the bulk of what scholars call the Deuteronomic law code — simply do not exist in this text. The scroll flows smoothly without them, suggesting they were added later rather than removed.
 
 ### The Expanded Commandments
 
@@ -98,7 +98,7 @@ Several details stand out:
 
 ### The 2 Maccabees Link
 
-The apocryphal book of 2 Maccabees records that the prophet Jeremiah hid the Ark of the Covenant and "the Law" in a cave near Moab — the same geographical region where the Shapira fragments were found. If the Moses Scroll is the text Josiah discovered and Jeremiah later hid, the geographical connection is exact.
+The apocryphal book of 2 Maccabees records that the prophet Jeremiah hid "the tabernacle, and the ark, and the altar of incense" in a cave on the mountain Moses climbed (2 Maccabees 2:4-5, Brenton), which is Nebo, in Moab — the same geographical region where the Shapira fragments were found. The Law is not among the hidden items; in the same passage Jeremiah gives the law to the exiles (2:2). If the Moses Scroll is the text Josiah discovered and Jeremiah later hid, the geographical connection is exact.
 
 ---
 
@@ -108,7 +108,7 @@ The case for authenticity has strengthened considerably in the 21st century:
 
 | Scholar | Institution | Position |
 |---|---|---|
-| Dr. Idan Dershowitz | Harvard University | Located Shapira's original transcription notes in a Berlin library; published academic analysis supporting authenticity. His research demonstrated the scroll could not be a 19th-century forgery based on textual features unknown to scholars in Shapira's era. |
+| Dr. Idan Dershowitz | University of Potsdam | Located Shapira's original transcription notes in a Berlin library; published academic analysis supporting authenticity. His research demonstrated the scroll could not be a 19th-century forgery based on textual features unknown to scholars in Shapira's era. |
 | Dr. James Tabor | University of North Carolina, Charlotte | Stated he is "99% confident" the Moses Scroll is legitimate. New Testament scholar who has extensively researched the scroll's implications. |
 | Ross K. Nichols | Hebrew scholar; author of *The Moses Scroll* | Spent years researching the Shapira manuscript after being introduced to it by Tabor in December 2019. Published comprehensive analysis of the scroll's contents, characteristics, and historical context. |
 | Herman Guthe & Edward Meyer | German scholars (1883) | Published a 95-page academic study of the scroll in August 1883, prior to the British rejection. Their work represents the most thorough contemporary examination. |
@@ -135,12 +135,12 @@ The Moses Scroll does not exist in isolation. It aligns with a consistent prophe
 | Prophet | Citation | Statement |
 |---|---|---|
 | Jeremiah | 7:22 | "I did not speak to your fathers or command them the day I brought them out of Egypt concerning burnt offerings and sacrifices" |
-| Jeremiah | 8:8 | "The lying pen of the scribes has falsified the Torah" |
+| Jeremiah | 8:8 | "Lo, certainly in vain made he it; the pen of the scribes is in vain" (KJV; modern translations read "the lying pen of the scribes") |
 | Isaiah | 1:11-17 | "What are your many sacrifices to me? ... I have had enough of burnt offerings ... When you spread out your hands, I will hide my eyes from you ... your hands are covered with blood" |
 | Isaiah | 66:3 | "He who slaughters an ox is like him who kills a man" |
 | Hosea | 6:6 | "I desire mercy, not sacrifice" — the Hebrew word *lo* can carry the force of "never" |
 | Amos | 5:21-25 | "I hate, I reject your festivals ... Take away from me the noise of your songs ... Did you bring me sacrifices and offerings forty years in the wilderness?" |
-| Isaiah | 56:7 | "My house shall be called a house of prayer for all nations" — scholars note the sacrifice clause appears grammatically inserted |
+| Isaiah | 56:7 | "My house shall be called a house of prayer for all nations" (the verse's first half accepts sacrifices on the altar; see `prophetic-tradition-against-sacrifice.md`, The Temple Action) |
 
 This is not one or two isolated passages. Every major prophet of Israel condemned animal sacrifice — some stating explicitly that God never commanded it. The Moses Scroll provides the textual basis for their position: an older Deuteronomy that contains no such commands.
 
@@ -152,7 +152,7 @@ Jesus's teachings and actions align precisely with the Moses Scroll and the prop
 
 **Direct quotation of the anti-sacrifice prophets:**
 - "Go and learn what this means: I desire mercy, not sacrifice" (Matthew 9:13, quoting Hosea 6:6)
-- During the temple cleansing, he combined Isaiah 56:7 ("house of prayer for all nations") with Jeremiah 7:11 ("den of thieves") — both anti-sacrifice texts.
+- During the temple cleansing, he combined Isaiah 56:7 ("house of prayer for all nations") with Jeremiah 7:11 ("den of thieves") — the second of which is the anti-sacrifice text.
 
 **The temple action, as the texts actually report it:**
 Mark has Jesus enter the temple and look around the evening before, then return the next day (Mark 11:11-15). What the gospels say he then did: he drove out those buying and selling, overturned the tables of the money changers and the seats of the dove sellers (Mark 11:15), and "would not permit anyone to carry anything through the temple" (Mark 11:16). John's independent account names the animals: "he drove all of them out of the temple, both the sheep and the oxen" (John 2:15). The dove sellers matter — doves were the offering of the poor (Leviticus 5:7, 12:8). This was not a protest about dishonest exchange rates; it was an interruption of the sacrificial supply chain, staged during Passover week, when the volume of slaughter was at its annual peak. Mark 11:18 states the consequence explicitly: "When the chief priests and the scribes heard it, they began looking for a way to kill him."
@@ -180,11 +180,11 @@ If the Moses Scroll's expanded commandments are original — "do not hate your b
 A geographical and ideological pattern connects multiple anti-sacrifice groups to the same region where the scroll was found:
 
 - **The Essenes** — Based near Qumran by the Dead Sea. Withdrew from the temple cult; Philo attests directly that they do not sacrifice animals. Josephus described them as "Pythagorean" in character. **Corrected 2026-10-06:** this line previously read ~~"Documented as vegetarian by Josephus, Philo, and Pliny the Elder"~~ — **Pliny says nothing about Essene diet**, and Philo attests non-*sacrifice*, which is a different claim. The only witness who actually asserts abstention from animal food is **Porphyry** (*De abstinentia*), third-century and largely paraphrasing Josephus. The vegetarian claim rests on one late source; the anti-sacrifice claim is solid. Don't say "four independent historians." See `../questions/nazarene-sect-sacrifice-and-diet.md`.
-- **The Nazarenes** — Documented by the church father Epiphanius as living in Trans-Jordan (east of the Jordan River). They "believe Moses received some legislation, but not this legislation ... they would not offer sacrifice or eat meat because they believed it was unlawful" (Epiphanius, *Panarion*).
+- **The Nasaraeans** (Epiphanius's pre-Christian Transjordan sect, *Panarion* 18; not the Christian Nazoraeans of *Panarion* 29) — Documented by the church father Epiphanius as living in Trans-Jordan (east of the Jordan River). The sect "confessed Moses and believed he had been given a code of law, yet not this code, it says, but a different one," and "they would not offer sacrifice or partake of anything that has life; among them it was unlawful to eat meat or to offer sacrifice" (Epiphanius, *Panarion* 18,1,3-4a, trans. Wescoe).
 - **The Ebionites** — Hebrew *ebionym* means "the poor ones" (cf. "Blessed are the poor"). Followers of James the Just, Jesus's brother. Rejected Paul, rejected animal sacrifice, practiced vegetarianism. Hegesippus recorded that James himself was "vegetarian from birth."
 - **Joshua 22** — The tribes of Reuben, Gad, and half-Manasseh built an altar in Trans-Jordan explicitly "not for sacrifice."
 - **John the Baptist** — Performed baptism (water, not blood) for the remission of sins in the Jordan River, within this same region.
-- **Jewish Christians before 70 CE** — Hegesippus, as quoted by Eusebius, records that Jewish Christians fled to Pella and Berea in Trans-Jordan before Jerusalem's destruction.
+- **Jewish Christians before 70 CE** — Eusebius records that the people of the Jerusalem church left the city before the war "to dwell in a certain town of Perea called Pella" (*Church History* 3.5.3).
 
 The Moses Scroll was found in a Trans-Jordan cave. The same region where, across centuries, groups who rejected sacrifice consistently gathered.
 
@@ -192,7 +192,7 @@ The Moses Scroll was found in a Trans-Jordan cave. The same region where, across
 
 The early church father Eusebius wrote in *Proof of the Gospel*: "He [Jesus] left no command that God should be honored with sacrifices of bulls or the slaughter of unreasoning animals ... he did not enjoin sacrifices or require them, nor did he command the observance of bodily circumcision."
 
-Epiphanius, writing against heresies in the 4th century, inadvertently preserved the Nazarene position: they practiced Judaism in every respect except sacrifice, believing the sacrificial laws were not part of Moses's original teaching.
+Epiphanius, writing against heresies in the 4th century, inadvertently preserved the Nasaraean position (*Panarion* 18): they practiced Judaism in every respect except sacrifice, believing the sacrificial laws were not part of Moses's original teaching.
 
 ---
 
@@ -200,7 +200,7 @@ Epiphanius, writing against heresies in the 4th century, inadvertently preserved
 
 The Moses Scroll raises a question that cuts to the foundation of biblical interpretation: What if the oldest version of the law contained no animal sacrifice?
 
-If the scroll is authentic — and the Dead Sea Scroll evidence, Dershowitz's textual analysis, and the prophetic tradition all point in that direction — then the sacrificial system was not original to the Mosaic covenant. It was added later by what Jeremiah called "the lying pen of the scribes" (Jeremiah 8:8). The prophets who condemned sacrifice were not rebels against the law. They were defenders of it.
+If the scroll is authentic — and the Dead Sea Scroll evidence, Dershowitz's textual analysis, and the prophetic tradition all point in that direction — then the sacrificial system was not original to the Mosaic covenant. It was added later by what Jeremiah called "the lying pen of the scribes" (Jeremiah 8:8, as modern translations render it; the KJV reads "the pen of the scribes is in vain"). The prophets who condemned sacrifice were not rebels against the law. They were defenders of it.
 
 And Jesus, far from introducing a new ethic, was restoring the original one.
 
@@ -211,9 +211,10 @@ And Jesus, far from introducing a new ethic, was restoring the original one.
 ### Primary Texts
 - Deuteronomy (standard Masoretic text) — chapters 6, 12-26, 18:15, 31:9, 31:24-26, 34
 - 2 Kings 22-23 (Josiah's discovery)
-- 2 Maccabees (Jeremiah hiding the Law near Moab)
+- 2 Maccabees 2:4-8 (Jeremiah hiding the tabernacle, ark and incense altar on the mountain Moses climbed)
 - Jeremiah 7:21-22, 8:8, 26
-- Isaiah 1:11-17, 56:7, 66:3
+- Isaiah 1:11-17, 66:3
+- Isaiah 56:7 (quoted in the temple action; not an anti-sacrifice text)
 - Hosea 6:6
 - Amos 5:21-25
 - Ezekiel 20:25
@@ -231,7 +232,7 @@ And Jesus, far from introducing a new ethic, was restoring the original one.
 
 ### Modern Scholarship
 - Ross K. Nichols, *The Moses Scroll* (book-length analysis of the Shapira manuscript)
-- Dr. Idan Dershowitz, Harvard University — scholarly analysis of Shapira's transcription notes and the scroll's textual features
+- Dr. Idan Dershowitz, University of Potsdam — scholarly analysis of Shapira's transcription notes and the scroll's textual features
 - Dr. James Tabor, University of North Carolina, Charlotte — assessment of scroll authenticity
 - Herman Guthe and Edward Meyer, 95-page academic study of the scroll (1883)
 - Emanuel Tov — documentation of Paleo-Hebrew Dead Sea Scroll manuscripts

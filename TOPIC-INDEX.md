@@ -1,6 +1,6 @@
 # TOPIC-INDEX — Claim → Source Lookup
 
-This is the routing table for the repo: a question comes in, you find the row, you open one file at the named section. For a live conversation, start with the fourteen cards in `questions/` — they carry the quotes, the questions people raise, and the responses already assembled. Come here when the question goes past the cards, when someone wants the fuller argument, or when you need to verify a quote against a primary text.
+This is the routing table for the repo: a question comes in, you find the row, you open one file at the named section. For a live conversation, start with the cards in `questions/` — they carry the quotes, the questions people raise, and the responses already assembled. Come here when the question goes past the cards, when someone wants the fuller argument, or when you need to verify a quote against a primary text.
 
 **Four cards are not topic cards and aren't indexed by claim below** — they answer challenges to method rather than to evidence, and they're the ones that keep a conversation from being lost on credibility: `questions/method-and-criteria.md` (what's your criterion? / the Marcion charge), `questions/how-we-read-john.md` (John cuts both ways, and every belief-condition verse lives there), `questions/the-gospel-of-thomas.md` (its date, and Thomas 114), `questions/what-we-actually-offer.md` (the pastoral question — "I've failed the standard, what do you give me?").
 
@@ -17,8 +17,8 @@ One page holds all three with the red text attached: `jesus-site-reference/sourc
 | Question | Jesus's words | Also at |
 |---|---|---|
 | Where is God? | "The kingdom of God is within you." — Luke 17:21 | `jesus-site-reference/source/docs/what-jesus-taught.md` → `## The Kingdom Is Within You — Now` |
-| Where is the kingdom? | "The Father's kingdom is spread out upon the earth, and people don't see it." — Thomas 113 | `jesus-site-reference/source/docs/the-evidence.md` → `## The Gospel of Thomas` |
-| How are you saved? | "If you want to enter eternal life, keep the commandments." — Matt 19:17 | `jesus-site-reference/source/docs/what-jesus-taught.md` → `## Keep the Commandments` |
+| Where is the kingdom? | "the kingdom of the father is spread out upon the earth, and men do not see it." — Thomas 113 (Lambdin) | `jesus-site-reference/source/docs/the-evidence.md` → `## The Gospel of Thomas` |
+| How are you saved? | "If you want to enter life, keep the commandments." — Matt 19:17 | `jesus-site-reference/source/docs/what-jesus-taught.md` → `## Keep the Commandments` |
 
 Mirror of the same page inside the research tree: `christianity/what-jesus-actually-said.md`. Print version: `christianity/what-jesus-actually-said-print.md`.
 
@@ -234,6 +234,6 @@ Translation-variant warnings live in `questions/CITATION-NOTES.md` → `## Trans
 
 ## Background / Not Quotable
 
-- `podcast-archive/` — raw auto-caption transcripts: `the-jesus-way/` (65 eps), `dr-tabor/` (77 videos), `kameron-waters/` (7 videos). Useful for finding *where* a topic was discussed. Never quote publicly — the captions are machine-generated and unverified.
+- `podcast-archive/` — raw auto-caption transcripts: `the-jesus-way/`, `dr-tabor/` (77 videos), `kameron-waters/` and more (see `podcast-archive/README.md` for the full list and counts). Useful for finding *where* a topic was discussed. Never quote publicly — the captions are machine-generated and unverified.
 - `extended-library/essene-gospel-of-peace.md` — Szekely's text with a provenance warning. Scholarly consensus disputes it as an ancient source. Cliff notes at `christianity/essene-gospel-of-peace-cliff-notes.md`. Usable as devotional material, never as evidence for what Jesus taught.
 - Repo orientation: `README.md`, `00-OVERVIEW.md`, `PROVENANCE.md`, `christianity/00-overview.md`, `gnosticism/00-overview.md`.

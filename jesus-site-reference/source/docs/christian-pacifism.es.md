@@ -1,6 +1,6 @@
 # 300 Años de Pacifismo Cristiano
 
-Durante aproximadamente 300 años — desde el ministerio de Jesús hasta principios del siglo IV — la posición cristiana dominante era que los seguidores de Jesús no podían participar en la guerra ni matar a otros seres humanos. Esta no era una opinión marginal. Era la posición mayoritaria, atestiguada por los propios teólogos de la iglesia. Cada padre de la iglesia preconstantiniano importante que abordó la cuestión tomó la misma posición.
+Durante aproximadamente 300 años — desde el ministerio de Jesús hasta principios del siglo IV — la posición cristiana dominante era que los seguidores de Jesús no podían participar en la guerra ni matar a otros seres humanos. Esta no era una opinión marginal. Era la posición mayoritaria, atestiguada por los propios teólogos de la iglesia. Entre los padres de la iglesia preconstantinianos que abordaron la cuestión, fue el consenso.
 
 Entonces Constantino lo cambió todo.
 
@@ -22,7 +22,7 @@ La Didaché — el manual de instrucción cristiana más antiguo que se conserva
 
 ## Lo que dijeron los Padres de la Iglesia
 
-Cada teólogo preconstantiniano importante que abordó la cuestión tomó la misma posición. La consistencia es notable:
+Los teólogos preconstantinianos que abordaron la cuestión mantuvieron un consenso de 300 años. La consistencia es notable:
 
 ### Tertuliano (c. 155–220 d.C.)
 
@@ -67,7 +67,7 @@ En el 312 d.C., Constantino supuestamente vio una visión de la cruz antes de la
 | Período | Posición cristiana sobre la guerra |
 |--------|--------------------------|
 | 30–100 d.C. | Jesús enseña la no violencia; la Didaché ordena amar al enemigo |
-| 100–250 d.C. | Los padres de la iglesia rechazan unánimemente el servicio militar y el matar |
+| 100–250 d.C. | El consenso de los padres de la iglesia rechaza el servicio militar y el matar |
 | 312 d.C. | Constantino conquista bajo la cruz |
 | 380 d.C. | El cristianismo se convierte en religión del estado (Teodosio I) |
 | 416 d.C. | **Solo cristianos** pueden servir en el ejército romano (Teodosio II) |

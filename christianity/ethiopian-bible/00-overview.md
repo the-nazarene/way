@@ -17,7 +17,7 @@ Full English translations of the uniquely Ethiopian and early Christian texts th
 | `unique-ethiopian-texts.md` | 652 KB | **1 Enoch** (108 ch), **Jubilees** (50 ch), **1 Meqabyan** (36 ch), **2 Meqabyan** (21 ch), + Curtin alternate translation of 1 Meqabyan | R.H. Charles (1913/1917), Wikisource Ge'ez volunteers, D.P. Curtin (2018) |
 | `shepherd-of-hermas.md` | 206 KB | **Shepherd of Hermas** — 5 Visions, 12 Commandments, 10 Similitudes | Roberts-Donaldson, Ante-Nicene Fathers Vol. 2 (1885) |
 | `epistula-apostolorum.md` | 58 KB | **Epistula Apostolorum** (Book of the Covenant Pt. 2) — post-resurrection dialogues | M.R. James (1924) |
-| `didascalia-raw.md` | 355 KB | **Ethiopic Didascalia** — early church order, 40 chapters (OCR from 1920 scan) | J.M. Harden (1920) |
+| `didascalia-raw.md` | 355 KB | **Ethiopic Didascalia** — early church order, 43 chapters (OCR from 1920 scan) | J.M. Harden (1920) |
 | `2026-02-22-unique-ethiopian-texts-english-translations.md` | 22 KB | Research guide — where to find every uniquely Ethiopian text in English, with links | — |
 
 ### Primary Texts
@@ -28,7 +28,7 @@ Full English translations of the uniquely Ethiopian and early Christian texts th
 - **2 Meqabyan** — 21 chapters. Continuation of the Meqabyan narrative.
 - **Shepherd of Hermas** — Complete (all 3 books). Considered scripture by Irenaeus, Clement, Origen. In the Codex Sinaiticus.
 - **Epistula Apostolorum** — Complete. Post-resurrection teachings of Jesus to the apostles. Preserved most fully in Ethiopic.
-- **Didascalia** — 40 chapters. Early church order describing how the first Christians organized and practiced. (OCR quality — some artifacts from 1920 scan.)
+- **Didascalia** — 43 chapters. Early church order describing how the first Christians organized and practiced. (OCR quality — some artifacts from 1920 scan.)
 
 ### What's Still Missing (No Free English Translation Available)
 
@@ -42,7 +42,7 @@ Full English translations of the uniquely Ethiopian and early Christian texts th
 ## Why the Ge'ez Tradition Is Trusted
 
 ### 1. Oldest Illustrated Christian Manuscripts
-The **Garima Gospels** at Abba Garima Monastery (Tigray, Ethiopia) have been carbon-dated to **330–650 CE** — the earliest surviving complete Gospel books in the world. They predate most European biblical manuscripts by centuries.
+The **Garima Gospels** at Abba Garima Monastery (Tigray, Ethiopia) have been carbon-dated to **330–650 CE** — among the earliest surviving illustrated Gospel books in the world. They predate most European biblical manuscripts by centuries.
 
 ### 2. Unbroken Chain of Transmission
 Ethiopia was never colonized in a way that disrupted its religious institutions. The Tewahedo Church has maintained **continuous custody** of its texts since the 4th century:
@@ -68,10 +68,10 @@ The Ethiopian canon includes texts excluded from Western Bibles but quoted or re
 | **Josippon** | Ethiopian recension of Jewish history. | No English translation |
 
 ### 4. Ge'ez as a Semitic Source Language
-Unlike the Greek Septuagint or Latin Vulgate, the Ge'ez Old Testament was translated **directly from Hebrew and Aramaic sources**. In some cases, Ge'ez readings are closer to the Dead Sea Scrolls than the Masoretic Hebrew text — a pattern first noted by R.H. Charles in his 1912/1913 translations and later confirmed by Michael Knibb (*The Ethiopic Book of Enoch*, Oxford, 1978), who compared the Ge'ez text directly against the Aramaic Dead Sea Scrolls fragments. E. Isaac, in his translation of 1 Enoch for Charlesworth's *Old Testament Pseudepigrapha* (1983), further documented this textual fidelity. The evidence suggests access to older, pre-standardized textual traditions.
+Unlike the Greek Septuagint or Latin Vulgate, the Ge'ez Old Testament was translated **directly from Hebrew and Aramaic sources**. In some cases, Ge'ez readings are closer to the Dead Sea Scrolls than the Masoretic Hebrew text — a pattern first noted by R.H. Charles in his 1912/1913 translations. Michael Knibb (*The Ethiopic Book of Enoch*, Oxford, 1978), who compared the Ge'ez text directly against the Aramaic Dead Sea Scrolls fragments, argued against direct translation: on his account Ethiopic Enoch descends from a Greek intermediary. E. Isaac, in his translation of 1 Enoch for Charlesworth's *Old Testament Pseudepigrapha* (1983), further documented this textual fidelity. The evidence suggests access to older, pre-standardized textual traditions.
 
 ### 5. Dead Sea Scrolls Validation
-When the Qumran scrolls were discovered in 1947, Aramaic fragments of 1 Enoch confirmed the Ethiopian Ge'ez version was **remarkably accurate**. Michael Knibb (*The Ethiopic Book of Enoch*, Oxford, 1978) conducted the definitive comparison of Ge'ez against the Aramaic fragments and demonstrated the fidelity of the Ethiopian transmission — validating centuries of faithful copying and proving the Tewahedo Church had preserved a text the rest of Christianity discarded.
+When the Qumran scrolls were discovered in 1947, Aramaic fragments of 1 Enoch confirmed the Ethiopian Ge'ez version was **remarkably accurate**. Michael Knibb (*The Ethiopic Book of Enoch*, Oxford, 1978) conducted the definitive comparison of Ge'ez against the Aramaic fragments (his conclusion: the Ethiopic version descends from a Greek translation, not directly from the Aramaic). The Tewahedo Church had preserved a text the rest of Christianity discarded.
 
 ---
 
@@ -99,7 +99,7 @@ Includes the standard 27 New Testament books plus:
 
 | Source | Location | Significance |
 |--------|----------|-------------|
-| **Garima Gospels** | Abba Garima Monastery, Tigray | Carbon-dated 330–650 CE. Oldest complete Gospel manuscripts. |
+| **Garima Gospels** | Abba Garima Monastery, Tigray | Carbon-dated 330–650 CE. Among the oldest illustrated Gospel manuscripts. |
 | **Institute of Ethiopian Studies (IES)** | Addis Ababa University | Largest academic collection of Ge'ez manuscripts. |
 | **EMML Collection** | Hill Museum & Manuscript Library, Minnesota | Ethiopian Manuscript Microfilm Library — thousands of photographed manuscripts from Ethiopian churches and monasteries. |
 | **British Library Ethiopian Collection** | London | Manuscripts acquired (many looted) during the 1868 British Expedition to Magdala. |
@@ -141,7 +141,7 @@ Ethiopia, having adopted Christianity before these councils had authority over i
 
 The Book of Jubilees (also called "Little Genesis") retells Genesis 1 through Exodus 12, but with critical additions:
 
-- A precise **364-day solar calendar** (matching Qumran practice, opposing the Pharisaic lunar calendar)
+- A precise **364-day solar calendar** (matching Qumran practice, opposing the Pharisaic lunisolar calendar)
 - Detailed **angelology** — angels of presence, angels of sanctification, class hierarchy
 - Emphasis on **covenant faithfulness** and purity that aligns with Essene theology
 - **Halakhic rulings** embedded in narrative — this isn't just story, it's law
@@ -196,7 +196,7 @@ A 2nd-century text containing post-resurrection conversations between Jesus and 
 
 The Ethiopian version of the Apostolical Constitutions — a church order text attributed to the apostles. Describes in detail how early Christian communities were organized and functioned.
 
-### Key Content (40 chapters)
+### Key Content (43 chapters)
 - Role and qualifications of bishops, presbyters, deacons, sub-deacons, readers
 - Treatment of widows, orphans, and the poor
 - Liturgical practice — how services were conducted

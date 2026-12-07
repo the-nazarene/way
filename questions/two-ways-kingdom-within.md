@@ -7,7 +7,7 @@
 ## Strongest Evidence
 
 ### 1. Jesus was asked the salvation question directly — and answered with commandments
-> "If you want to enter eternal life, keep the commandments." — Matthew 19:17 (parallels: Mark 10:17–19; Luke 18:18–20)
+> "If you want to enter life, keep the commandments." — Matthew 19:17 (parallels: Mark 10:17–19; Luke 18:18–20)
 
 > "What must I do to inherit eternal life?" ... "Do this and you will live." — Luke 10:25–28
 

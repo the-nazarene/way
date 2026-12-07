@@ -34,13 +34,13 @@ His own words. Look them up.
 
 ### Where is the Kingdom?
 
-**Jesus:** "The Father's kingdom is spread out upon the earth, and **people don't see it**." — [Gospel of Thomas, Saying 113](the-evidence.md#the-gospel-of-thomas)
+**Jesus:** "The kingdom of the father is spread out upon the earth, and **men do not see it**." — [Gospel of Thomas, Saying 113](the-evidence.md#the-gospel-of-thomas)
 
 **The church:** Later. After you die. Or after the [rapture](the-rapture.md) — which was [invented in the 1830s](the-rapture.md#john-nelson-darby--the-man-who-changed-everything) by a man recovering from a horse injury.
 
 ### How are you saved?
 
-**Jesus:** "If you want to enter eternal life, **keep the commandments**." — [Matthew 19:17](what-jesus-taught.md#keep-the-commandments)
+**Jesus:** "If you want to enter life, **keep the commandments**." — [Matthew 19:17](what-jesus-taught.md#keep-the-commandments)
 
 **The church:** Confess Jesus as Lord, believe he died for your sins, accept the blood sacrifice.
 
@@ -92,15 +92,15 @@ Not a new religion. The original one — before it was rewritten.
 
 **Isaac Newton [proved two key Trinity verses were forged](the-trinity.md).** 1 Timothy 3:16 was physically altered — one pen stroke changed "who" to "God." 1 John 5:7-8 was inserted centuries after the original text. The greatest scientific mind in Western history had to keep this secret because anti-Trinitarianism was illegal.
 
-**For [300 years, every Christian was a pacifist](christian-pacifism.md).** Every major church father said the same thing: Christians cannot kill. Then Constantine conquered under the cross in 312 CE, and within a century, only Christians could serve in the Roman military.
+**For [300 years, the Christian consensus was pacifist](christian-pacifism.md).** The major church fathers who addressed the question said the same thing: Christians cannot kill. Then Constantine conquered under the cross in 312 CE, and within a century, only Christians could serve in the Roman military.
 
-**Jesus, his brother James, and all twelve apostles were documented vegetarians.** James the Just was vegetarian from birth — same household as Jesus. Eusebius attested all twelve apostles abstained from meat. No early source documents any of them eating it. Jesus said "I desire mercy, not sacrifice" — and he meant it for all living things.
+**Jesus, his brother James, and all twelve apostles were documented vegetarians.** James the Just was vegetarian from birth — same household as Jesus. Eusebius wrote that the disciples of Jesus lived with fasting and abstinence from wine and meat (*Demonstratio Evangelica* 3.5). Jesus said "I desire mercy, not sacrifice" — and he meant it for all living things.
 
 ---
 
 ## Read It Yourself
 
-> "The Pharisees and the scribes have taken the keys of knowledge and hidden them."
+> "The pharisees and the scribes have taken the keys of knowledge (gnosis) and hidden them."
 > — Jesus, Gospel of Thomas, Saying 39
 
 Don't take our word for any of this. The texts are available. The translations exist. The keys that were hidden are public now.
@@ -108,7 +108,7 @@ Don't take our word for any of this. The texts are available. The translations e
 1. **[The Gospel of Thomas](https://mrpronoia.com/esoteric-knowledge/gnosticism/gospel-of-thomas/00-overview/)** — 114 sayings. Just his words. No Paul.
 2. **[The Dead Sea Scrolls](https://mrpronoia.com/esoteric-knowledge/christianity/dead-sea-scrolls/00-overview/)** — The community Jesus came from.
 3. **[The Ethiopian Bible](https://mrpronoia.com/esoteric-knowledge/christianity/ethiopian-bible/00-overview/)** — The canon Rome didn't control.
-4. **[The Upanishads](https://mrpronoia.com/esoteric-knowledge/hinduism/upanishads/00-overview/)** — "The divine is within you" — 800 years before Jesus.
+4. **[The Upanishads](https://mrpronoia.com/esoteric-knowledge/hinduism/upanishads/00-overview/)** — The divine is within you — 800 years before Jesus.
 5. **[The Tao Te Ching](https://mrpronoia.com/esoteric-knowledge/lao-tzu-tao-te-ching/00-overview/)** — The Way that can't be named — 500 years before Jesus.
 
 **Read the red. Then read everything else. See for yourself.**

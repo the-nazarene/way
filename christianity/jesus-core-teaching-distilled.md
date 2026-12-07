@@ -2,7 +2,7 @@
 
 **Date:** 2026-03-12
 **Type:** Research synthesis
-**Sources:** Matthew 5:39, 5:44, 6:14–15, 6:33, 7:1–2, 7:12, 7:21–23, 12:7, 19:16–19, 22:37–40, 25:31–46; Mark 1:15, 10:17–19, 12:30–31; Luke 6:27–38, 17:21, 18:18–20, 24:47; John 10:30, 13:15, 13:34, 14:15, 14:21; Gospel of Thomas (Sayings 3, 25, 42, 77, 113); James 1:22, 2:14–26, 4:17; Didache 1–6 (c. 70 CE); 1 John 4:8, 4:20; Acts 17:28; Galatians 6:7
+**Sources:** Matthew 4:17, 5:39, 5:44, 6:14–15, 6:33, 7:1–2, 7:12, 7:21–23, 12:7, 19:16–19, 22:37–40, 25:31–46; Mark 10:17–19, 12:30–31; Luke 6:27–38, 17:21, 18:18–20, 24:47; John 10:30, 13:15, 13:34, 14:15, 14:21; Gospel of Thomas (Sayings 3, 25, 42, 77, 113); James 1:22, 2:14–26, 4:17; Didache 1–6 (c. 70 CE); 1 John 4:8, 4:20; Acts 17:28; Galatians 6:7
 
 ---
 
@@ -32,7 +32,7 @@ Sin in Jesus's framework is not holding incorrect doctrines. It is causing harm 
 
 ### 3. Repentance Opens the Door
 
-> "Repent, for the kingdom of heaven is at hand." — Mark 1:15
+> "Repent, for the kingdom of heaven is at hand." — Matthew 4:17
 
 > "Go and proclaim repentance for the forgiveness of sins to all nations." — Luke 24:47
 
@@ -72,7 +72,7 @@ Spiritual growth requires honest self-auditing. No one else can do this work for
 
 > "Faith without works is dead." — James 2:26
 
-Jesus was asked "What must I do to inherit eternal life?" **three times** in the Synoptic Gospels (Matthew 19:16, Mark 10:17, Luke 18:18). Each time he answered: **keep the commandments** — specifically the love-your-neighbor commandments. Not once did he say "believe in my atoning death." His brother James made the point explicitly: belief without corresponding action is worthless.
+Jesus was asked "What must I do to inherit eternal life?" in an episode recorded in **all three** Synoptic Gospels (Matthew 19:16, Mark 10:17, Luke 18:18). In each he answered: **keep the commandments** — specifically the love-your-neighbor commandments. Not once did he say "believe in my atoning death." His brother James made the point explicitly: belief without corresponding action is worthless.
 
 ### 8. You Reap What You Sow
 
@@ -98,7 +98,7 @@ Jesus assumed his followers would fast — "**when** you fast," not "if." He tau
 
 > "I have set you an example that you should also do as I have done to you." — John 13:15
 
-> "The Son of Man did not come to be served, but to serve." — Mark 10:45
+> "The Son of Man did not come to be served, but to serve, and to give his life as a ransom for many." — Mark 10:45
 
 In the Sheep and Goats parable (Matthew 25:31–46), the sole criterion of judgment is **how you treated others** — feeding the hungry, clothing the naked, visiting the sick and imprisoned. Not what you believed. Not which church you attended. Not whether you said the right prayer. How you served.
 
@@ -114,7 +114,7 @@ Notice what Jesus's core teachings **do not include:**
 | Blood atonement / penal substitution | Paul (Romans 3:25, 5:9) |
 | Original sin / total depravity | Augustine (5th century), systematized by Calvin |
 | The rapture | John Nelson Darby (1830s), popularized by Scofield |
-| The Trinity as three persons | Council of Nicaea (325 CE), Chalcedon (451 CE) |
+| The Trinity as three persons | Council of Constantinople (381 CE) |
 | Eternal conscious torment as commonly understood | Jesus used *Gehenna* language, but infinite conscious suffering owes more to Greco-Roman Tartarus and medieval theology than to Jesus's teaching |
 
 Every major distinctive doctrine of institutional Christianity comes from someone other than Jesus.

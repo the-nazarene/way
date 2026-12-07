@@ -30,7 +30,7 @@ The founding charter of the Yahad ("unity"). Rules for admission, initiation, co
 
 > *"He has created man to govern the world, and has appointed for him two spirits in which to walk until the time of His visitation: the spirits of truth and injustice. Those born of truth spring from a fountain of light, but those born of injustice spring from a source of darkness."* -- 1QS 3:17-21 (Vermes)
 
-**This is the theological core of the entire Essene worldview.** God created a Spirit of Truth and a Spirit of Falsehood, and both operate *within every human person*. Not "good people vs. bad people" -- both spirits dwell in each of us. The passage lists specific behaviors produced by each spirit: the Spirit of Truth yields humility, patience, compassion, wisdom; the Spirit of Falsehood yields greed, cruelty, lies, pride (1QS 4:2-11). This is an operational diagnostic -- you can read the list and know which spirit you are walking in right now. The phrase "Spirit of truth" shows up word-for-word in John 14:17 and 15:26. John did not invent this concept. It inherited it from the Essene tradition that was already centuries old.
+**This is the theological core of the entire Essene worldview.** God created a Spirit of Truth and a Spirit of Falsehood, and both operate *within every human person*. Not "good people vs. bad people" -- both spirits dwell in each of us. The passage lists specific behaviors produced by each spirit: the Spirit of Truth yields humility, patience, compassion, wisdom; the Spirit of Falsehood yields greed, cruelty, lies, pride (1QS 4:2-11). This is an operational diagnostic -- you can read the list and know which spirit you are walking in right now. The same phrase, "Spirit of truth," appears in Greek in John 14:17 and 15:26. John did not invent this concept. It inherited it from the Essene tradition that was already centuries old.
 
 **Communal Property (1QS 1:11-13, 6:17-22):**
 
@@ -92,7 +92,7 @@ A halakhic letter from the Qumran leadership to the Jerusalem establishment, lay
 
 > *"We have written to you some of the works of the Torah [miqsat ma'ase ha-torah]... and it may be reckoned to you as righteousness when you do what is right and good before Him."* -- 4QMMT C26-32 (WAC)
 
-**This is the smoking gun of Dead Sea Scrolls scholarship.** The Hebrew phrase *ma'ase ha-torah* -- "works of the law" -- is the *only known use* of this phrase outside the New Testament. Paul uses the Greek equivalent *erga nomou* in his most theologically loaded passages: "A person is not justified by works of the law but through faith in Jesus Christ" (Galatians 2:16). Before 4QMMT was published, scholars debated endlessly about what Paul meant. Now we know. He was arguing against a specific, documented Essene position: that keeping specific Torah observances is essential for righteousness.
+**This is the smoking gun of Dead Sea Scrolls scholarship.** This passage has been described as the *only known use* of the Hebrew phrase *ma'ase ha-torah* -- "works of the law" -- in ancient Jewish writing; other possible occurrences in the scrolls (4Q174; 1QS 5:21, 6:18) are debated and have not been checked here. The New Testament has the phrase only in Greek: Paul uses the Greek equivalent *erga nomou* in his most theologically loaded passages: "A person is not justified by works of the law but through faith in Jesus Christ" (Galatians 2:16). Before 4QMMT was published, scholars debated endlessly about what Paul meant. Now we know. He was arguing against a specific, documented Essene position: that keeping specific Torah observances is essential for righteousness.
 
 **The phrase "reckoned to you as righteousness" echoes Genesis 15:6 -- the same verse Paul cites in Romans 4:3 to argue for faith-based justification. Same proof-text. Opposite conclusions.** The Essenes cited it to argue for deeds. Paul cited it to argue for faith. Paul knew this tradition. He was directly responding to it. And he rejected it.
 
@@ -140,7 +140,7 @@ Dr. James Tabor (PhD, University of Chicago; Professor Emeritus, UNC Charlotte) 
 | **Teacher of Righteousness** -- persecuted founding prophet | Zarathustra -- the prophet rejected by his own people, driven into exile. Universal pattern. | Pythagoras -- mystery school founder, persecuted, house burned. | The Tzaddik -- the righteous one who serves as the foundation of the world (Proverbs 10:25). |
 | **"Works of the law"** -- deeds as the path (4QMMT) | Good Thoughts, Good Words, Good Deeds -- the Zoroastrian ethical triad. Righteousness through action, not belief alone. | The Golden Verses -- daily ethical self-examination. Right action as the path to wisdom. | Mitzvot -- the 613 commandments as spiritual practice. Each deed repairs the world (tikkun). |
 
-**The transmission chain hypothesis:** Pythagoras --> Essenes --> Early Christianity --> Christian Monasticism. Josephus himself called the Essenes "Pythagorean" in their way of life. The structural parallels across all eight categories above -- communal property, initiation periods, white garments, purification rituals, silent meals, oaths of secrecy, belief in the soul's immortality -- are too specific and too numerous to be coincidence. Whether there was direct historical contact or independent convergence remains an open question. Joan Taylor's *Pythagoreans and Essenes: Structural Parallels* documents these connections in detail.
+**The transmission chain hypothesis:** Pythagoras --> Essenes --> Early Christianity --> Christian Monasticism. Josephus himself called the Essenes "Pythagorean" in their way of life. The structural parallels across all eight categories above -- communal property, initiation periods, white garments, purification rituals, silent meals, oaths of secrecy, belief in the soul's immortality -- are too specific and too numerous to be coincidence. Whether there was direct historical contact or independent convergence remains an open question. Justin Taylor's *Pythagoreans and Essenes: Structural Parallels* documents these connections in detail.
 
 ---
 
@@ -192,7 +192,7 @@ This matters as much as what they do say. The Dead Sea Scrolls contain:
 - **Lawrence Schiffman**, *Reclaiming the Dead Sea Scrolls* (1994) -- Jewish context of the scrolls
 - **James VanderKam**, *The Dead Sea Scrolls Today* (2nd ed., 2010) -- the standard introduction
 - **Michael Wise**, *The First Messiah* (1999) -- "the best book ever written on the Dead Sea Scrolls" (Tabor)
-- **Joan Taylor**, *Pythagoreans and Essenes: Structural Parallels* -- cross-tradition structural analysis
+- **Justin Taylor**, *Pythagoreans and Essenes: Structural Parallels* -- cross-tradition structural analysis
 - **Josephus**, *The Jewish War* and *Antiquities of the Jews* -- primary ancient descriptions of the Essenes
 
 Short quoted excerpts used under fair use for research and commentary. For full translations, buy the books. The translators earned every penny.

@@ -84,7 +84,7 @@ Blood sacrifice mentioned: **No.**
 | **John 21** | Do you **love** me? **Feed my sheep. Follow me.** | No |
 | **Acts 1:1-8** | 40 days teaching about **the Kingdom of God** | No |
 
-**Zero for five.** In every post-resurrection appearance across all four gospels and Acts, the risen Jesus does not once tell anyone to believe in his blood sacrifice, preach atonement theology, or explain that his death was a payment for sin.
+**Zero for five.** In these five post-resurrection passages from Matthew, Luke, John and Acts, the risen Jesus does not once tell anyone to believe in his blood sacrifice, preach atonement theology, or explain that his death was a payment for sin.
 
 What he does say: keep my commandments, repent, you can forgive sins directly, love me, serve others, follow me, and the Kingdom of God.
 

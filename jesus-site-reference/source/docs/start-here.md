@@ -72,7 +72,7 @@ The church says: confess Jesus as Lord, believe he died for your sins, accept th
 
 Jesus — when asked this exact question, point blank — said:
 
-> **"If you want to enter eternal life, keep the commandments."** — [Matthew 19:17](what-jesus-taught.md#keep-the-commandments)
+> **"If you want to enter life, keep the commandments."** — [Matthew 19:17](what-jesus-taught.md#keep-the-commandments)
 
 And he warned against the lip-service approach:
 

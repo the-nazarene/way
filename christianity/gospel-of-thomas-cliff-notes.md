@@ -50,7 +50,7 @@ The single most dominant theme. Thomas's Jesus insists the Kingdom is not a futu
 
 **Key sayings:**
 - **3:** "The kingdom is within you and it is outside of you."
-- **51:** Disciples ask when the Kingdom will come. Jesus: "What you are looking for has already come, but you do not know it."
+- **51:** Disciples ask when the repose of the dead and the new world will come. Jesus: "What you are looking for has already come, but you do not know it."
 - **113:** "The Father's kingdom is spread out upon the earth, and people don't see it."
 
 **Why it matters:** This is the single strongest textual support for the "Kingdom NOW" thesis that runs through the entire Jesus Way podcast. Thomas's Jesus is not teaching escape. He is teaching *perception*. The Kingdom is not coming -- it is here. The problem is not its absence but our blindness.
@@ -315,7 +315,7 @@ Thomas's Jesus would not recognize Pauline Christianity. There is no atonement t
 
 ### Kingdom NOW vs. Kingdom LATER
 
-Thomas is the most important text in the "Kingdom NOW" argument. Sayings 3, 51, and 113 are definitive. When the disciples ask "When will the Kingdom come?" Jesus does not give a date, a timeline, or a sequence of signs. He says it is already here and they are failing to see it. This directly supports the Jesus Way Episode 4 thesis and contradicts every form of "Left Behind" eschatology.
+Thomas is the most important text in the "Kingdom NOW" argument. Sayings 3, 51, and 113 are definitive. When the disciples ask "When will the Kingdom come?" (113) Jesus does not give a date, a timeline, or a sequence of signs. He says it is already here and they are failing to see it. This directly supports the Jesus Way Episode 4 thesis and contradicts every form of "Left Behind" eschatology.
 
 ### Essene Connections
 
@@ -415,7 +415,7 @@ Thomas's anti-ritual stance (especially Sayings 6 and 14) and its emphasis on th
 | **Stephen Patterson** | *The Gospel of Thomas and Jesus* (1993). Makes the case for Thomas as an independent sayings tradition, not dependent on the Synoptic gospels. |
 | **Helmut Koester** | Harvard scholar who argued that Thomas preserves traditions as early as or earlier than the canonical gospels. Proposed that Thomas and Q share a common genre (sayings collections). |
 | **Marvin Meyer** | Primary English translator. *The Gospel of Thomas: The Hidden Sayings of Jesus* (1992). Argues for a non-Gnostic reading of Thomas. |
-| **Bentley Layton** | *The Gnostic Scriptures* (1987). Provides a critical edition. His student Thomas O. Lambdin produced the standard English translation used in most scholarship. |
+| **Bentley Layton** | *The Gnostic Scriptures* (1987). Provides a critical edition. Thomas O. Lambdin, a senior Harvard faculty member, produced the standard English translation used in most scholarship. |
 
 ### Relationship to Q Source
 

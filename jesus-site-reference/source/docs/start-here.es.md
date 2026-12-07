@@ -72,7 +72,7 @@ La iglesia dice: confiesa a Jesús como Señor, cree que murió por tus pecados,
 
 Jesús — cuando le hicieron esta pregunta exacta, directamente — dijo:
 
-> **"Si quieres entrar en la vida eterna, guarda los mandamientos."** — [Mateo 19:17](what-jesus-taught.md#keep-the-commandments)
+> **"Si quieres entrar en la vida, guarda los mandamientos."** — [Mateo 19:17](what-jesus-taught.md#keep-the-commandments)
 
 Y advirtió contra el enfoque de labios para afuera:
 

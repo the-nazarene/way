@@ -21,9 +21,9 @@ He admitted to having "a messenger of Satan" in his flesh (2 Corinthians 12:7). 
 | **How are you saved?** | "Keep the commandments" (Matt 19:17); "Forgive and you will be forgiven" (Luke 6:37) | "Confess with your mouth that Jesus is Lord and believe in your heart God raised him from the dead" (Rom 10:9) | Follows Paul |
 | **Where is the Kingdom?** | "Within you" (Luke 17:21); already here, unseen | Future event — caught up in the air (1 Thess 4:15-17) | Follows Paul |
 | **What matters — life or death?** | The teachings and practice of Jesus | The death and resurrection (1 Cor 15:3-4) | Follows Paul |
-| **The Law** | "I came not to abolish but to fulfill" (Matt 5:17) | "Christ is the end of the law" (Rom 10:4); the law is a "curse" (Gal 3:13) | Follows Paul |
+| **The Law** | "I came not to abolish but to fulfill" (Matt 5:17) | "Christ is the end of the law" (Rom 10:4); "the curse of the law" (Gal 3:13) | Follows Paul |
 | **Forgiveness** | Forgave sins directly, no blood (Luke 7:47) | "Without shedding of blood there is no forgiveness" (Heb 9:22) | Follows Paul |
-| **Judgment** | "I will repay each according to their works" (Matt 16:27) | "Justified by faith apart from works" (Rom 3:28) | Follows Paul |
+| **Judgment** | "He shall reward every man according to his works" (Matt 16:27, KJV) | "Justified by faith apart from works" (Rom 3:28) | Follows Paul |
 | **Ritual** | Empty ritual is harmful; inner transformation over observance | Introduces new rituals (Eucharist as body/blood, baptism into Christ's death) | Follows Paul |
 | **Who has access?** | Anyone who seeks and finds | Those who believe the specific Pauline gospel (Gal 1:8-9) | Follows Paul |
 | **Who leads?** | James the Just; the Twelve | Paul claims equal or superior authority (Gal 2:6-9) | Follows Paul |

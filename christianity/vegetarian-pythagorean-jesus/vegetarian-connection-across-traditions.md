@@ -5,7 +5,7 @@
 **Status:** Complete
 **Purpose:** This file does one thing the scattered content elsewhere does not -- it traces the *transmission chain* from Pythagoras through the Essenes to Jesus and maps it against the broader cross-tradition vegetarian pattern. It connects dots that currently live in separate folders.
 
-**What this file is NOT:** It is not a duplicate of `sauna-sessions/Christianity/jesus-was-vegetarian.md` (which covers the full Jesus vegetarian evidence), nor of the Essene-Nazarene-Ebionite lineage file (which covers the political history of why the original movement lost), nor of the Pythagoras files (which cover his full teaching system). It is the bridge between them.
+**What this file is NOT:** It is not a duplicate of `../biblical-case-for-vegetarian-jesus.md` (which covers the biblical and historical evidence for a vegetarian Jesus), nor of the Essene-Nazarene-Ebionite lineage file (which covers the political history of why the original movement lost), nor of the Pythagoras files (which cover his full teaching system). It is the bridge between them.
 
 ---
 
@@ -29,7 +29,8 @@ THE ESSENES (c. 200 BCE - 70 CE)
     |
     |--- Anti-sacrifice: Philo, directly -- "they do not bring
     |    sacrifices of animals" (1st c.)
-    |--- Vegetarianism: PORPHYRY ONLY (3rd c., derivative of Josephus)
+    |--- Vegetarianism: no first-century witness. Porphyry (3rd c.)
+    |    never says it; only Jerome does (Against Jovinianus 2.14)
     |    [see correction note below -- NOT "four independent historians"]
     |--- Communal property, white garments, graduated initiation,
     |    silent meals, daily purification, study of sacred texts
@@ -45,14 +46,12 @@ JESUS / THE NAZARENES (c. 4 BCE - 70 CE)
     |--- Drives the sheep and oxen out of the Temple (John 2:15);
     |    overturns the dove-sellers' seats (Mark 11:15)
     |--- Replaces Passover lamb with bread and wine (Melchizedek pattern)
-    |--- Hebrew Gospel of Matthew: "I have no desire to eat the flesh
-    |    of this Passover lamb with you"
     |
     v
 THE APOSTLES (1st century CE)
     |
-    |--- Eusebius: "The twelve apostles embraced abstinence
-    |    from wine and meat" (Demonstratio Evangelica, Book 3)
+    |--- Eusebius: the disciples of Jesus lived "with fasting and
+    |    abstinence from wine and meat" (Demonstratio Evangelica 3.5)
     |--- Individual attestations: Matthew (Clement), Thomas (Acts of
     |    Thomas), Peter (Clementine Homilies)
     |--- Peter in Acts 10:14: "I have never eaten anything unclean"
@@ -64,6 +63,9 @@ THE EBIONITES (post-70 CE)
     |--- Vegetarian, Torah-observant, anti-sacrifice
     |--- Rejected Paul's authority
     |--- Used Hebrew Gospel of Matthew
+    |--- Their gospel, as Epiphanius reports it, altered Luke 22:15 to
+    |    "I have not longed with longing to eat meat this Passover
+    |    with you" (Panarion 30,22,4, trans. Wescoe)
     |--- Eventually declared "heretical" by the Pauline church
     |
     v
@@ -78,7 +80,7 @@ SUPPRESSION
 
 > ~~Four independent historians confirm vegetarianism: Josephus, Philo, Pliny the Elder, Porphyry~~
 
-**One does, not four.** **Porphyry** alone asserts that the Essenes abstained from animal food — and he is third-century, writing *De abstinentia* as an argument for vegetarianism, and largely paraphrasing Josephus. **Philo** attests that they do not *sacrifice* animals, which is a different claim (and the strongest one we have). **Pliny says nothing about diet at all.** **Josephus**'s familiar "dish of vegetables with salt" is probably a conflation with Philo's description of the **Therapeutae** (*De vita contemplativa* 37); *Jewish War* 2.8.5 has only "a single plate of one sort of food." The Pythagoras→Essene→Jesus chain in this diagram still runs on structural parallels and the anti-sacrifice evidence; it does not need a four-witness diet claim it cannot support.
+**None of the four does.** **Porphyry** includes the Essenes in *De abstinentia* (4.11-13), a third-century argument for vegetarianism, largely paraphrasing Josephus, but he never says they abstained from animal food. The only ancient text found that says so outright is Jerome, *Against Jovinianus* 2.14, crediting Josephus, who does not say it (see `../Incoming/witnesses-on-flesh-and-sacrifice-selected-texts.md`). **Philo** attests that they do not *sacrifice* animals, which is a different claim (and the strongest one we have). **Pliny says nothing about diet at all.** **Josephus**'s familiar "dish of vegetables with salt" is probably a conflation with Philo's description of the **Therapeutae** (*De vita contemplativa* 37); *Jewish War* 2.8.5 has only "a single plate of one sort of food." The Pythagoras→Essene→Jesus chain in this diagram still runs on structural parallels and the anti-sacrifice evidence; it does not need a four-witness diet claim it cannot support.
 
 > ~~Self-designation: "the Ebionim" (the poor ones)~~
 
@@ -107,7 +109,7 @@ This is not a modern scholarly inference. A first-century Jewish historian who h
 | Belief in the soul's immortality | Belief in the soul's immortality |
 | Divination and prophecy | Reputation as prophets and healers |
 
-Albert Pike noted this connection in *Morals and Dogma*: "Essenes connected by the Tetractys with Pythagoreans" (264-l). Joan Taylor's *Pythagoreans and Essenes: Structural Parallels* documents the connections in full academic detail.
+Albert Pike noted this connection in *Morals and Dogma*: "Essenes connected by the Tetractys with Pythagoreans" (264-l). Justin Taylor's *Pythagoreans and Essenes: Structural Parallels* documents the connections in full academic detail.
 
 **The scholarly debate** is not whether the parallels exist -- they are too numerous and specific to dispute. The debate is *how* the transmission happened:
 
@@ -149,7 +151,7 @@ Each tradition arrived at vegetarianism through its own logic. But the underlyin
 
 ### 4. Return to the Original State
 
-**Genesis 1:29:** God's original dietary prescription is plant-based. Flesh consumption enters only after the Fall. St. Jerome (380 CE): "Jesus joined the end with the beginning so we are no longer allowed to eat animal flesh."
+**Genesis 1:29:** God's original dietary prescription is plant-based. Flesh consumption enters only after the Fall. St. Jerome (*Against Jovinianus* 1.18, 393 CE): "Jesus joined the end with the beginning so we are no longer allowed to eat animal flesh."
 
 **Isaiah 11 (The Peaceable Kingdom):** "The wolf shall live with the lamb... the lion shall eat straw like the ox... They shall not hurt or destroy in all my holy mountain." The prophetic vision of the restored Kingdom involves no killing, no predation, no flesh consumption.
 
@@ -164,11 +166,11 @@ The vegetarian pattern is not limited to the Pythagoras-Essene-Jesus chain. It a
 | **Pythagoras** (c. 570-495 BCE) | Required in the mystery school (Porphyry, *Life of Pythagoras*; Iamblichus, *On the Pythagorean Life*); called "the Pythagorean diet" for 2,000 years | Metempsychosis -- souls transmigrate through animal bodies (Diogenes Laertius VIII; Ovid, *Metamorphoses* XV) |
 | **Mahavira / Jainism** (c. 599-527 BCE) | Absolute non-harm to all living beings | Ahimsa as the supreme ethical principle |
 | **Buddha** (c. 563-483 BCE) | First Precept: do not kill | Compassion for all sentient beings; all beings fear death |
-| **The Essenes** (c. 200 BCE - 70 CE) | Abstention asserted by Porphyry alone (3rd c., derivative); Philo attests non-sacrifice. **Not "four independent historians"** — see the correction note above the cross-tradition section. | Anti-sacrifice theology; purity; communal ethic |
+| **The Essenes** (c. 200 BCE - 70 CE) | Abstention asserted by no first-century source: Porphyry (3rd c.) includes them in his book on abstinence without saying it, and only Jerome (*Against Jovinianus* 2.14) says it outright; Philo attests non-sacrifice. **Not "four independent historians"** — see the correction note above the cross-tradition section. | Anti-sacrifice theology; purity; communal ethic |
 | **Jesus / James the Just** (1st century CE) | James vegetarian from birth; Jesus anti-sacrifice | "I desire mercy, not sacrifice"; Golden Rule extended |
 | **Plotinus** (204-270 CE) | Vegetarian, possibly vegan -- refused even cheese | Ascetic discipline; the soul transcending bodily attachments |
 | **St. Francis of Assisi** (1181-1226) | "All creatures are our brothers and sisters in God's family" | Universal kinship; the divine in all creation |
-| **Leonardo da Vinci** (1452-1519) | Documented by contemporaries; bought caged birds to release them | "The time will come when men will look upon the murder of animals as they now look upon the murder of men" |
+| **Leonardo da Vinci** (1452-1519) | Documented by contemporaries; bought caged birds to release them | The "murder of animals" line often quoted as his is not in the notebooks; it traces to a Merezhkovsky novel |
 | **Nikola Tesla** (1856-1943) | Vegetarian later in life | Mental clarity and spiritual receptivity |
 
 ### The Pattern
@@ -191,7 +193,7 @@ Other cross-tradition vegetarian parallels could be explained as independent con
 
 4. **The Ebionites as preservation:** After the temple fell in 70 CE, the Ebionites continued the original practice. They were vegetarian, anti-sacrifice, Torah-observant, and they rejected Paul's authority. They represented the most direct line of transmission from Jesus.
 
-5. **The suppression as evidence:** The Council of Ancyra (314 CE) forced priests to eat meat. Legislation against a practice proves the practice was widespread. The institutional church did not just ignore vegetarianism -- it actively suppressed it.
+5. **The suppression as evidence:** The Council of Ancyra (314 CE) forced priests to eat meat. Legislation against a practice suggests the practice was widespread. The institutional church did not just ignore vegetarianism -- it actively suppressed it.
 
 This is not parallel evolution. This is a traceable lineage -- from a Greek mystery school through a Jewish sectarian community to the founder of the world's largest religion -- with the vegetarian teaching actively removed by later institutional power.
 
@@ -212,17 +214,17 @@ This file synthesizes content from across the knowledge base. For the full evide
 
 | Topic | File |
 |-------|------|
-| Full Jesus vegetarian evidence (13 sections) | `sauna-sessions/Christianity/jesus-was-vegetarian.md` |
-| Essene-Nazarene-Ebionite lineage and vegetarian evidence chain | `esoteric-knowledge/christianity/2026-02-25-essene-nazarene-ebionite-lineage.md` |
-| Pythagorean vegetarianism and diet (full treatment) | `esoteric-knowledge/luminaries/pythagoras/pythagorean-mystery-school-and-initiation.md` (Section 5) |
-| Pythagorean-Essene structural comparison | `esoteric-knowledge/luminaries/pythagoras/pythagoras-connections-to-traditions.md` (Section 11: The Essene Connection) |
-| Pythagorean vegetarianism cliff notes | `esoteric-knowledge/luminaries/pythagoras/cliff-notes-quick-reference.md` (Vegetarianism and Bean Prohibition) |
-| Cross-tradition Non-Harm/Vegetarianism pattern | `esoteric-knowledge/perennial-philosophy.md` (Tier 3: Non-Harm / Vegetarianism) |
-| Essene Gospel of Peace vegetarian teaching | `esoteric-knowledge/christianity/essene-gospel-of-peace-cliff-notes.md` (The Vegetarian Commandment) |
-| Dead Sea Scrolls Pythagorean comparison tables | `esoteric-knowledge/christianity/dead-sea-scrolls/cliff-notes-quick-reference.md` |
-| Luminary vegetarian references | `esoteric-knowledge/luminaries/perennial-patterns-of-genius.md` (Patterns 5 and 15) |
-| Jesus Way Episode 10 (Essene Origins, Dr. Tabor) | See podcast research archive |
-| Jesus Way Episode 19 (The Jesus Diet) | See podcast research archive |
+| Biblical and historical evidence for a vegetarian Jesus | `../biblical-case-for-vegetarian-jesus.md` |
+| Essene-Nazarene-Ebionite lineage and vegetarian evidence chain | `../2026-02-25-essene-nazarene-ebionite-lineage.md` |
+| Pythagorean vegetarianism and diet (full treatment) | upstream in `mr-pronoia`, not in this repo: `esoteric-knowledge/luminaries/pythagoras/pythagorean-mystery-school-and-initiation.md` (Section 5) |
+| Pythagorean-Essene structural comparison | upstream in `mr-pronoia`, not in this repo: `esoteric-knowledge/luminaries/pythagoras/pythagoras-connections-to-traditions.md` (Section 11: The Essene Connection) |
+| Pythagorean vegetarianism cliff notes | upstream in `mr-pronoia`, not in this repo: `esoteric-knowledge/luminaries/pythagoras/cliff-notes-quick-reference.md` (Vegetarianism and Bean Prohibition) |
+| Cross-tradition Non-Harm/Vegetarianism pattern | upstream in `mr-pronoia`, not in this repo: `esoteric-knowledge/perennial-philosophy.md` (Tier 3: Non-Harm / Vegetarianism) |
+| Essene Gospel of Peace vegetarian teaching | `../essene-gospel-of-peace-cliff-notes.md` (The Vegetarian Commandment) |
+| Dead Sea Scrolls Pythagorean comparison tables | `../dead-sea-scrolls/cliff-notes-quick-reference.md` |
+| Luminary vegetarian references | upstream in `mr-pronoia`, not in this repo: `esoteric-knowledge/luminaries/perennial-patterns-of-genius.md` (Patterns 5 and 15) |
+| Jesus Way Episode 10 (Essene Origins, Dr. Tabor) | `../../podcast-archive/the-jesus-way/010-essene-origins-dr-james-tabor.md` |
+| Jesus Way Episode 19 (The Jesus Diet) | `../../podcast-archive/the-jesus-way/019-the-jesus-diet.md` |
 
 ---
 
@@ -238,11 +240,11 @@ This file synthesizes content from across the knowledge base. For the full evide
 - **Eusebius** (263-339 CE) -- *Demonstratio Evangelica* Book 3; *Church History*
 - **Clement of Alexandria** (c. 150-215 CE) -- *Paedagogus* 2.1 (Matthew's diet)
 - **Epiphanius** (c. 310-403 CE) -- *Panarion* (Nazarene/Ebionite beliefs)
-- **St. Jerome** (347-420 CE) -- Commentary on Genesis; Letters
+- **St. Jerome** (347-420 CE) -- *Against Jovinianus* 1.18; 2.14
 
 ### Modern Scholarship
 - **Dr. James Tabor** -- *The Jesus Dynasty*; 12 Essene-Jesus movement characteristics
-- **Joan Taylor** -- *Pythagoreans and Essenes: Structural Parallels*
+- **Justin Taylor** -- *Pythagoreans and Essenes: Structural Parallels*
 - **Keith Akers** -- *The Lost Religion of Jesus*
 - **Robert Eisenman** -- Dead Sea Scroll scholarship; Ebionite-Jesus movement connections
 - **Albert Pike** -- *Morals and Dogma* (Essene-Pythagorean Tetractys connection, p. 264)
@@ -253,4 +255,4 @@ This file synthesizes content from across the knowledge base. For the full evide
 
 ---
 
-*Created: 2026-02-26. This file fulfills the synthesis called for in `esoteric-knowledge/perennial-philosophy.md`: "The Pythagorean-Essene-Jesus connection is especially strong and deserves a dedicated cross-tradition research file."*
+*Created: 2026-02-26. This file fulfills the synthesis called for in `esoteric-knowledge/perennial-philosophy.md` (upstream in `mr-pronoia`, not in this repo): "The Pythagorean-Essene-Jesus connection is especially strong and deserves a dedicated cross-tradition research file."*

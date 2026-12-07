@@ -87,7 +87,7 @@ When asked *"What must I do to inherit eternal life?"*, Jesus answered: **"Do th
 
 A rich young man asked him the same question point blank. Jesus didn't say "believe in my death and resurrection." He said:
 
-> "If you want to enter eternal life, **keep the commandments.**"
+> "If you want to enter life, **keep the commandments.**"
 > — Matthew 19:17
 
 And he warned against the lip-service approach:
@@ -201,7 +201,7 @@ This was not a one-time statement. It was the center of everything he taught:
 
 > "If anyone slaps you on the right cheek, **turn to them the other cheek also.**" — Matthew 5:39
 
-For [300 years after Jesus](christian-pacifism.md), every church father who addressed the question said the same thing: Christians cannot kill. Tertullian, Justin Martyr, Origen, Clement, Lactantius — unanimous. Soldiers who converted were told to refuse orders to kill.
+For [300 years after Jesus](christian-pacifism.md), the consensus among the church fathers who addressed the question was that Christians cannot kill. Tertullian, Justin Martyr, Origen, Clement, Lactantius — a 300-year consensus. Soldiers who converted were told to refuse orders to kill.
 
 Then Constantine conquered under the cross in 312 CE. Within a century, *only* Christians could serve in the Roman military. The complete inversion of what Jesus taught.
 
@@ -211,7 +211,7 @@ Today, wars are waged in his name. The name of the man who healed the ear of his
 
 ## Did You Know?
 
-**The rapture was [invented in the 1830s](the-rapture.md#john-nelson-darby--the-man-who-changed-everything).** One man — John Nelson Darby — created the entire system while recovering from a horse injury. For [1,800 years](the-rapture.md#1800-years-of-christians-who-never-heard-of-it), no Christian had ever heard of it. Not the early church. Not Augustine. Not Luther. Not Calvin. It spread through the [Scofield Reference Bible](the-rapture.md#how-it-spread) (1909), written by a convicted forger, which printed Darby's notes on the same page as Scripture — making it nearly impossible to tell where the Bible ended and one man's opinions began.
+**The rapture was [invented in the 1830s](the-rapture.md#john-nelson-darby--the-man-who-changed-everything).** One man — John Nelson Darby — created the entire system while recovering from a horse injury. For [1,800 years](the-rapture.md#1800-years-of-christians-who-never-heard-of-it), no Christian had ever heard of it. Not the early church. Not Augustine. Not Luther. Not Calvin. It spread through the [Scofield Reference Bible](the-rapture.md#how-it-spread) (1909), which printed Darby's notes on the same page as Scripture — making it nearly impossible to tell where the Bible ended and one man's opinions began.
 
 **Isaac Newton [proved two key Trinity verses were forged](the-trinity.md).** 1 Timothy 3:16 was physically altered — a single pen stroke changed "who" to "God." 1 John 5:7-8 was inserted into manuscripts centuries after the original text. The greatest scientific mind in history spent decades proving this — and had to keep it secret because questioning the Trinity was illegal in England.
 

@@ -4,13 +4,13 @@
 **Translations:** King James Version (1611, public domain) for Matthew and Luke parallels; Thomas O. Lambdin translation for Gospel of Thomas (Nag Hammadi Library)
 **Numbering:** International Q Project (IQP) convention (Luke chapter:verse) — scholarly standard
 **Original Language:** Koine Greek (presumed; manuscript lost)
-**Estimated Date:** c. 40-60 CE — pre-dates the canonical gospels per scholarly consensus; some scholars place earliest sayings collection (Q¹) within a decade of Jesus's death
+**Estimated Date:** c. 40-60 CE — pre-dates the canonical gospels on the majority view; some scholars place earliest sayings collection (Q¹) within a decade of Jesus's death
 **Sources used:**
 - Harnack, *The Sayings of Jesus* (1908, Internet Archive) — foundational PD scholarly reconstruction
 - Kloppenborg / IQP / *Critical Edition of Q* (2000) — passage list (consensus, not text)
 - KJV (1611) for Matthew + Luke verse text
 - *Gospel of Thomas* (Lambdin trans., Nag Hammadi Library) — for cross-tradition parallels
-**Note:** Q is a *reconstruction* — there is no extant manuscript. Scholars infer Q from the "Double Tradition": passages found in both Matthew and Luke but absent from Mark. Since Matthew and Luke did not copy from each other directly, they must share a common written source. That source is called Q (German: *Quelle* = "source"). This file triangulates each Q passage across **four independent witnesses where possible**: Matthew's version (KJV), Luke's version (KJV), the Gospel of Thomas parallel (when present — Thomas often preserves *earlier* forms of the sayings than the canonical gospels), and brief scholarly notes flagging key Greek terms. Treat this as a working scholarly reconstruction, not a recovered manuscript. The closer Matthew, Luke, AND Thomas agree on a saying, the higher confidence it preserves an authentic dominical teaching.
+**Note:** Q is a *reconstruction* — there is no extant manuscript. Scholars infer Q from the "Double Tradition": passages found in both Matthew and Luke but absent from Mark. On the majority view (the Two Source Hypothesis), Matthew and Luke did not copy from each other directly, so they share a common written source. That source is called Q (German: *Quelle* = "source"). This file triangulates each Q passage across **four independent witnesses where possible**: Matthew's version (KJV), Luke's version (KJV), the Gospel of Thomas parallel (when present — Thomas often preserves *earlier* forms of the sayings than the canonical gospels), and brief scholarly notes flagging key Greek terms. Treat this as a working scholarly reconstruction, not a recovered manuscript. The closer Matthew, Luke, AND Thomas agree on a saying, the higher confidence it preserves an authentic dominical teaching.
 
 ---
 
@@ -20,10 +20,10 @@ Each Q passage is presented with:
 
 1. **Matthew parallel (KJV)** — how Matthew received and edited the Q saying
 2. **Luke parallel (KJV)** — how Luke received and edited the Q saying. Luke is often considered closer to the original Q wording (Matthew tends to expand and spiritualize).
-3. **Gospel of Thomas parallel (where present)** — Thomas is an independent sayings collection from the same period, possibly the same milieu. When Thomas preserves a parallel saying, that's *triple attestation*: Matthew + Luke + Thomas all preserving an earlier sayings tradition. ~37% of Q passages have a Thomas parallel.
+3. **Gospel of Thomas parallel (where present)** — Thomas is an independent sayings collection from the same period, possibly the same milieu. When Thomas preserves a parallel saying, that's *triple attestation*: Matthew + Luke + Thomas all preserving an earlier sayings tradition. About 54% of the Q passages in this file (28 of 52) have a Thomas parallel.
 4. **Scholarly note** — significance of the passage, what the Greek term illuminates, what the Thomas parallel reveals about earlier form.
 
-**About Thomas:** Discovered at Nag Hammadi in 1945, Gospel of Thomas is a Coptic translation of an earlier Greek collection of 114 Jesus sayings. Many scholars (Helmut Koester, April DeConick, Stephen Patterson) date its earliest layer to c. 50-70 CE — parallel to or earlier than Q itself. Thomas has no narrative, no passion, no resurrection — only sayings. It IS the form scholars hypothesize Q took. When a Q saying also appears in Thomas (37% of Q passages), we have strong evidence the saying goes back to Jesus's actual teaching.
+**About Thomas:** Discovered at Nag Hammadi in 1945, Gospel of Thomas is a Coptic translation of an earlier Greek collection of 114 Jesus sayings. A minority of scholars (Helmut Koester, April DeConick, Stephen Patterson) date its earliest layer to c. 50-70 CE — parallel to or earlier than Q itself; the mainstream date for the collection as received is c. 140 CE. Thomas has no narrative, no passion, no resurrection — only sayings. It IS the form scholars hypothesize Q took. When a Q saying also appears in Thomas (28 of the 52 passages here), we have strong evidence the saying goes back to Jesus's actual teaching.
 
 **About key Greek terms:** Specific Greek words illuminate meaning lost in translation. *Metanoia* (commonly translated "repent") literally means "change of mind / consciousness." *Basileia* (commonly translated "kingdom") can also mean "reign," "sovereignty," or "kingship." *Makarios* ("blessed" / "happy" / "flourishing") is the opening word of every Beatitude. These notes flag terms where the English flattens what the Greek opens up.
 
@@ -363,13 +363,13 @@ Each Q passage is presented with:
 
 > And he said unto them, When ye pray, say, Our Father which art in heaven, Hallowed be thy name. Thy kingdom come. Thy will be done, as in heaven, so in earth. Give us day by day our daily bread. And forgive us our sins; for we also forgive every one that is indebted to us. And lead us not into temptation; but deliver us from evil.
 
-**Didache 8:2 parallel:**
+**Didache 8:2 parallel (Richardson):**
 
-> "Our Father in heaven, hallowed be your name; your kingdom come; your will be done, on earth as in heaven; give us today our needful bread; and forgive us our debt as we forgive those indebted to us; and do not bring us to the test, but rescue us from the evil one."
+> "Our Father in heaven, hallowed be your name; your Kingdom come; your will be done on earth as it is in heaven; give us today our bread for the morrow; and forgive us our debts as we forgive our debtors. And do not lead us into temptation, but save us from the evil one, for yours is the power and the glory forever."
 
 **Gospel of Thomas parallel:** None directly (Thomas has no liturgical prayers).
 
-**Note:** **The most important prayer in Christianity.** Luke's version is shorter and likely closer to original Q. Matthew expanded with the doxology ("For thine is the kingdom..."), which Luke lacks but Didache preserves a short form of — suggesting the doxology entered very early liturgical use. Note the Greek *epiousion* (translated "daily" in "daily bread") — a word so rare it appears nowhere else in surviving Greek literature. Possible meanings: "for tomorrow," "for today's existence," "supersubstantial," or "necessary for being." The prayer's structure is radical: addresses God as *abba* (intimate father), prioritizes God's reign over personal needs, asks for the bare minimum (daily bread, not abundance), conditions forgiveness on our own forgiving.
+**Note:** **The most important prayer in Christianity.** Luke's version in the earliest manuscripts is shorter (the KJV text printed above is a later, harmonized long form) and likely closer to original Q. The doxology in the KJV's Matthew ("For thine is the kingdom...") is a later scribal addition, absent from the earliest manuscripts; Luke lacks it, but the Didache preserves a short form of it — suggesting the doxology entered very early liturgical use. Note the Greek *epiousion* (translated "daily" in "daily bread") — a word so rare it appears nowhere in surviving Greek literature outside the Lord's Prayer (the Didache's version of the prayer uses it too). Possible meanings: "for tomorrow," "for today's existence," "supersubstantial," or "necessary for being." The prayer's structure is radical: addresses God as *abba* (intimate father), prioritizes God's reign over personal needs, asks for the bare minimum (daily bread, not abundance), conditions forgiveness on our own forgiving.
 
 ---
 
@@ -957,7 +957,7 @@ Each Q passage is presented with:
 
 ## End of Q Reconstruction
 
-The 52 passages above represent the conservative IQP/Kloppenborg consensus on Q content, presented with KJV English text for Matthew and Luke parallels, Gospel of Thomas parallels triangulating ~37% of the passages, and brief scholarly notes on key Greek terms and theological significance.
+The 52 passages above represent the conservative IQP/Kloppenborg consensus on Q content, presented with KJV English text for Matthew and Luke parallels, Gospel of Thomas parallels triangulating about 54% of the passages (28 of 52), and brief scholarly notes on key Greek terms and theological significance.
 
 **Three layers of triangulation per passage:**
 

@@ -73,13 +73,13 @@ The Gospel of Thomas — a collection of Jesus sayings found in Egypt in 1945, w
 
 ### Saying 108 — The Goal Is Becoming
 
-> "Whoever drinks from my mouth **will become like me**; I myself shall **become that person**, and the hidden things will be revealed to that person."
+> "He who will drink from my mouth **will become like me**. I myself shall **become he**, and the things that are hidden will be revealed to him."
 
 The teacher becomes the student. The student becomes the teacher. The distinction dissolves. This only makes sense if Jesus is teaching a state of consciousness available to all, not claiming an identity reserved for himself alone.
 
-### Saying 13 — "I Am Not Your Teacher"
+### Saying 13 — "I Am Not Your Master"
 
-> Jesus said, **"I am not your teacher.** Because you have drunk, you have become intoxicated from the bubbling spring that I have tended."
+> Jesus said, **"I am not your master.** Because you have drunk, you have become intoxicated from the bubbling spring which I have measured out."
 
 Jesus tells Thomas directly: you have arrived at the same level. The relationship is no longer master-student.
 
@@ -103,8 +103,8 @@ To maintain that Jesus was claiming to be the one and only God incarnate, you mu
 6. **Ignore John 14:28** — "The Father is greater than I"
 7. **Ignore Mark 13:32** — He admits not knowing something God would know
 8. **Ignore Matthew 28:18** — Authority was given, not inherent
-9. **Ignore Thomas 108** — "Whoever drinks from my mouth will become like me"
-10. **Ignore Thomas 13** — "I am not your teacher"
+9. **Ignore Thomas 108** — "He who will drink from my mouth will become like me"
+10. **Ignore Thomas 13** — "I am not your master"
 11. **Accept Trinitarian vocabulary** (ousia, hypostasis, homoousios) that does not appear in Scripture and was [not invented until centuries later](the-trinity.md)
 
 ---

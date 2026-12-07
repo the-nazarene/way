@@ -28,7 +28,7 @@ Jesus's actual teaching on forgiveness is reciprocal — a spiritual law, not a 
 
 ## Keep the Commandments
 
-> "If you want to enter eternal life, keep the commandments." — Matthew 19:17
+> "If you want to enter life, keep the commandments." — Matthew 19:17
 
 When a man asked Jesus directly, "What must I do to inherit eternal life?", Jesus did not say "believe in my death and resurrection." He said keep the commandments. Love God. Love your neighbor as yourself. This is in the canonical Bible.
 

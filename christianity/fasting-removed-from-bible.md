@@ -37,7 +37,7 @@ These two codices are the foundation of modern critical texts (the Nestle-Aland 
 | **Clement of Alexandria** | 2nd century | Cited fasting as integral to apostolic teaching |
 | **Origen** | 3rd century | "Let us attend to this: this kind goes out saved by prayer and fasting" |
 | **Jerome** | 4th century | Used Clement's text in his defense of prayer and fasting |
-| **Epiphanius** | 4th century | Treated the fasting reading as apostolic; cursed those who opposed fasting |
+| **Epiphanius** | 4th century | Defended the church's appointed fasts (Wednesday, Friday, Passover week) against Aerius, citing the Ordinance of the Apostles (*Panarion* 75,3,6; 75,6,2; De Fide 22). He does not discuss Mark 9:29 |
 | **Chrysostom** | 4th century | "This kind goeth out not but by prayer and fasting" -- applied to all evil spirits |
 
 The patristic evidence is unanimous. Not one early church father quotes the verse without "and fasting." The reading is attested across geographic regions (Alexandria, Antioch, Rome, Constantinople) and across centuries (2nd through 5th). The omission appears only in two Alexandrian codices produced in the same scribal tradition.

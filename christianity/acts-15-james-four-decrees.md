@@ -75,7 +75,7 @@ At the Jerusalem Council, it is **James** — not Peter, not Paul — who render
 - Acts 15:13 — "James spoke up" and his ruling becomes the council's decision
 - Acts 21:18 — Paul visits Jerusalem and goes to James (not the other way around)
 - Galatians 2:12 — Even Peter changes his behavior when "certain men came from James"
-- Gospel of Thomas, Saying 12 — Jesus says: "Go to James the Just, for whose sake heaven and earth came into being"
+- Gospel of Thomas, Saying 12 — Jesus says: "you are to go to James the righteous, for whose sake heaven and earth came into being" (trans. Lambdin)
 
 James's decrees represent the **authoritative position of the Jerusalem church** — the community that actually knew Jesus, was led by his brother, and practiced what he taught.
 

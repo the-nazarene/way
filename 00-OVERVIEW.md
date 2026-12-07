@@ -2,7 +2,7 @@
 
 A more detailed orientation than `README.md`. Four reading paths, each pointing to specific files.
 
-**Just need to look something up?** Skip the reading paths and go to `TOPIC-INDEX.md` (claim → exact file and section) or `questions/00-INDEX.md` (14 cards with the evidence and responses already assembled). See **Finding Things Fast** below.
+**Just need to look something up?** Skip the reading paths and go to `TOPIC-INDEX.md` (claim → exact file and section) or `questions/00-INDEX.md` (the cards, with the evidence and responses already assembled). See **Finding Things Fast** below.
 
 ---
 
@@ -89,11 +89,11 @@ The actual published site is still built and served from `mr-pronoia/jesus-site/
 
 ## What's In podcast-archive
 
-Three transcript collections:
+The three collections the repo started with (more have been added since; `podcast-archive/README.md` lists them all, with current counts):
 
-- **`the-jesus-way/`** — The Jesus Way podcast (Aaron Abke & James Benefico). **65 episodes**, covering Yeshua's true mission, the Moses Scroll, the Two Ways, Essene origins, the Saturn cult, Christ consciousness, the Jesus diet, the Mary rediscovery, NDE life reviews, refuting the rapture, the Trinity debunked, Swedenborg, the Nazarene practices, James rejected Paul, and more. One gap: episode 045 has captions disabled at the source and needs manual transcription.
+- **`the-jesus-way/`** — The Jesus Way podcast (Aaron Abke & James Benefico), 65-plus episodes, covering Yeshua's true mission, the Moses Scroll, the Two Ways, Essene origins, the Saturn cult, Christ consciousness, the Jesus diet, the Mary rediscovery, NDE life reviews, refuting the rapture, the Trinity debunked, Swedenborg, the Nazarene practices, James rejected Paul, and more. One gap: episode 045 has captions disabled at the source and needs manual transcription.
 - **`dr-tabor/`** — Dr. James Tabor's "Paul" YouTube playlist, **77 videos**. The most processed set here: each file carries a summary, key teachings, scripture citations, scholars cited, and quotable moments, *plus* the full raw transcript. See `podcast-archive/dr-tabor/00-overview.md` for the thematic index.
-- **`kameron-waters/`** — Kam Waters' channel (Christspiracy, The Way Skool), **7 videos** — the complete channel. One is in Spanish and kept in the original.
+- **`kameron-waters/`** — Kam Waters' channel (Christspiracy, The Way Skool), plus guest appearances. One is in Spanish and kept in the original.
 
 **These are auto-generated captions, not polished episodes.** They contain typos, mangled names, and garbled Hebrew/Greek. Treat them as **pointers, not proof** — good for finding which thread to pull, never quoted as a source. Trace anything you want to stand behind back to a primary text first.
 
@@ -106,7 +106,7 @@ See `podcast-archive/README.md` for the full episode list and `podcast-archive/t
 Three purpose-built entry points, in this order:
 
 1. **`TOPIC-INDEX.md`** (repo root) — the routing table. A claim or question comes in, you find the row, you open one file at the named section. ~117 entries across nine topic clusters plus the primary texts. Every path and section anchor verified.
-2. **`questions/`** — **14 cards on the hard questions**: the claim, the strongest primary-source evidence, the questions people actually raise with honest responses, the whole thing in one sentence, and go-deeper paths. Start at `questions/00-INDEX.md`. **Read `questions/CITATION-NOTES.md` before quoting anything** — it logs three citations found to be fabricated or reversed in our own research, plus a do-not-use list.
+2. **`questions/`** — **the cards on the hard questions**: the claim, the strongest primary-source evidence, the questions people actually raise with honest responses, the whole thing in one sentence, and go-deeper paths. Start at `questions/00-INDEX.md`. **Read `questions/CITATION-NOTES.md` before quoting anything** — it logs three citations found to be fabricated or reversed in our own research, plus a do-not-use list.
 3. **`scripts/semantic-search.py`** — semantic (meaning-based) search across the whole repo via Gemini embeddings, for when a question comes from an angle the index doesn't anticipate. One-time setup in `scripts/README.md`.
 
 For live use — a conversation, a recording, a public Q&A — `questions/LIVE-SETUP.md` has the session warm-up prompt and the two-model pattern.

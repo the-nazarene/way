@@ -25,12 +25,12 @@ God's first dietary instruction to humanity is entirely plant-based. No animal p
 
 Flesh consumption does not appear until after the Flood (Genesis 9:3), when God permits Noah to eat "every moving thing that liveth." The biblical structure is clear: plant-based eating belongs to the original, uncorrupted state. Meat-eating belongs to the fallen world.
 
-### St. Jerome's Reading (c. 380 CE)
+### St. Jerome's Reading (393 CE)
 
 St. Jerome, the church father who translated the Bible into Latin (the Vulgate), drew the obvious conclusion:
 
 > "Jesus joined the end with the beginning so we are no longer allowed to eat animal flesh."
-> -- St. Jerome, *Against Jovinianus*, Book 1
+> -- St. Jerome, *Against Jovinianus* 1.18
 
 Jerome read the arc of scripture as a return to Eden. If the Kingdom of Heaven restores the original state, and the original state was plant-based, then followers of Jesus should eat accordingly. Jerome was not a marginal figure -- he was one of the four original Doctors of the Western Church.
 
@@ -66,8 +66,8 @@ This is not an ambiguous teaching. Jesus explicitly places mercy above the sacri
 
 The Gospel of the Ebionites -- a Jewish-Christian gospel known only through Epiphanius's quotations -- contains a variant of the Last Supper that does not appear in the Greek gospels:
 
-> "I have no desire to eat the flesh of this Passover lamb with you."
-> -- Gospel of the Ebionites, quoted in Epiphanius, *Panarion* 30.22.4 (c. 375 CE)
+> "I have not longed with longing to eat meat this Passover with you."
+> -- the Ebionites' alteration of Luke 22:15, quoted by Epiphanius, *Panarion* 30,22,4 (c. 375 CE; trans. Wescoe), who says they "added the adverb 'not'" and wrote in "meat" (30,22,5)
 
 **Attribute this carefully.** Three points an informed critic will raise, and all three are fair:
 
@@ -89,7 +89,7 @@ At the Last Supper, Jesus replaces the Passover lamb with bread and wine (Matthe
 
 The most powerful single piece of evidence: Jesus's own brother was a lifelong vegetarian.
 
-> "He drank no wine or strong drink, nor did he eat meat."
+> "He drank no wine nor strong drink, nor did he eat flesh."
 > -- Hegesippus (2nd century CE), preserved in Eusebius, *Church History* 2.23
 
 Hegesippus specifies that James practiced this "from his mother's womb" -- meaning this was not a personal choice adopted later in life but the household practice of the family in which Jesus was raised. If James was vegetarian from birth, raised by the same parents, in the same home, following the same traditions, the implication for Jesus's own diet is direct.
@@ -114,10 +114,10 @@ That sentence is **not in the Clementine Homilies.** Searching the full text ret
 **Use these instead — both verified verbatim in `Incoming/clementine-homilies-full-text.md`:**
 
 > "...my manner of life, that I use only bread and olives, and rarely pot-herbs."
-> -- *Clementine Homilies* 12.6 (line 7208); double-attested at *Recognitions* 7.6, "I live on bread alone, with olives, and seldom even with pot-herbs" (line 7929)
+> -- *Clementine Homilies* 12.6; double-attested at *Recognitions* 7.6, "I live on bread alone, with olives, and seldom even with pot-herbs" (search `Incoming/clementine-recognitions-full-text.md` for "bread alone, with olives")
 
 > "...to abstain from the table of devils, not to taste dead flesh, not to touch blood."
-> -- *Clementine Homilies* 7.4 (line 4946)
+> -- *Clementine Homilies* 7.4
 
 The Clementine literature presents Peter living on bread and olives. While the Clementine texts are pseudepigraphical (attributed to Clement of Rome but written later), they preserve traditions associated with Jewish Christianity -- the wing of the early church closest to Jesus's original community.
 
@@ -136,10 +136,10 @@ Peter's emphatic "never" -- decades after Jesus's ministry -- indicates a lifelo
 
 ### Eusebius -- The Blanket Statement
 
-> "The twelve apostles embraced abstinence from wine and meat."
-> -- Eusebius, *Demonstratio Evangelica*, Book 3 (c. 313 CE)
+> "they embraced and persevered in a strenuous and a laborious life, with fasting and abstinence from wine and meat"
+> -- Eusebius, *Demonstratio Evangelica* 3.5 (c. 313 CE, trans. Ferrar), of "the disciples of Jesus"
 
-Eusebius is not a minor source. He is called "the Father of Church History." His statement is not qualified or hedged -- he attributes vegetarianism to all twelve apostles as a group.
+Eusebius is not a minor source. He is called "the Father of Church History." He says this of the disciples of Jesus as a group, as part of a description of their ascetic way of life.
 
 ---
 
@@ -149,12 +149,14 @@ Eusebius is not a minor source. He is called "the Father of Church History." His
 
 After the fall of Jerusalem in 70 CE, the surviving members of the original Jewish Christian community -- Jesus's own sect -- continued under two related names: the Nazarenes and the Ebionites ("the poor ones," from Hebrew *evyonim*).
 
-Epiphanius describes their practices:
+Epiphanius describes the Ebionites' practice:
 
-> "Though they were Jews who kept all the Jewish observances, they would not offer sacrifice or eat meat. In their eyes it was unlawful to eat meat or make sacrifices with it. They claimed these books [mandating sacrifice] are forgeries."
-> -- Epiphanius, *Panarion* Ch. 18 (c. 375 CE)
+> "...since Ebion himself and the Ebionites abstain from these things entirely." [animate creatures, meats, and "every other food prepared from flesh"]
+> -- Epiphanius, *Panarion* 30,15,3 (c. 375 CE; trans. Wescoe)
 
-These communities claimed direct apostolic succession through James the Just and the relatives of Jesus. They used the Hebrew Gospel of Matthew. They rejected Paul's authority. And they were vegetarian.
+Epiphanius is a hostile witness here: the same sentence accuses the Ebionites of "telling lies against Peter" by giving him the same diet. He says nothing about the diet of the Nazoraeans (*Panarion* 29). The sentence often quoted at this point, "among them it was unlawful to eat meat or to offer sacrifice" (18,1,4), is about the Nasaraeans, a Jewish sect he dates before Christ (29,6,1).
+
+These communities claimed direct apostolic succession through James the Just and the relatives of Jesus. They used the Hebrew Gospel of Matthew. They rejected Paul's authority. And the Ebionites were vegetarian.
 
 The institutional church eventually declared them heretics -- but they represented the most direct surviving link to Jesus's original community.
 
@@ -183,10 +185,10 @@ Writing to Emperor Trajan about Christians in Bithynia, Pliny describes early Ch
 
 ### Epiphanius on Continuity
 
-> "This sect of Nazarenes is to be found in Berea near Pella... since all the disciples had settled in Pella after their removal from Jerusalem, Christ having told them to abandon Jerusalem... It was from this that the Nazarene sect had its origin."
-> -- Epiphanius, *Panarion* (c. 375 CE)
+> "This sect of the Nazoraeans is found at Beroea in the region of Coele Syria, in the Decapolis in the district of Pella, and in Bashanitis, at a place named Kokabe ... For from there it took its beginning, after all the disciples had moved from Jerusalem and were living at Pella, since Christ had told them to leave Jerusalem and withdraw on account of the siege that was coming upon it. ... From that point the sect of the Nazoraeans had its beginning."
+> -- Epiphanius, *Panarion* 29,7,7-8 (c. 375 CE; trans. Wescoe)
 
-Epiphanius traces the Nazarenes directly to the original disciples. The vegetarian sect was not a later deviation -- it was the continuation of the community Jesus founded.
+Epiphanius traces the Nazarenes directly to the original disciples. The sect was not a later deviation -- it was the continuation of the community Jesus founded.
 
 ---
 
@@ -196,13 +198,13 @@ The most common objection to a vegetarian Jesus is that the Gospels describe him
 
 Several lines of evidence complicate the standard reading:
 
-**The Loaves Tradition:** Mark 8:19-21, in which Jesus explains the meaning of the feeding miracles, references only the loaves -- not the fish. "Do you not yet understand about the loaves?" The fish are absent from the interpretive explanation.
+**The Loaves Tradition:** When Jesus recalls the feeding miracles in Mark 8:19-21, he names only the loaves -- not the fish -- and ends, "How is it that ye do not understand?" (8:21, KJV). The same holds where the feedings are recalled elsewhere: Mark 6:52 ("they considered not the miracle of the loaves"), Matthew 16:9-10 and John 6:13. The feeding accounts themselves do include the fish: they are handed out with the loaves (Mark 6:41, 8:7; John 6:11), and in Mark the leftovers are "twelve baskets full of the fragments, and of the fishes" (Mark 6:43, KJV). The loaves-only point rests on the recollections, not on the accounts.
 
 **The Ichthys Acronym:** The Greek word *ichthys* (fish) was used as an acronym by early Christians: *Iesous Christos Theou Yios Soter* (Jesus Christ, Son of God, Savior). The "fish" in some passages may carry symbolic rather than literal meaning -- the early church clearly used fish imagery as a theological symbol, not a dietary reference.
 
-**Textual Variants:** Luke 24:42 -- the resurrected Jesus eating broiled fish -- does not appear in the earliest manuscripts with the same consistency as other passages. Some manuscripts add "and a honeycomb," suggesting the text was in flux.
+**Textual Variants:** In Luke 24:42 -- the resurrected Jesus eating broiled fish -- the fish is in both texts we hold, the Westcott-Hort Greek and the KJV. What varies is the honeycomb: the KJV adds "and of an honeycomb," which Westcott-Hort does not have.
 
-**The Syriac Tradition:** Luke 21:34 in the Syriac Peshitta reads: "Do not let your heart be hardened by eating of flesh and intoxication of wine" -- a variant not present in the Greek text, but preserved in one of the oldest Bible translation traditions.
+**The Syriac Tradition:** Luke 21:34 in the Syriac Peshitta reads: "Do not let your heart be hardened by eating of flesh and intoxication of wine" -- the Syriac's rendering of the Greek *κραιπάλῃ* ("surfeiting" in the KJV). The Greek verse is present and undisputed; this is a translation choice in one of the oldest Bible translation traditions, not a different text.
 
 This is not to claim certainty about what Jesus ate or did not eat. It is to note that the "Jesus ate fish" argument is less straightforward than it appears, and that the earliest layers of the tradition show signs of later editorial addition.
 
@@ -255,11 +257,11 @@ The convergence is significant. These traditions developed across different cent
 | **Clement of Alexandria** | c. 200 CE | Church father | Matthew ate seeds, nuts, fruits, vegetables -- no flesh |
 | **Acts of Thomas** | 1st-2nd century CE | Early Christian text | Thomas: continual fasting, abstained from flesh |
 | **Clementine Homilies** | 2nd-3rd century CE | Jewish Christian text | Peter lives on "bread and olives, and rarely pot-herbs" (*Hom.* 12.6, double-attested at *Rec.* 7.6); believers are "to abstain from the table of devils, not to taste dead flesh, not to touch blood" (*Hom.* 7.4). **Both verified verbatim.** The "as polluting as heathen worship of devils" line formerly in this row is **fabricated** — see the retraction in the Peter section above. |
-| **Eusebius** | c. 313 CE | Father of Church History | "The twelve apostles embraced abstinence from wine and meat" |
+| **Eusebius** | c. 313 CE | Father of Church History | The disciples of Jesus lived "with fasting and abstinence from wine and meat" (*DE* 3.5, Ferrar) |
 | **Council of Ancyra** | 314 CE | Church council canon | Forced priests to at least taste meat -- proving widespread abstention |
-| **Gospel of the Ebionites** | Quoted 4th c. (Epiphanius, *Panarion* 30.22.4) | Jewish Christian gospel, known only via a hostile witness who calls this reading their alteration | "I have no desire to eat the flesh of this Passover lamb" -- evidence of Ebionite belief, not of Jesus's words |
-| **St. Jerome** | c. 380 CE | Doctor of the Church | "Jesus joined the end with the beginning -- no more animal flesh" |
-| **Epiphanius** | c. 375 CE | Church father | Nazarenes/Ebionites: vegetarian, anti-sacrifice, direct apostolic succession |
+| **Gospel of the Ebionites** | Quoted 4th c. (Epiphanius, *Panarion* 30.22.4) | Jewish Christian gospel, known only via a hostile witness who calls this reading their alteration | "I have not longed with longing to eat meat this Passover with you" (trans. Wescoe) -- evidence of Ebionite belief, not of Jesus's words |
+| **St. Jerome** | 393 CE | Doctor of the Church | "Jesus joined the end with the beginning -- no more animal flesh" |
+| **Epiphanius** | c. 375 CE | Church father | Ebionites: vegetarian (*Panarion* 30,15,3). Nazoraeans: Torah-observant, Hebrew Matthew (29,7,5; 29,9,4); nothing on diet; descended from the disciples at Pella (29,7,8) |
 
 ---
 
@@ -271,7 +273,7 @@ No single piece of evidence proves that Jesus was vegetarian. But the cumulative
 2. **Jesus's own actions** disrupted the sacrifice system and replaced the Passover lamb with bread and wine.
 3. **Jesus's own family** was vegetarian -- James the Just, from the same household, never ate meat.
 4. **Jesus's closest followers** -- Matthew, Thomas, Peter, and all twelve apostles according to Eusebius -- abstained from meat.
-5. **Jesus's surviving community** -- the Nazarenes and Ebionites who claimed direct succession -- were vegetarian and considered meat-eating unlawful.
+5. **Jesus's surviving community** -- the Ebionites, who claimed direct succession -- were vegetarian (Epiphanius, *Panarion* 30,15,3). Epiphanius says nothing about the Nazoraeans' diet.
 6. **The institutional church** had to *force* clergy to eat meat in 314 CE, proving the vegetarian practice was widespread among early Christians.
 
 The evidence does not come from a single source or a single century. It spans canonical scripture, church fathers, church councils, and the practices of the community with the strongest claim to continuity with Jesus's original movement. The case is not fringe. It is hiding in plain sight.
@@ -298,8 +300,8 @@ The evidence does not come from a single source or a single century. It spans ca
 - **Hegesippus** (2nd century CE) -- James the Just testimony, preserved in Eusebius, *Church History* 2.23
 - **Clement of Alexandria** (c. 150-215 CE) -- *Paedagogus* 2.1 (Matthew's diet)
 - **Eusebius of Caesarea** (c. 263-339 CE) -- *Demonstratio Evangelica*, Book 3 (apostolic abstinence); *Church History* (Flight to Pella; Hegesippus preservation)
-- **St. Jerome** (c. 347-420 CE) -- *Against Jovinianus*, Book 1; Letter 75 ("The Nazarenes also reject animal food"); references to Hebrew Gospel of Matthew
-- **Epiphanius of Salamis** (c. 310-403 CE) -- *Panarion* Ch. 18, 29, 30 (Nazarene and Ebionite beliefs and practices)
+- **St. Jerome** (c. 347-420 CE) -- *Against Jovinianus* 1.18; references to Hebrew Gospel of Matthew
+- **Epiphanius of Salamis** (c. 310-403 CE) -- *Panarion* 18 (Nasaraeans), 29 (Nazoraeans), 30 (Ebionites), trans. Craig Wescoe, `Incoming/epiphanius-panarion-book-1-full-text.md`
 - **St. John Chrysostom** (c. 349-407 CE) -- On the saints' gentleness toward all creatures
 - **Clementine Homilies** (2nd-3rd century CE) -- 12.6 (Peter's diet: bread, olives, rarely pot-herbs) and 7.4 ("not to taste dead flesh, not to touch blood"); both verified verbatim in `Incoming/clementine-homilies-full-text.md`. Note 7.8 defines "the table of devils" as the Acts 15 list, which is a regulatory rather than abstentionist reading -- concede it rather than be shown it.
 - **Acts of Thomas** (1st-2nd century CE) -- Thomas's dietary practice

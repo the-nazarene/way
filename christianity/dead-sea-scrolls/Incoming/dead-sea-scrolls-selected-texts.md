@@ -377,11 +377,11 @@ The document has three sections:
 
 The community followed a **364-day solar calendar**, dividing the year into four seasons of 91 days each (13 weeks). This meant festivals always fell on the same day of the week every year.
 
-The Jerusalem Temple used a **354-day lunar calendar** (the same basic system in use in Judaism today).
+The Jerusalem Temple used a **lunisolar calendar**: lunar months, about 354 days in an ordinary year, with a month added in some years to keep pace with the sun (the same basic system in use in Judaism today).
 
 This is not a minor liturgical preference. If you are on a different calendar, your festivals fall on different days. You cannot worship at the Temple on the correct days. The calendar difference made the Essenes' participation in Temple worship impossible -- they considered the Temple's festival dates to be wrong, which meant the Temple sacrifices were being offered on the wrong days, which meant they were invalid.
 
-**Why this matters:** This is the single most concrete reason the Essenes separated from mainstream Judaism. It was not vague theological disagreement. It was: "You are celebrating Passover on the wrong day. Your sacrifices are invalid. We cannot participate in a system that violates God's calendar." Some scholars have argued that the discrepancy between the Synoptic Gospels and John's Gospel about the date of the Last Supper (was it a Passover meal or not?) may be explained by Jesus following the Essene solar calendar rather than the official lunar calendar.
+**Why this matters:** This is the single most concrete reason the Essenes separated from mainstream Judaism. It was not vague theological disagreement. It was the charge that the Temple was celebrating Passover on the wrong day, that its sacrifices were therefore invalid, and that the community could not participate in a system that violated God's calendar. Some scholars have argued that the discrepancy between the Synoptic Gospels and John's Gospel about the date of the Last Supper (was it a Passover meal or not?) may be explained by Jesus following the Essene solar calendar rather than the official lunisolar calendar.
 
 #### The Halakhic Disagreements (Section B)
 
@@ -403,7 +403,7 @@ The epilogue contains the bombshell:
 
 > "We have written to you some of the works of the Law [*miqsat ma'ase ha-torah*], those which we determined would be beneficial for you and your people." (4QMMT C 26-27, WAC)
 
-This is the **only known use of the Hebrew phrase *ma'ase ha-torah*  outside the New Testament.** It is the exact Hebrew equivalent of Paul's Greek phrase *erga nomou* -- "works of the law" -- which appears in Galatians 2:16, Romans 3:20, and Romans 3:28.
+This has been described as the **only known use of the Hebrew phrase *ma'ase ha-torah*** in ancient Jewish writing; other possible occurrences in the scrolls (4Q174; 1QS 5:21, 6:18) are debated and have not been checked here. The New Testament has the phrase only in Greek. It is the exact Hebrew equivalent of Paul's Greek phrase *erga nomou* -- "works of the law" -- which appears in Galatians 2:16, Romans 3:20, and Romans 3:28.
 
 Paul's famous declaration: "We know that a person is not justified by the works of the law [*erga nomou*] but through faith in Jesus Christ" (Galatians 2:16).
 

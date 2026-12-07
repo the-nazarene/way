@@ -24,7 +24,7 @@ His own words. Look them up.
 
 ### How are you saved?
 
-**Jesus:** "If you want to enter eternal life, **keep the commandments**." — [Matthew 19:17](../jesus-site-reference/source/docs/what-jesus-taught.md#keep-the-commandments)
+**Jesus:** "If you want to enter life, **keep the commandments**." — [Matthew 19:17](../jesus-site-reference/source/docs/what-jesus-taught.md#keep-the-commandments)
 
 **The church:** Confess Jesus as Lord, believe he died for your sins, accept the blood sacrifice.
 
@@ -92,7 +92,7 @@ Don't take our word for any of this. The texts are available. The translations e
 1. **[The Gospel of Thomas](gospel-of-thomas-cliff-notes.md)** — 114 sayings. Just his words. No Paul.
 2. **[The Dead Sea Scrolls](dead-sea-scrolls/00-overview.md)** — The community Jesus came from.
 3. **[The Ethiopian Bible](ethiopian-bible/00-overview.md)** — The canon Rome didn't control.
-4. **The Upanishads** — "The divine is within you" — 800 years before Jesus.
+4. **The Upanishads** — The divine is within you — 800 years before Jesus.
 5. **The Tao Te Ching** — The Way that can't be named — 500 years before Jesus.
 
 **Read the red. Then read everything else. See for yourself.**

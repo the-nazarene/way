@@ -47,9 +47,11 @@ This is the section that gave Jesus his most-used self-designation. The "Son of 
 
 > *"He shall be a staff to the righteous whereon to stay themselves and not fall, and he shall be the light of the Gentiles, and the hope of those who are troubled of heart. All who dwell on earth shall fall down and worship before him."* — 1 Enoch 48:4-5
 
-**The Judgment Scene (1 Enoch 45:3):**
+**The Judgment Scene (1 Enoch 45:3; 61:8):**
 
-> *"On that day, the Elect One will sit to judge on the throne of glory which is the throne of the Lord of Spirits himself."*
+> *"On that day Mine Elect One shall sit on the throne of glory / And shall try their works"* — 1 Enoch 45:3
+
+> *"And the Lord of Spirits placed the Elect one on the throne of glory."* — 1 Enoch 61:8
 
 **The Reversal (1 Enoch 46:4-5):**
 
@@ -82,15 +84,15 @@ The most structured eschatological vision in 1 Enoch. Human history divided into
 | **1** | Enoch's birth; "judgment and righteousness endure" | Creation |
 | **2** | Great evil arises; the Flood; Noahic Covenant | Pre-Flood |
 | **3** | Abraham ("plant of righteousness") and Moses ("eternal plant") | Patriarchs |
-| **4** | Written law established "as a fence" | Pentateuch era |
+| **4** | "A law for all generations and an enclosure shall be made for them" | Pentateuch era |
 | **5** | "A house and a kingdom" — the Davidic kingdom | Monarchy |
 | **6** | Kingdom burns, people "blindfolded," chosen root dispersed | Exile |
 | **7** | Apostate generation with criminal deeds | Pre-Maccabean/Hasmonean |
 | **8** | Week of righteousness; a house built "in glory forevermore" | Future |
-| **9** | Righteous judgment; sinners "written off for eternal destruction" | Future |
-| **10** | Angels execute final judgment; "the old heaven will pass away and a new heaven will appear" | End |
+| **9** | Righteous judgment; "the world shall be written down for destruction" | Future |
+| **10** | Angels execute final judgment; "the first heaven shall depart and pass away, / And a new heaven shall appear" | End |
 
-After the ten weeks: an unending period where sin ceases to exist. **A new heaven appears.** This parallels Isaiah 66:17-25 and Revelation 21:1.
+After the ten weeks: an unending period where sin ceases to exist. **A new heaven appears.** This parallels Isaiah 65:17-25 and Revelation 21:1.
 
 **The vision is linear and total.** History moves toward a single climactic judgment and renewal. No gap. No parenthesis. No dispensational framework dividing Israel from the Church. No secret phase-one event before a phase-two event. One arc: creation to corruption to judgment to renewal.
 
@@ -188,7 +190,7 @@ After describing Abraham's death, the chapter provides a prophetic arc of human 
 - "All their days they shall complete and live in peace and in joy, and there shall be no Satan nor any evil destroyer" (23:29)
 - The Lord executes judgment and shows mercy
 
-**The theological model:** The messianic kingdom is **gradually realized on earth**, with the transformation of physical nature going hand in hand with the ethical transformation of humanity until there is a new heaven and a new earth. Sin and pain disappear. People live to 1,000 years in happiness and peace. After death, blessed immortality in the spirit world.
+**The theological model (R.H. Charles's summary in his introduction, not the text of Jubilees):** The messianic kingdom is **gradually realized on earth**, with the transformation of physical nature going hand in hand with the ethical transformation of humanity until there is a new heaven and a new earth. Sin and pain disappear. People live to 1,000 years in happiness and peace. After death, blessed immortality in the spirit world.
 
 **This is the polar opposite of dispensationalist eschatology.** In Jubilees:
 - Transformation happens **on earth**, not by escape from earth
@@ -244,7 +246,7 @@ American dispensational eschatology is **speculative and predictive.** It reads 
 ### Contradiction 1: The Law
 
 - **Dispensationalism:** The law was a temporary dispensation that ended with Christ's death. Believers are "not under the law, but under grace" (Paul, Romans 6:14).
-- **Ethiopian texts:** The law is eternal. "For this law there is no limit of days, for it is for ever" (Jubilees 6:32). The Shepherd of Hermas says "keep the commandments and you will live to God" — 39 references to keeping commandments vs. 1 mention of grace.
+- **Ethiopian texts:** The law is eternal. "For this law there is no limit of days, for it is for ever" (Jubilees 6:32). The Shepherd of Hermas says "keep the commandments and you will live to God" — the word "commandment(s)" appears 80 times in its body text, the word "grace" once.
 
 ### Contradiction 2: Judgment by Deeds vs. Faith Alone
 
@@ -274,7 +276,7 @@ American dispensational eschatology is **speculative and predictive.** It reads 
 ### Contradiction 7: Gradual Transformation vs. Catastrophic Rupture
 
 - **Dispensationalism:** The end comes suddenly — rapture, tribulation, Armageddon, millennium. Catastrophic discontinuity.
-- **Jubilees 23:** The messianic kingdom is "gradually realized on earth, with the transformation of physical nature going hand in hand with the ethical transformation of man." Continuous, participatory, evolutionary.
+- **Jubilees 23, as R.H. Charles summarizes it in his introduction:** the messianic kingdom is gradually realized on earth, with the transformation of physical nature going hand in hand with the ethical transformation of man. Continuous, participatory, evolutionary.
 
 ---
 

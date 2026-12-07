@@ -8,7 +8,7 @@
 
 ## The Question Everyone Asks
 
-With 45,000+ Christian denominations worldwide, the question is inevitable: which one is closest to what Jesus and his first followers actually believed and practiced?
+With thousands of Christian denominations worldwide, the question is inevitable: which one is closest to what Jesus and his first followers actually believed and practiced?
 
 The answer is not Catholic, not Protestant, and not Evangelical. Based on the historical evidence, **Eastern Orthodoxy** — despite its own institutional problems — preserves more of the original framework than any other major denomination. The reason comes down to one word: **theosis.**
 

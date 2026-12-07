@@ -2,7 +2,7 @@
 
 **Date:** 2026-03-12
 **Type:** Research synthesis
-**Sources:** John 10:10–11 (Greek: θύω / thuo); Hosea 6:6; Matthew 9:13, 12:7; Isaiah 66:3; Psalm 51:16–17; Genesis 1:29 (pre-fall diet); Epiphanius — *Panarion* 18 (Nazarene anti-sacrifice stance); Clementine Homilies (anti-sacrifice theology); Hegesippus — fragments on James the Just (in Eusebius *Church History* 2.23); Jeremiah 7:22 ("I did not command sacrifices"); Liddell-Scott-Jones Greek Lexicon — entry for θύω
+**Sources:** John 10:10–11 (Greek: θύω / thuo); Hosea 6:6; Matthew 9:13, 12:7; Isaiah 66:3; Psalm 51:16–17; Genesis 1:29 (pre-fall diet); Epiphanius — *Panarion* 18 (Nasaraean anti-sacrifice stance); Clementine Homilies (anti-sacrifice theology); Hegesippus — fragments on James the Just (in Eusebius *Church History* 2.23); Jeremiah 7:22 ("I did not command sacrifices"); Liddell-Scott-Jones Greek Lexicon — entry for θύω
 
 ---
 
@@ -12,7 +12,7 @@ In John 10:10, Jesus says:
 
 > "The thief comes only to steal and kill and destroy. I came that they may have life, and have it abundantly."
 
-Most English readers pass over this verse without noticing what's hiding in the Greek. The word translated "kill" is **θύω** (*thuo*) — and it does not mean ordinary killing.
+Most English readers pass over this verse without noticing what's hiding in the Greek. The word translated "kill" is **θύω** (*thuo*) — and it does not only mean ordinary killing.
 
 ### What θύω Actually Means
 
@@ -22,9 +22,11 @@ The Liddell-Scott-Jones Greek Lexicon — the standard reference for ancient Gre
 2. **To slaughter** — specifically in a ritual or sacrificial context
 3. **To celebrate with sacrifices** — to perform a sacrificial feast
 
-The word for ordinary killing in Greek is ἀποκτείνω (*apokteino*). If the author of John's Gospel meant generic killing, that word was available. Instead, the text uses a word that specifically denotes **ritual sacrifice.**
+The word for ordinary killing in Greek is ἀποκτείνω (*apokteino*). If the author of John's Gospel meant generic killing, that word was available. Instead, the text uses a word that can denote **ritual sacrifice.**
 
-This means John 10:10 more precisely reads:
+**Qualification.** θύω is not limited to sacrifice. LSJ also carries plain "slaughter, kill," and the New Testament uses the word that way: the fatted calf (Luke 15:23, KJV "kill it"), Peter's vision (Acts 10:13, "kill, and eat") and the passover that "must be killed" (Luke 22:7). John 10's own picture is a thief butchering a sheep. So "sacrifice" is a possible reading of John 10:10, not the only one, and `../questions/CITATION-NOTES.md` rates it a footnote-level observation.
+
+On that reading, John 10:10 says:
 
 > "The thief comes only to steal and **sacrifice** and destroy. I came that they may have life, and have it abundantly."
 
@@ -88,9 +90,9 @@ Jesus's anti-sacrifice stance wasn't invention — it was the culmination of a p
 
 ## The Nazarene Connection
 
-The Nazarene sect — the pre-existing Jewish movement Jesus emerged from — held opposition to animal sacrifice as a core belief:
+The Nasaraeans, a pre-Christian Transjordan sect Epiphanius describes (*Panarion* 18), held opposition to animal sacrifice as a core belief:
 
-> "Though they were Jews who kept all the Jewish observances, they would not offer sacrifice or eat meat. In their eyes it was unlawful to eat meat or make sacrifices with it. They claimed these books [mandating sacrifice] are forgeries." — Epiphanius, *Panarion* 18
+> "being Jews, they keep all the observances of the Jews, yet they would not offer sacrifice or partake of anything that has life; among them it was unlawful to eat meat or to offer sacrifice. For they used to say that these books are fabricated and that none of these things was done by the fathers." — Epiphanius, *Panarion* 18,1,4 (trans. Wescoe)
 
 The Clementine Homilies elaborate the theological basis:
 

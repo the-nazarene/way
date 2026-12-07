@@ -30,7 +30,7 @@ Anyone who teaches a different gospel — even an angel — is cursed. This incl
 
 > **"When Cephas came to Antioch, I opposed him to his face, because he stood condemned."** — Galatians 2:11
 
-Paul publicly confronted Peter — the man Jesus called "the rock on which I will build my church" (Matthew 16:18) — and called him a hypocrite for following Jewish dietary laws when other Jews were watching.
+Paul publicly confronted Peter — the man to whom Jesus said "upon this rock I will build my church" (Matthew 16:18, KJV) — and called him a hypocrite for following Jewish dietary laws when other Jews were watching.
 
 Peter was doing what Jesus's brother [James](the-paul-problem.md) — the leader of the Jerusalem church — told him to do. Paul overruled both of them based on his own authority.
 

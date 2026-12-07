@@ -1,6 +1,6 @@
 # How a 1,900-Year-Old Protest Letter Became America's Prediction of the End of the World
 
-The Book of Revelation was not written by Jesus. It was not written by the apostle John. It was written around 95 CE by a Jewish-Christian prophet named John of Patmos — a man exiled to a small island in the Aegean Sea for refusing to worship the Roman emperor. He wrote in a well-established genre called apocalyptic literature: coded political protest against empire, using symbols his first-century audience would have immediately recognized. The Beast was Rome. The number 666 was Nero Caesar. Babylon was the imperial capital sitting on seven hills. For 1,800 years, the vast majority of Christians understood this. Then, in the 1830s, a man named John Nelson Darby invented an entirely new way to read Revelation — as a literal prediction of future events, including a "rapture" that would remove believers from Earth before a period of tribulation. In 1909, a man with a criminal record for forgery embedded Darby's system into the footnotes of a study Bible that sold ten million copies. Within a century, this fringe theology had captured American evangelicalism, shaped U.S. foreign policy, and convinced millions of Christians that the end of the world was not only coming — but that they were supposed to welcome it.
+The Book of Revelation was not written by Jesus. It was not written by the apostle John. It was written around 95 CE by a Jewish-Christian prophet named John of Patmos — a man on a small island in the Aegean Sea, probably exiled there for refusing to worship the Roman emperor (he says only that he was on Patmos "for the word of God, and for the testimony of Jesus Christ," Revelation 1:9, KJV). He wrote in a well-established genre called apocalyptic literature: coded political protest against empire, using symbols his first-century audience would have immediately recognized. The Beast was Rome. The number 666 was Nero Caesar. Babylon was the imperial capital sitting on seven hills. For 1,800 years, the vast majority of Christians understood this. Then, in the 1830s, a man named John Nelson Darby invented an entirely new way to read Revelation — as a literal prediction of future events, including a "rapture" that would remove believers from Earth before a period of tribulation. In 1909, a man once indicted for forgery embedded Darby's system into the footnotes of a study Bible that sold ten million copies. Within a century, this fringe theology had captured American evangelicalism, shaped U.S. foreign policy, and convinced millions of Christians that the end of the world was not only coming — but that they were supposed to welcome it.
 
 This is the story of how that happened.
 
@@ -13,7 +13,7 @@ The author identifies himself four times simply as "John" (Revelation 1:1, 1:4, 
 The earliest challenge to apostolic authorship came from **Dionysius of Alexandria** (c. 248 CE), a bishop and student of Origen. Dionysius conducted what may be the first linguistic analysis in Christian history. He compared the Greek of Revelation with the Gospel of John and the Epistles of John and found:
 
 - **Different vocabulary** — Revelation uses rough, sometimes grammatically incorrect Greek; the Gospel is polished and philosophical
-- **Different theology** — the Gospel never mentions "the Apocalypse" or prophecy; Revelation never uses the Gospel's key terms like "light," "truth," "grace," or "life"
+- **Different theology** — the Gospel never mentions "the Apocalypse" or prophecy; the Gospel and the Epistle share key phrases like "the life," "the light," "truth," and "grace," while Revelation, in his judgment, is "almost, so to speak, without even a syllable in common with them" (Eusebius, *Church History* 7.25.21-22, McGiffert)
 - **Different self-identification** — the Gospel author never names himself; the Revelation author names himself repeatedly
 
 Dionysius concluded: "I think he was some other one of those in Asia, since it is said that there were two tombs in Ephesus, each bearing the name of John." He was identifying what scholars now call **John the Elder** — a separate figure from the apostle.
@@ -92,7 +92,7 @@ The figure in Revelation 17 — drunk on "the blood of the saints" — represent
 
 ### The Mark of the Beast = Roman Economic Participation
 
-Revelation 13:17: *"No one could buy or sell unless they had the mark."*
+Revelation 13:17 (KJV): *"And that no man might buy or sell, save he that had the mark, or the name of the beast, or the number of his name."*
 
 In Roman Asia Minor, participation in trade guilds required offering sacrifices to patron gods and the emperor. Christians who refused were shut out of economic life. The "mark" was not a barcode or a microchip. It was the social and economic cost of refusing to participate in the imperial cult. You could conform and eat, or you could resist and starve.
 
@@ -151,7 +151,7 @@ The **Eastern Orthodox Church** has always read Revelation symbolically and litu
 
 He placed Revelation last in his New Testament, along with Hebrews, James, and Jude — books he considered of secondary value. He later softened his position but never embraced it with enthusiasm.
 
-**John Calvin** — who wrote commentaries on every single New Testament book — **never wrote a commentary on Revelation.** He is the only major Reformer to simply skip it. Whether by choice or circumstance, the result is the same: the architect of Reformed theology left Revelation without formal commentary.
+**John Calvin** — who wrote commentaries on nearly every New Testament book (all but 2 John, 3 John, and Revelation) — **never wrote a commentary on Revelation.** He is the only major Reformer to simply skip it. Whether by choice or circumstance, the result is the same: the architect of Reformed theology left Revelation without formal commentary.
 
 The Reformers who did engage Revelation generally read it through a **historicist** lens — seeing the pope or the Catholic Church as the "antichrist" figure, not a future world leader. This was polemic, not prophecy.
 

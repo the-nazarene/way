@@ -18,7 +18,7 @@ Post-resurrection scenes across three books, and the content of the commission i
 **Luke 24:46-47 — own it, don't lead with it.** A well-read Christian will raise this verse before we do: *"Thus it is written, that the Christ should suffer and on the third day rise from the dead, and that repentance for the forgiveness of sins should be proclaimed in his name to all nations"* — with Luke 24:26 behind it ("Was it not necessary that the Messiah should suffer these things?"). Concede the obvious half: Luke's risen Jesus does read the suffering as scripturally necessary, and Luke is writing in a milieu where that reading is already established. Then read the rest of the sentence. What gets *proclaimed* is **repentance** for the forgiveness of sins. Not belief in a transaction, not assent to a mechanism, not a doctrine of substitution — a change of life. Luke 24:47 is the earliest statement of the commission's content in that gospel, and its content is repentance. "Necessary that he suffer" and "therefore believe his death paid your debt" are two different claims, and Luke only makes the first one.
 
 ### 2. He answered the salvation question before the cross existed as a doctrine
-> "If you want to enter eternal life, keep the commandments." — Matthew 19:17 (parallels: Mark 10:17–19; Luke 18:18–20)
+> "If you want to enter life, keep the commandments." — Matthew 19:17 (parallels: Mark 10:17–19; Luke 18:18–20)
 
 A condition anyone in any century can meet. No historical event has to be verified first. Whatever happened Easter morning, this answer stands or falls on its own.
 

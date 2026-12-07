@@ -4,7 +4,7 @@
 
 ---
 
-Edmond Bordeaux Szekely was a Hungarian-born philologist who claimed to have discovered an ancient Aramaic manuscript in the Vatican Secret Archives in 1923 and an Old Slavonic version in the Royal Archives of the Habsburgs. He published *The Essene Gospel of Peace* in stages from 1937 to 1981 (four books total). The text presents Jesus teaching a nature-based, vegetarian, body-honoring spirituality centered on communion with the "Earthly Mother" and "Heavenly Father."
+Edmond Bordeaux Szekely was a Hungarian-born philologist who claimed to have discovered an ancient Aramaic manuscript in the Vatican Secret Archives in 1923 and an Old Slavonic version in the Royal Archives of the Habsburgs. He published *The Essene Gospel of Peace* in stages from 1928 to 1981 (four books total; by his own account Book One first appeared in 1928, and the English version in 1937). The text presents Jesus teaching a nature-based, vegetarian, body-honoring spirituality centered on communion with the "Earthly Mother" and "Heavenly Father."
 
 The text became enormously influential in natural health, raw food, and holistic living movements. Its ideas about fasting, vegetarianism, sunlight therapy, and nature communion resonate with millions of readers regardless of the provenance question.
 
@@ -73,7 +73,7 @@ Key criticisms:
 - The "Earthly Mother" theology has no parallel in any verified Essene, Jewish, or early Christian text.
 - Szekely's other works include books on cosmotherapy, raw food diets, and various alternative health topics -- the Essene Gospel conveniently validates all of these interests.
 
-**Per Florentino Garcia Martinez** (Dead Sea Scrolls scholar, University of Groningen): "There is absolutely no evidence to support the claim that the Essene Gospel of Peace is an ancient text."
+**Per Florentino Garcia Martinez** (Dead Sea Scrolls scholar, University of Groningen), there is absolutely no evidence to support the claim that the Essene Gospel of Peace is an ancient text.
 
 ### The Counterargument
 
@@ -94,9 +94,9 @@ Here is where it gets interesting. While the Essene Gospel itself is almost cert
 
 | Source | Date | What It Says | Verification |
 |--------|------|-------------|-------------|
-| **Hegesippus** (via Eusebius, *Church History* 2.23) | 2nd century CE | James the Just "drank no wine or strong drink, nor did he eat meat" | Verified ancient source. Eusebius is a primary historian. |
+| **Hegesippus** (via Eusebius, *Church History* 2.23) | 2nd century CE | James the Just "drank no wine nor strong drink, nor did he eat flesh" | Verified ancient source. Eusebius is a primary historian. |
 | **Clement of Alexandria** (*Stromata* 7.6, *Paedagogus* 2.1) | ~200 CE | "It is far better to be happy than to have a demon dwelling within us -- and happiness is found in the practice of virtue. The eating of flesh is not a natural practice." | Verified. Clement is a Church Father. |
-| **Clementine Homilies** (Homily 8, 12, 15) | 2nd-4th century CE | Peter is portrayed as vegetarian: "I live on olives and bread, to which I rarely add vegetables." | Verified ancient text. Attribution debated but text is real. |
+| **Clementine Homilies** (Homily 8, 12, 15) | 2nd-4th century CE | Peter is portrayed as vegetarian: "I use only bread and olives, and rarely pot-herbs" (*Hom.* 12.6). | Verified ancient text. Attribution debated but text is real. |
 | **Acts of Thomas** | Early 3rd century CE | Thomas eats only bread, salt, and water. Vegetarianism presented as apostolic practice. | Verified Syriac Christian text. |
 | **Epiphanius** (*Panarion*) | 4th century CE | Documents the Ebionites as vegetarian and anti-sacrifice. | Verified. Epiphanius is hostile to them but documents their practices. |
 | **Josephus** (*Jewish War* 2.8.2-13, *Antiquities* 18.1.5) | 1st century CE | Documents Essene communal living, simple diet, purification rituals. | Verified. Josephus is a primary historical source. |
@@ -157,15 +157,15 @@ Szekely may have synthesized authentic threads into a text he then attributed to
 
 | Book | Published | Content |
 |------|-----------|---------|
-| Book 1 | 1937 | Jesus's teachings on nature, diet, healing. The most widely read. |
+| Book 1 | 1928 by his own account (English version 1937) | Jesus's teachings on nature, diet, healing. The most widely read. |
 | Book 2 | 1974 | Meditations on the Earthly Mother and Heavenly Father. |
 | Book 3 | 1977 | The Essene community's practices and daily life. |
 | Book 4 | 1981 | Deeper cosmological teachings. |
 
 Book 1 is the essential one. Books 2-4 are progressively more speculative and less widely cited.
 
-**For the full text of Book 1:** see `../esoteric-knowledge/christianity/Incoming/essene-gospel-of-peace-book-1-full-text.md`
-**For cliff notes:** see `../esoteric-knowledge/christianity/essene-gospel-of-peace-cliff-notes.md`
+**For the full text of Book 1:** see `../christianity/Incoming/essene-gospel-of-peace-book-1-full-text.md`
+**For cliff notes:** see `../christianity/essene-gospel-of-peace-cliff-notes.md`
 
 ---
 

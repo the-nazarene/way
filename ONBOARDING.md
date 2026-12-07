@@ -50,7 +50,7 @@ Two reasons we built it this way. First, an AI assistant can read the whole thin
 
 The files are plain text, so anything opens them. But [Obsidian](https://obsidian.md) is free and makes the whole collection genuinely pleasant to browse.
 
-Download it, choose **"Open folder as vault,"** and point it at the repo folder. You get the folder tree in a sidebar, properly rendered text instead of raw `#` symbols, instant full-text search across all 281 files, and the `[[links]]` between files become clickable.
+Download it, choose **"Open folder as vault,"** and point it at the repo folder. You get the folder tree in a sidebar, properly rendered text instead of raw `#` symbols, instant full-text search across all the files, and the `[[links]]` between files become clickable.
 
 What you're looking at in that sidebar is *literally the folder structure on your hard drive* — the same thing you'd see in File Explorer. Nothing is hidden in a database. That's the whole point of building it this way.
 
@@ -125,22 +125,22 @@ This matters more than it sounds. A verification pass in October 2026 found thre
 
 ## 5. What's already in here
 
-281 files, about 16 MB of text. The primary sources are the backbone — these are full texts, not summaries.
+Well over a thousand files now. The primary sources are the backbone — these are full texts, not summaries.
 
 | Collection | Contents |
 |---|---|
 | **Primary texts** | Gospel of Thomas, the Didache, the Clementine Homilies *and* Recognitions (both complete), a Q-source reconstruction, Dead Sea Scrolls selections, the Gospel of Philip, the Apocryphon of John |
 | **Ethiopian canon** | 1 Enoch, Jubilees, Meqabyan, the Shepherd of Hermas, the Didascalia, the Epistula Apostolorum |
 | **Research & analysis** | ~60 files — blood atonement, the Trinity's construction, the rapture's 1830s origin, the Essene–Nazarene lineage, the Moses Scroll, James the Just, textual-criticism deep dives |
-| **The questions** | 14 cards on the hard questions — the evidence, the pushback people raise, and honest responses — plus a claim-to-file index for fast lookup |
+| **The questions** | The cards on the hard questions — the evidence, the pushback people raise, and honest responses — plus a claim-to-file index for fast lookup |
 
 And the transcript archive — raw material for finding threads:
 
 | Source | Scope | Notes |
 |---|---|---|
-| **The Jesus Way** — Aaron Abke & James Benefico | 65 episodes | Complete. One gap: ep. 045 has captions disabled at the source. |
+| **The Jesus Way** — Aaron Abke & James Benefico | 65-plus episodes | One gap: ep. 045 has captions disabled at the source. |
 | **Dr. James Tabor** — his "Paul" playlist | 77 videos | The most processed set here — each file carries a summary, key teachings, scripture citations and scholars cited *plus* the raw transcript. |
-| **Kam Waters** — Christspiracy / The Way Skool | 7 videos | Complete channel. One is in Spanish and kept in the original. |
+| **Kam Waters** — Christspiracy / The Way Skool | His channel's videos, plus guest appearances | One is in Spanish and kept in the original. |
 
 ### How we treat transcripts
 

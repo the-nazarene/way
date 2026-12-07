@@ -21,7 +21,7 @@ Admitió tener "un mensajero de Satanás" en su carne (2 Corintios 12:7). Chocó
 | **¿Cómo te salvas?** | "Guarda los mandamientos" (Mat 19:17); "Perdonad, y seréis perdonados" (Luc 6:37) | "Si confesares con tu boca que Jesús es el Señor, y creyeres en tu corazón que Dios le levantó de los muertos, serás salvo" (Rom 10:9) | Sigue a Pablo |
 | **¿Dónde está el Reino?** | "Dentro de vosotros" (Luc 17:21); ya aquí, invisible | Evento futuro — arrebatados en el aire (1 Tes 4:15-17) | Sigue a Pablo |
 | **¿Qué importa — la vida o la muerte?** | Las enseñanzas y la práctica de Jesús | La muerte y resurrección (1 Cor 15:3-4) | Sigue a Pablo |
-| **La Ley** | "No vine para abrogar sino para cumplir" (Mat 5:17) | "El fin de la ley es Cristo" (Rom 10:4); la ley es una "maldición" (Gál 3:13) | Sigue a Pablo |
+| **La Ley** | "No vine para abrogar sino para cumplir" (Mat 5:17) | "El fin de la ley es Cristo" (Rom 10:4); "la maldición de la ley" (Gál 3:13) | Sigue a Pablo |
 | **El Perdón** | Perdonó pecados directamente, sin sangre (Luc 7:47) | "Sin derramamiento de sangre no se hace remisión" (Heb 9:22) | Sigue a Pablo |
 | **El Juicio** | "Pagará a cada uno conforme a sus obras" (Mat 16:27) | "Justificado por la fe sin las obras de la ley" (Rom 3:28) | Sigue a Pablo |
 | **El Ritual** | El ritual vacío es dañino; transformación interior sobre observancia | Introduce nuevos rituales (Eucaristía como cuerpo/sangre, bautismo en la muerte de Cristo) | Sigue a Pablo |
