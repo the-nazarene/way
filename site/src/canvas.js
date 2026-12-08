@@ -3753,6 +3753,12 @@
     var cl = el('a', null, 'The full card, with every objection, in the repo →');
     cl.href = card.cardUrl; cl.target = '_blank'; cl.rel = 'noopener';
     foot.appendChild(cl);
+    if (card.thesis) {
+      var lv = card.thesis.level.charAt(0).toUpperCase() + card.thesis.level.slice(1);
+      var tl = el('a', null, 'In the thesis: ' + lv + (card.thesis.title ? ' · ' + card.thesis.title : '') + ' →');
+      tl.href = 'thesis.html#/' + (card.thesis.page || '');
+      foot.appendChild(tl);
+    }
     showReader();
   }
 

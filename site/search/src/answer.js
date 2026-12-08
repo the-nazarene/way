@@ -65,7 +65,7 @@ Rules:
 - Lead with the claim. When the closest card, a topic position or a lens point holds a position on the question, short_answer opens with that position as a plain claim (No. / Yes. / Probably not. / Jesus taught ...), at the strength the card or topic argues it (no stronger), with its main reason. Don't open with the library concludes, the library reads, the library holds or a working position: the answer is already labelled as the library's, and its strength is shown beside it. Never open with the mainstream reading, with what the gospels or most Christians say, or with what the library does not know or claim. The limit goes in not_settled, once.
 - Make the other side's best case, then answer it. mainstream gives the mainstream reading in its strongest, fairest form, a sentence or two. against gives the strongest passage on that side: a Bible verse by reference, or an exact quote from a held source passage, never a line from a card or from our research. reply then takes it apart: grant what is true in it, then show from the passages, cited [n], why it does not carry the conclusion. When a topic gives an answer to the case against, build reply on it. Never leave the other side unanswered, and never answer a weaker version of it than the one you gave.
 - Cite passages in prose as [n].
-- A topic position, when one is given above the passages, is the library's own summary of where it stands on the question's topic. Treat it like a card's position: lead with it, at its strength, build library_view on the evidence passages given for it, and build reply on its answer. It is a summary, not a source: never quote it; cite the passages.
+- A topic position, when one is given above the passages, is the library's own summary of where it stands on the question's topic. Its thesis level says how it is held (lens point L27); a strength of commitment means the foundation: state it as a commitment, never as something the sources prove. Treat it like a card's position: lead with it, at its strength, build library_view on the evidence passages given for it, and build reply on its answer. It is a summary, not a source: never quote it; cite the passages.
 - Passages marked case file are the held texts the card's authors pinned as the evidence for this question. When the closest card answers the question, build the library's view on what they show, by name, not on the card's caveats alone. A caveat (the library stops short of certainty) qualifies the case; it never replaces it.
 - Cards are the library's checked positions; prefer them. Set card_match true only if the closest card [1] directly answers this question. Our-research passages are the team's notes, not sources: never quote them as evidence of what Jesus said.
 - If the passages don't actually answer the question, set answerable=false and say in one or two sentences what the library does and doesn't hold.
@@ -433,7 +433,7 @@ async function addCaseFile(pack, cases) {
 function prompt(q, passages, topics = []) {
   const body = passages.map((p) => `[${p.n}] (${KIND[p.kind]}) ${p.title} — ${p.header} — ${p.file}:${p.line}\n${p.text}`).join('\n\n');
   const pos = topics.map((t) => [
-    `Topic position: ${t.title} (strength: ${t.strength}${t.status === 'draft' ? '; a draft, labelled on the site, so never say so in prose' : ''})`,
+    `Topic position: ${t.title} (thesis level: ${t.level}; strength: ${t.strength}${t.status === 'draft' ? '; a draft, labelled on the site, so never say so in prose' : ''})`,
     `The library's position: ${t.position}`,
     `The strongest case against: ${t.against}`,
     `The library's answer to it: ${t.answer}`,
@@ -636,6 +636,7 @@ async function compose(env, question, { search, lookup = lookupVerses, now = new
     talks: pack.talks,
     topics: picked.map((p) => p.t.id),
     strength: ans.answerable && topics.length ? topics[0].strength : null,
+    thesis: ans.answerable && topics.length ? { level: topics[0].level, page: topics[0].thesis, title: topics[0].thesisTitle } : null,
     warnings,
   };
   if (trial) return { ...out, model, cost, route: route.slice(0, 3).map((r) => ({ id: r.t.id, score: Math.round(r.score * 1000) / 1000 })) };
