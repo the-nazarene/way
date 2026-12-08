@@ -160,8 +160,32 @@ def resolve_repo(src, problems):
             "open": REPO_URL + src["path"]}
 
 
+def thesis_places():
+    """Where each card sits in the thesis: card slug -> {level, page, title}.
+    POSITIONS.md is the one place that says it (the first topic that names the
+    card), and thesis.html gives the page's title."""
+    pages = dict(re.findall(r"^P\['([a-z-]+)'\] = \{ level:'[^']*', title:'([^']*)'", (ROOT / "site" / "src" / "thesis.html").read_text(encoding="utf-8"), re.M))
+    places = {}
+    for block in re.split(r"^## ", (ROOT / "POSITIONS.md").read_text(encoding="utf-8"), flags=re.M)[1:]:
+        f = dict(re.findall(r"^- (status|level|thesis): *(.+)$", block, re.M))
+        if f.get("status", "").startswith("card ") and f.get("level"):
+            page = f.get("thesis", "")
+            places.setdefault(f["status"].split()[1], {"level": f["level"], "page": page, "title": pages.get(page, "")})
+    return places
+
+
+THESIS_PLACES = None
+
+
 def build_card(card, problems):
+    global THESIS_PLACES
+    if THESIS_PLACES is None:
+        THESIS_PLACES = thesis_places()
     out = dict(card)
+    if card["slug"] in THESIS_PLACES:
+        out["thesis"] = THESIS_PLACES[card["slug"]]
+    else:
+        problems.append(f"{card['slug']}: no topic in POSITIONS.md places this card in the thesis")
     out["sources"] = []
     for src in card["sources"]:
         s = dict(src)

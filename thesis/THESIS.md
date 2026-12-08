@@ -54,7 +54,8 @@ Earliest sources first. Fair to the sources, strong on the position: state the c
 | `site/src/thesis.html` | The one page above, with the full case behind every line |
 | `site/search/src/lens.js` (L24 to L27) | The foundation, how it meets the evidence, the decree and the rule, and the levels: read by the search bar's answer model before every answer |
 | `CLAUDE.md`, "Core Thesis" | A pointer here, so every AI session starts from this |
-| `POSITIONS.md` | Not yet tied to the levels. Diet is still rated `leans` there; this thesis rates the people around Jesus `strong` and Jesus himself open |
-| `site/data/cards/` | Not yet linked back to the thesis |
+| `POSITIONS.md` | Every topic carries its `level` here and the thesis page behind it. The foundation is its own topic (`golden-rule`, strength `commitment`); the people around Jesus are their own topic (`table`, `strong`); Jesus's own diet stays `leans`, with exactly what he ate left open |
+| The cards (`site/data/cards/`) | Each card on the site links to its place in the thesis. The link is worked out from `POSITIONS.md` at build time, so the card files themselves don't change |
+| Search answers | Each answer shows its strength and links to its place in the thesis |
 
 **Decided 2026-12-08 (Matt):** the diet evidence for the people around and after Jesus is graded strong; Luke 10:8 stays "no full answer yet"; and the page says plainly where the foundation goes further than the cards.

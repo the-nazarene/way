@@ -106,6 +106,15 @@
     }
   }
 
+  // Where a card or an answer sits in the thesis (thesis/THESIS.md): its
+  // level, and the page behind it on the thesis page when there is one.
+  function thesisLink(t) {
+    var level = t.level.charAt(0).toUpperCase() + t.level.slice(1);
+    var a = el('a', null, level + (t.title ? ' · ' + t.title : '') + ' →');
+    a.href = 'thesis.html#/' + (t.page || '');
+    return a;
+  }
+
   function renderCard(card) {
     current = card;
     document.title = card.question + ' · The Way';
@@ -120,6 +129,10 @@
     var a = el('a', null, card.card);
     a.href = card.cardUrl; a.target = '_blank'; a.rel = 'noopener';
     see.appendChild(a);
+    if (card.thesis) {
+      see.appendChild(document.createTextNode(' · IN THE THESIS: '));
+      see.appendChild(thesisLink(card.thesis));
+    }
 
     $('folderTab').textContent = 'CASE ' + card.call.replace('Q ', '') + ' · ' + card.drawer;
     $('qtext').textContent = card.question;
@@ -568,6 +581,7 @@
     strong: 'Strong case',
     leans: 'Leans this way, short of proof',
     open: 'Open question: the library’s best reading',
+    commitment: 'A commitment the library holds, not a finding',
   };
 
   function labelled(label, text, passages) {
@@ -672,7 +686,14 @@
     } else {
       box.appendChild(el('p', 'ans-label', res.label || ''));
       box.appendChild(el('p', 'ans-short', a.short_answer));
-      if (STRENGTH[res.strength]) box.appendChild(el('p', 'ans-strength', STRENGTH[res.strength]));
+      if (STRENGTH[res.strength]) {
+        var st = el('p', 'ans-strength', STRENGTH[res.strength]);
+        if (res.thesis && res.thesis.level) {
+          st.appendChild(document.createTextNode(' · In the thesis: '));
+          st.appendChild(thesisLink(res.thesis));
+        }
+        box.appendChild(st);
+      }
       (a.jesus_words || []).forEach(function (w) { box.appendChild(quoted(w)); });
       // The library's case, then the other side at its best, then the
       // library's answer to it.

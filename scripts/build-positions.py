@@ -13,7 +13,8 @@ Checks (the build fails on any):
     a held primary text (an Incoming/ folder, gnosticism/, the Ethiopian texts);
   - every research pointer names a real file and a real heading in it;
   - position, against, answer and limit carry no quotation marks;
-  - strength is strong, leans or open;
+  - strength is strong, leans, open or (the foundation only) commitment;
+  - level is a level of the thesis, and thesis names a page on the thesis page;
   - a card topic names a card that exists.
 
 A topic marked "held back" is checked but not given to the model.
@@ -32,7 +33,14 @@ OUT = ROOT / 'site' / 'search' / 'src' / 'positions.js'
 HELD = re.compile(r'(^|/)(Incoming|gnosticism|ethiopian-bible)/')
 QUOTES = re.compile(r'["“”]')
 SNIPPET = 700
-STRENGTHS = ('strong', 'leans', 'open')
+STRENGTHS = ('strong', 'leans', 'open', 'commitment')
+LEVEL = re.compile(r'^(foundation|cornerstone [1-7]|finding|open)$')
+THESIS_PAGE = ROOT / 'site' / 'src' / 'thesis.html'
+
+
+def thesis_pages():
+    """The pages behind the thesis one-pager: slug -> title."""
+    return dict(re.findall(r"^P\['([a-z-]+)'\] = \{ level:'[^']*', title:'([^']*)'", THESIS_PAGE.read_text(encoding='utf-8'), re.M))
 
 
 def norm(s):
@@ -69,7 +77,7 @@ def parse(md):
             continue
         if cur is None:
             continue
-        m = re.match(r'- (status|strength|asks|position|against|answer|limit|evidence|research):\s*(.*)$', line)
+        m = re.match(r'- (status|strength|level|thesis|asks|position|against|answer|limit|evidence|research):\s*(.*)$', line)
         if m:
             field = m[1]
             if field in ('evidence', 'research'):
@@ -88,6 +96,7 @@ def build():
     problems = []
     topics = parse(SRC.read_text(encoding='utf-8'))
     cards = {p.stem for p in (ROOT / 'questions').glob('*.md')}
+    pages = thesis_pages()
     seen = set()
     out = []
     for t in topics:
@@ -95,7 +104,7 @@ def build():
         if t['id'] in seen:
             problems.append(f'{where}: id used twice')
         seen.add(t['id'])
-        for f in ('status', 'strength', 'asks', 'position', 'against', 'answer', 'limit'):
+        for f in ('status', 'strength', 'level', 'asks', 'position', 'against', 'answer', 'limit'):
             if not t.get(f):
                 problems.append(f'{where}: no {f}')
         status = t.get('status', '')
@@ -107,7 +116,14 @@ def build():
         elif status not in ('draft', 'approved', 'held back'):
             problems.append(f'{where}: status must be "card <slug>", "approved", "draft" or "held back"')
         if t.get('strength') and t['strength'] not in STRENGTHS:
-            problems.append(f'{where}: strength must be strong, leans or open')
+            problems.append(f'{where}: strength must be strong, leans, open or commitment')
+        level = t.get('level', '')
+        if level and not LEVEL.match(level):
+            problems.append(f'{where}: level must be foundation, cornerstone 1 to 7, finding or open')
+        if (t.get('strength') == 'commitment') != (level == 'foundation'):
+            problems.append(f'{where}: commitment is the strength of the foundation, and only of the foundation')
+        if t.get('thesis') and t['thesis'] not in pages:
+            problems.append(f"{where}: no page '{t['thesis']}' in site/src/thesis.html")
         for f in ('position', 'against', 'answer', 'limit'):
             if QUOTES.search(t.get(f, '')):
                 problems.append(f'{where}: quotation marks in {f}')
@@ -152,7 +168,8 @@ def build():
             continue
         out.append({
             'id': t['id'], 'title': t['title'], 'status': 'card' if card else status, 'card': card,
-            'strength': t.get('strength', ''), 'asks': t.get('asks', ''), 'position': t.get('position', ''),
+            'strength': t.get('strength', ''), 'level': level, 'thesis': t.get('thesis', ''),
+            'thesisTitle': pages.get(t.get('thesis', ''), ''), 'asks': t.get('asks', ''), 'position': t.get('position', ''),
             'against': t.get('against', ''), 'answer': t.get('answer', ''), 'limit': t.get('limit', ''), 'evidence': evidence, 'research': research,
         })
     return out, problems

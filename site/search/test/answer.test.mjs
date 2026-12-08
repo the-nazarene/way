@@ -300,7 +300,8 @@ test('POSITIONS: every topic has a strength, a position, a case against, an answ
   assert.ok(POSITIONS.length > 0);
   for (const t of POSITIONS) {
     for (const f of ['asks', 'position', 'against', 'answer', 'limit']) assert.ok(t[f], `${t.id} has no ${f}`);
-    assert.ok(['strong', 'leans', 'open'].includes(t.strength), `${t.id} strength`);
+    assert.ok(['strong', 'leans', 'open', 'commitment'].includes(t.strength), `${t.id} strength`);
+    assert.match(t.level, /^(foundation|cornerstone [1-7]|finding|open)$/, `${t.id} level`);
     assert.ok(!/["\u201c\u201d]/.test(t.position + t.against + t.answer + t.limit), `${t.id} has quotation marks`);
     assert.ok(!/^the library (concludes|reads|treats|judges)/i.test(t.position), `${t.id} opens with the library, not the claim`);
     assert.ok(t.evidence.length && t.evidence.every((e) => e.text.includes(e.phrase.replace(/\s+/g, ' '))), `${t.id} evidence`);
