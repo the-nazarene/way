@@ -2,8 +2,9 @@
 
 One letter-size page to print and post: "What did Jesus actually teach?", five
 questions, our answer, the verse for and the verse against (KJV). The site
-serves the finished PDF at `nazareneway.com/flyer.pdf` (the **print a flyer**
-link in the header); this folder holds its source.
+serves the finished PDF at `nazareneway.com/flyer.pdf`, from the flyers page
+(`site/src/flyers.html`, the **print a flyer** link in the header); this folder
+holds its source. The thesis flyer is in `print/thesis-flyer/`.
 
 - `flyer.html` is the source. `qr-site.svg` points to nazareneway.com and
   `qr-git.svg` to github.com/the-nazarene/way.
