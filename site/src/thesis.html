@@ -38,6 +38,8 @@
   .label { font:700 12px var(--type); letter-spacing:.16em; text-transform:uppercase; margin:22px 0 4px; }
   blockquote { margin:10px 0; padding:10px 14px; background:var(--soft); border-left:5px solid #000; }
   blockquote cite { display:block; font:500 13px var(--type); letter-spacing:.04em; margin-top:4px; font-style:normal; color:var(--muted); }
+  .toc { display:flex; flex-wrap:wrap; gap:6px 14px; font:700 12px var(--type); letter-spacing:.1em; text-transform:uppercase; border-top:2px solid #000; border-bottom:2px solid #000; padding:8px 0; }
+  .toc a { color:#000; }
   .against { border:2px dashed #000; padding:4px 16px 10px; margin:22px 0; }
   .todo { background:#fff4a0; padding:8px 12px; font-size:14px; margin:18px 0; }
   .deeper a { color:#000; }
@@ -101,26 +103,87 @@ const HOME = `
 /* ---------- Depth pages (built from the merged draft + POSITIONS.md) ---------- */
 const P = {};
 
-P['golden-rule'] = { level:'Foundation', title:'The rule and the decree', src:'Merged draft §1-2', body:`
+P['golden-rule'] = { level:'Foundation', title:'The rule and the decree', src:'The merged draft §1-2, deepened from the held texts, Dec 8', body:`
+<p>This is the floor everything else stands on. It goes step by step: the rule, the rule before Jesus and in him, the decree, where the two meet, the step we take to animals, and what cuts against it. Every quotation is word for word from a text the library holds.</p>
+<p class="toc"><a href="#/golden-rule" data-sec="s-rule">1 · The rule</a> <a href="#/golden-rule" data-sec="s-older">2 · Older than the church</a> <a href="#/golden-rule" data-sec="s-decree">3 · The decree</a> <a href="#/golden-rule" data-sec="s-meet">4 · Where they meet</a> <a href="#/golden-rule" data-sec="s-animals">5 · The step to animals</a> <a href="#/golden-rule" data-sec="s-against">6 · What cuts against it</a></p>
+
+<h3 id="s-rule">1 · The rule</h3>
 <p class="label">Finding · strong</p>
-<p>Jesus sums up the Law in two commands, and gives the test for the second.</p>
-${q('On these two commandments hang all the law and the prophets.','Matthew 22:40, KJV')}
-${q('all things whatsoever ye would that men should do to you, do ye even so to them: for this is the law and the prophets','Matthew 7:12, KJV')}
-<p>The first community also taught it in the negative. The Didache opens with it:</p>
-${q('whatever you want people to refrain from doing to you, you must not do to them','Didache 1.2, Richardson')}
-<p class="label">Commitment</p>
-<p>The Gospels state that rule about people. We do not stop it at the edge of our own species. An animal does not want to be killed, so we don't kill it.</p>
-<h3>The decree, in four places</h3>
+<p>Asked for the greatest commandment, Jesus gives two, and hangs everything on them:</p>
+${q(`On these two commandments hang all the law and the prophets.`,`Matthew 22:40, KJV`)}
+<p>Then he gives the test for the second, in plain terms anyone can apply:</p>
+${q(`Therefore all things whatsoever ye would that men should do to you, do ye even so to them: for this is the law and the prophets.`,`Matthew 7:12, KJV`)}
+${q(`And as ye would that men should do to you, do ye also to them likewise.`,`Luke 6:31, KJV`)}
+<p>The oldest church manual opens with the same two commands, and states the rule in its other form, as a limit:</p>
+${q(`Now, this is the way of life: "First, you must love God who made you, and second, your neighbor as yourself." And whatever you want people to refrain from doing to you, you must not do to them.`,`Didache 1.2, Richardson`)}
+<p>The positive form tells you what to give. The negative form tells you where to stop. The second is the one the first community wrote its rules from.</p>
+
+<h3 id="s-older">2 · Older than the church</h3>
+<p class="label">Finding · strong</p>
+<p>The negative form was Jewish wisdom before Jesus. Tobit, in the Greek Bible of his day:</p>
+${q(`Do that to no man which thou hatest`,`Tobit 4:7h, Brenton (4:15 in most editions) · 2nd-1st century BC`)}
+<p>And Jesus says it in that form too, in the Gospel of Thomas, answering a question about fasting, prayer and diet:</p>
+${q(`Do not tell lies, and do not do what you hate, for all things are plain in the sight of heaven.`,`Gospel of Thomas 6, Lambdin`)}
+<p>So the rule is not a later church summary. It runs from Jewish wisdom, through Jesus, into the first community's handbook.</p>
+
+<h3 id="s-decree">3 · The decree</h3>
 <p class="label">Finding · strong that these rules existed</p>
-<p>The first community's "do not" list survives in four places. Three of the four attach the food rules to the Golden Rule.</p>
-${q('That ye abstain from meats offered to idols, and from blood, and from things strangled, and from fornication','Acts 15:29, KJV · James\'s ruling')}
-${q('abstain from meats offered to idols, and from blood, and from fornication; and whatsoever ye do not wish to be done to you, do not ye to others','Irenaeus, Against Heresies 3.12.14, ANF 1 · the decree as quoted about 180')}
-${q('to abstain from the table of devils, not to taste dead flesh, not to touch blood; to be washed from all pollution... You would not like to be murdered; do not murder another man','Clementine Homilies 7.4, Peterson, ANF 8')}
-<p>These are four different documents, and they are not saying exactly the same thing. Acts regulates blood and idol-meat. Irenaeus's form drops "things strangled" and adds the Golden Rule. The Homilies are later books. We set them side by side because they point the same way, not because they are one text.</p>
-<div class="against"><p class="label">What cuts against it</p><p><b>"Dead flesh" may mean carrion.</b> Homilies 7.8 spells the rule out as "dead carcases... animals which have been suffocated or caught by wild beasts, and... blood." Read strictly, the decree restricts meat and does not ban it. The full ban rests on the evidence in ${L('no-flesh','the people at his table')}.</p></div>
-<p class="label">In plain words</p>
+<p>When Gentiles joined, the Jerusalem church under James sent them a short list. Acts gives it three times:</p>
+${q(`But that we write unto them, that they abstain from pollutions of idols, and from fornication, and from things strangled, and from blood.`,`Acts 15:20, KJV · James's ruling`)}
+${q(`For it seemed good to the Holy Ghost, and to us, to lay upon you no greater burden than these necessary things; That ye abstain from meats offered to idols, and from blood, and from things strangled, and from fornication: from which if ye keep yourselves, ye shall do well.`,`Acts 15:28-29, KJV · the letter`)}
+<p>Acts 21:25 repeats it when Paul returns to Jerusalem. Four centuries later, Epiphanius still holds the decree against the Nazoraeans, the Jewish followers of Jesus:</p>
+${q(`Lay no burden upon them beyond what is necessary: to abstain from blood, and from what is strangled, and from fornication, and from what is sacrificed to idols`,`Epiphanius, Panarion 29,8,6, Wescoe`)}
+<p>The Jewish-Christian books carry the same list in their own words:</p>
+${q(`to abstain from the table of devils, that is, from food offered to idols, from dead carcases, from animals which have been suffocated or caught by wild beasts, and from blood`,`Clementine Homilies 7.8, Peterson, ANF 8`)}
+<p>The Didache keeps only one food line, and leaves the rest open: "Now about food: undertake what you can. But keep strictly away from what is offered to idols" (Didache 6.3, Richardson).</p>
+
+<h3 id="s-meet">4 · Where the decree meets the rule</h3>
+<p class="label">Finding · strong that these texts join them</p>
+<p>Here is the heart of the foundation. Two early witnesses do not keep the decree and the Golden Rule apart. They write them as one rule.</p>
+<p>Irenaeus, about 180, quotes the decree twice, and both times the Golden Rule is inside it. James's judgment:</p>
+${q(`that they do abstain from the vanities of idols, and from fornication, and from blood; and whatsoever they wish not to be done to themselves, let them not do to others`,`Irenaeus, Against Heresies 3.12.14, ANF 1`)}
+<p>And the letter itself:</p>
+${q(`abstain from meats offered to idols, and from blood, and from fornication; and whatsoever ye do not wish to be done to you, do not ye to others`,`Irenaeus, Against Heresies 3.12.14, ANF 1`)}
+<p>Peter in the Clementine Homilies gives the food rules and the Golden Rule in a single breath, and says this is what "the God-fearing Jews have heard," the rule for Gentiles who worshipped Israel's God:</p>
+${q(`to abstain from the table of devils, not to taste dead flesh, not to touch blood; to be washed from all pollution; and the rest in one word,--as the God-fearing Jews have heard, do you also hear, and be of one mind in many bodies; let each man be minded to do to his neighbour those good things he wishes for himself.`,`Clementine Homilies 7.4, Peterson, ANF 8`)}
+<p>Then he shows how to use the rule as a test:</p>
+${q(`You would not like to be murdered; do not murder another man: you would not like your wife to be seduced by another; do not you commit adultery: you would not like any of your things to be stolen from you; steal nothing from another.`,`Clementine Homilies 7.4, Peterson, ANF 8`)}
+<p><b>What this shows:</b> in the stream that came from Jerusalem, the "do not" list and the Golden Rule were read together. The decree is the rule, applied.</p>
+<p class="note">Limits. These are different documents and not one text. Irenaeus's form drops "things strangled"; the Greek of Acts we hold (Westcott-Hort) has no Golden Rule clause. Some manuscripts of Acts (the Western text) are reported to carry the same addition, but the library does not hold that text yet, so we don't quote it. The Homilies are third- or fourth-century books built on older material.</p>
+
+<h3 id="s-animals">5 · The step to animals</h3>
+<p class="label">Commitment · our step, and we say so</p>
+<p>The Gospels, the Didache, Irenaeus and the Homilies all state the rule about people. <b>No text we hold applies the Golden Rule itself to animals.</b> We take that step. An animal does not want to be killed, so we don't kill it. Here is why we think it is the rule's own direction and not something added to it.</p>
+<p><b>The rule is mercy, and Jesus grounds mercy in the Father's.</b></p>
+${q(`Be ye therefore merciful, as your Father also is merciful.`,`Luke 6:36, KJV`)}
+<p><b>And the Father's mercy is not kept to our species.</b></p>
+${q(`The mercy of man is toward his neighbour; but the mercy of the Lord is upon all flesh`,`Sirach 18:13, Brenton`)}
+${q(`his tender mercies are over all his works`,`Psalm 145:9, KJV`)}
+${q(`Are not five sparrows sold for two farthings, and not one of them is forgotten before God?`,`Luke 12:6, KJV`)}
+<p>God's covenant after the flood is made "with every living creature" (Genesis 9:10), and Hosea promises "a covenant for them with the beasts of the field" (Hosea 2:18). The righteous are measured partly by this: "A righteous man regardeth the life of his beast" (Proverbs 12:10, KJV).</p>
+<p><b>The design, and the end, are bloodless.</b></p>
+${q(`And to every beast of the earth, and to every fowl of the air, and to every thing that creepeth upon the earth, wherein there is life, I have given every green herb for meat: and it was so.`,`Genesis 1:30, KJV`)}
+${q(`They shall not hurt nor destroy in all my holy mountain`,`Isaiah 11:9, KJV`)}
+<p>Irenaeus read Isaiah's peace as literal, of real animals: "when the creation is restored, all the animals should obey and be in subjection to man, and revert to the food originally given by God" (Against Heresies 5.33.4, ANF 1).</p>
+<p><b>The Law already crossed the species line, as a training in mercy.</b> Clement of Alexandria, about 200:</p>
+${q(`Thus also it has extended its clemency to the irrational creatures; that from the exercise of humanity in the case of creatures of different species, we might practice among those of the same species a large abundance of it.`,`Clement of Alexandria, Stromata 2.18, Wilson`)}
+<p>That is the closest any text we hold comes to our step. Clement reads it in the other direction (be kind to animals so you'll be kinder to people), but he states the principle: the mercy the Law teaches does not stop at the species line.</p>
+<p><b>The Jewish-Christian stream calls the killing itself the wrong.</b></p>
+${q(`He then who at the first was displeased with the slaughtering of animals, not wishing them to be slain, did not ordain sacrifices as desiring them; nor from the beginning did He require them.`,`Clementine Homilies 3.45, Smith · Peter speaking`)}
+<p>The Homilies make eating animals a fall from nature, a turn "contrary to nature, to the eating of animals" (8.15), and warn that it was "not a long step to the consumption of flesh like their own" (8.16). 1 Enoch says the giants "began to sin against birds, and beasts, and reptiles, and fish" (7:5, Charles): animals are creatures that can be sinned against.</p>
+<p><b>Put together:</b> the rule is mercy; the Father's mercy is upon all flesh; the design is bloodless; and the people who carried the decree called the killing itself displeasing to God. Applying the rule to animals is our inference. We think it is where the rule was always pointing.</p>
+
+<div class="against" id="s-against"><p class="label">6 · What cuts against it, at full strength</p>
+<p><b>Jesus ranks people above animals.</b> "How much then is a man better than a sheep?" (Matthew 12:12, KJV). "ye are of more value than many sparrows" (Matthew 10:31, KJV).</p>
+<p><b>He let the swine die, and he ate and served fish.</b> The herd "ran violently down a steep place into the sea, (they were about two thousand;) and were choked in the sea" (Mark 5:13, KJV). He ate broiled fish (Luke 24:42-43) and served it at the lake: "and giveth them, and fish likewise" (John 21:13, KJV).</p>
+<p><b>Later texts loosen it.</b> Peter's vision: "Rise, Peter; kill, and eat" (Acts 10:13, KJV). Paul: "Doth God take care for oxen?" (1 Corinthians 9:9, KJV). And Genesis 9:3: "Every moving thing that liveth shall be meat for you."</p>
+<p><b>Even our own sources hedge.</b> The Homilies say "it cannot be said to irrational animals, Thou shalt not kill" (10.6), meaning animals can't be given the commandments, and elsewhere call fishes, birds and beasts man's "prey" (3.36). The one reason the Ebionites give for not eating flesh, by their opponent's report, is purity: "because they come from intercourse and the mingling of bodies" (Panarion 30,15,4, Wescoe). And "dead flesh" in the decree may mean carrion (Homilies 7.8, above).</p>
+<p class="label">Our answer</p>
+<p>We concede every one of these texts. "Better than a sheep" argues from lesser to greater: it ranks, it does not exclude, and it assumes the sheep gets pulled out of the pit. Genesis 9:3 we read the way Jesus read another of Moses's permissions: "For the hardness of your heart he wrote you this precept" (Mark 10:5, KJV), with Genesis 1 as the design. The fish we don't explain away. Our commitment does not rest on proving what Jesus ate. It rests on the rule, and on following it where it leads.</p></div>
+
+<h3>In plain words</h3>
 <p>Love God. Love your neighbour. Do nothing to another that you would not want done to you. So do not kill, and do not eat what was killed. Keep clear of blood. Be faithful with your body. Have nothing to do with idols.</p>`,
-deeper:[['Sacrifice, culture and a vegetarian Jesus (case file)', CARD('sacrifice-culture-vegetarian-jesus')]] };
+deeper:[['Sacrifice, culture and a vegetarian Jesus (case file)', CARD('sacrifice-culture-vegetarian-jesus')], ['The Two Ways and the kingdom within (case file)', CARD('two-ways-kingdom-within')], ['The root and what grows from it', '#/the-root'], ['The people at his table ate no flesh', '#/no-flesh'], ['The hardest texts against us', '#/hardest-texts']] };
 
 P['the-root'] = { level:'Foundation', title:'The root and what grows from it', src:'Merged draft §3', body:`
 <p class="label">Finding · strong that the texts say this</p>
@@ -290,6 +353,7 @@ function render(){
 function mapHtml(){
   return `<h2><span>Every page behind this one</span></h2><ul class="map">${ORDER.map(s=>`<li><a href="#/${s}">${P[s].title}</a> <span class="note">· ${P[s].level}</span></li>`).join('')}</ul>`;
 }
+document.addEventListener('click', e => { const a = e.target.closest('a[data-sec]'); if (!a) return; e.preventDefault(); const t = document.getElementById(a.dataset.sec); if (t) t.scrollIntoView({behavior:'smooth'}); });
 window.addEventListener('hashchange', render); render();
 </script>
 </body>
