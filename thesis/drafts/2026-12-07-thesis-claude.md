@@ -1,6 +1,6 @@
-# DRAFT: The Thesis (from Kam's foundation)
+# DRAFT: The Way thesis (Claude)
 
-**Status:** DRAFT for the whole group. Written 2026-12-07 by Claude (Fable 5.2) from `thesis/brief-kameron-foundation-2026-12-07.md`. Not approved, not on the site. Gemini is writing from the same brief. Every quotation was copied from a text the repo holds.
+**Status:** DRAFT for the whole group. Written 2026-12-07 by Claude (Fable 5.2) from `thesis/brief-2026-12-07.md`. Not approved, not on the site. Gemini is writing from the same brief. Every quotation was copied from a text the repo holds.
 **Contributed by:** Kameron Waters (Kam), 2026-12-07 (the foundation and structure)
 
 Two labels run through this page. **Commitment** means what this community holds and practises. **Finding** means what the sources show, at the strength they show it. Findings can change. The commitment is the part Kam says we don't retreat on.

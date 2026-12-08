@@ -10,11 +10,11 @@ What this library argues, in one place: the core message, and how the Jesus of t
 |---|---|---|---|
 | `jesus-site-reference/source/docs/thesis.md` | Matt | May 2026 | The thesis page on jesusactuallysaid.com: "Humanity Has Evolved Past Sacrifice. Christianity Hasn't Caught Up." Uses several claims the cards have since retired |
 | `CLAUDE.md`, "Core Thesis" | Matt and Rex | May 2026 | The five-point working thesis the AI sessions read |
-| `drafts/2026-12-07-general-claude.md` | Claude | 2026-12-07 | Seven claims drawn from `POSITIONS.md`, with a side-by-side against fundamentalism. Written before Kameron's foundation |
-| `brief-kameron-foundation-2026-12-07.md` | Kameron | 2026-12-07 | Kameron's voice messages laying out the foundation, sorted into points, plus the assignment both AI writers were given |
-| `drafts/2026-12-07-kameron-foundation-claude.md` | Claude, from Kameron's brief | 2026-12-07 | First draft from the brief |
-| `drafts/2026-12-07-kameron-foundation-gemini.md` | Gemini, from Kameron's brief | 2026-12-07 | Second draft from the same brief (Gemini had seen Claude's) |
-| **`drafts/2026-12-07-kameron-foundation-merged.md`** | Claude, merging the two | 2026-12-07 | **The one to read and mark up.** A short thesis a visitor reads, then the full case behind it |
+| `drafts/2026-12-07-thesis-claude-first-pass.md` | Claude | 2026-12-07 | Seven claims drawn from `POSITIONS.md`, with a side-by-side against fundamentalism. Written before the brief |
+| `brief-2026-12-07.md` | Kameron | 2026-12-07 | The brief: Kameron's voice messages laying out the foundation, sorted into points, plus the assignment both AI writers were given |
+| `drafts/2026-12-07-thesis-claude.md` | Claude, from the brief | 2026-12-07 | First draft from the brief |
+| `drafts/2026-12-07-thesis-gemini.md` | Gemini, from the brief | 2026-12-07 | Second draft from the same brief (Gemini had seen Claude's) |
+| **`drafts/2026-12-07-thesis-merged.md`** | Claude, merging the two | 2026-12-07 | **The one to read and mark up.** A short thesis a visitor reads, then the full case behind it |
 
 If Matt has other versions that aren't in the repo yet, add them to `drafts/` and to this table.
 
@@ -34,7 +34,7 @@ If Matt has other versions that aren't in the repo yet, add them to `drafts/` an
 
 ## Open decisions
 
-- Whether abstaining from flesh is the mark of being in The Way (Kameron's foundation), which goes further than the cards' "leans."
+- Whether abstaining from flesh is the mark of being in The Way (the brief's foundation), which goes further than the cards' "leans."
 - Which reading of Jesus the page takes: participatory, Jewish-Christian, or both (`LANE-B-DECISIONS.md` B5).
 - How long the public page should be. The merged draft proposes a short thesis of about 250 words for the site, with the full case linked beneath it.
 - Whether the "source code" block in the merged draft goes into the AI's foundation (`POSITIONS.md` and the search answer settings).

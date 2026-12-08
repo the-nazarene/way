@@ -1,6 +1,6 @@
-# DRAFT: The Way — Thesis (Gemini)
+# DRAFT: The Way thesis (Gemini)
 
-**Status:** DRAFT. Written 2026-12-07 by Gemini from `thesis/brief-kameron-foundation-2026-12-07.md`, run by Rex and pasted in as received (formatting restored). Not approved, not on the site. Gemini had the repo bundle, which already contained Claude's draft from the same brief, so the two are not fully independent. All 22 quotations not shared with Claude's draft were checked against the held texts on 2026-12-07 and found word for word.
+**Status:** DRAFT. Written 2026-12-07 by Gemini from `thesis/brief-2026-12-07.md`, run by Rex and pasted in as received (formatting restored). Not approved, not on the site. Gemini had the repo bundle, which already contained Claude's draft from the same brief, so the two are not fully independent. All 22 quotations not shared with Claude's draft were checked against the held texts on 2026-12-07 and found word for word.
 **Contributed by:** Kameron Waters (Kam), 2026-12-07 (the foundation and structure); Rex, 2026-12-07 (the Gemini run)
 
 ---

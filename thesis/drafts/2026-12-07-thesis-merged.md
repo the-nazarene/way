@@ -1,6 +1,6 @@
-# DRAFT: The Thesis (merged)
+# DRAFT: The Way thesis (merged)
 
-**Status:** DRAFT for the whole group. Merged 2026-12-07 by Claude (Fable 5.2) from the Claude and Gemini drafts in this folder, both written from `thesis/brief-kameron-foundation-2026-12-07.md`. Not approved, not on the site. Every quotation was checked word for word against a text the repo holds.
+**Status:** DRAFT for the whole group. Merged 2026-12-07 by Claude (Fable 5.2) from the Claude and Gemini drafts in this folder, both written from `thesis/brief-2026-12-07.md`. Not approved, not on the site. Every quotation was checked word for word against a text the repo holds.
 **Contributed by:** Kameron Waters (Kam), 2026-12-07 (the foundation and structure)
 
 The page has two parts. **The short thesis** is what a visitor reads. **The full case** is what stands behind it.
