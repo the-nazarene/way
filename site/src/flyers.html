@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Way · Print a flyer</title>
+<meta name="description" content="Two one-page flyers to print and post. Help more people read what Jesus actually said, and decide for themselves.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Narrow:wght@500;700&family=Inter:wght@400;500;700&display=swap">
+<style>
+  :root { --muted:#555; --soft:#f2f2ee; --head:'Anton',Impact,sans-serif; --type:'Archivo Narrow','Arial Narrow',sans-serif; --body:'Inter','Helvetica Neue',Arial,sans-serif; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:#fff; color:#000; font:16px/1.6 var(--body); }
+  .top { display:flex; justify-content:space-between; align-items:center; padding:12px 24px; border-bottom:3px solid #000; }
+  .brand { font-family:var(--head); font-size:24px; text-transform:uppercase; text-decoration:none; color:#000; }
+  .brand b { font-weight:400; background:#000; color:#fff; padding:0 8px 2px; display:inline-block; transform:rotate(-2deg); }
+  .nav { display:flex; gap:18px; font:700 12px var(--type); letter-spacing:.16em; text-transform:uppercase; } .nav a { color:#000; text-decoration:none; }
+  main { max-width:900px; margin:0 auto; padding:28px 22px 80px; }
+  h1 { font-family:var(--head); font-weight:400; font-size:56px; line-height:1; text-transform:uppercase; margin:10px 0 12px; }
+  h2 { font:700 13px var(--type); letter-spacing:.2em; text-transform:uppercase; border-bottom:3px solid #000; padding-bottom:6px; margin:44px 0 10px; }
+  .lede { font-size:19px; max-width:680px; margin:0 0 10px; }
+  .lede + p { max-width:680px; }
+  .pair { display:grid; grid-template-columns:1fr 1fr; gap:28px; margin-top:8px; }
+  .flyer { border:3px solid #000; padding:16px; display:flex; flex-direction:column; }
+  .flyer .shot { display:block; border:1px solid #bbb; background:var(--soft); margin-bottom:14px; }
+  .flyer img { display:block; width:100%; height:auto; }
+  .flyer .n { font:700 12px var(--type); letter-spacing:.18em; text-transform:uppercase; }
+  .flyer h3 { font-family:var(--head); font-weight:400; font-size:28px; line-height:1.05; text-transform:uppercase; margin:2px 0 8px; }
+  .flyer p { margin:0 0 8px; font-size:15px; }
+  .flyer .for { color:var(--muted); font-style:italic; }
+  .btn { display:block; margin-top:auto; text-align:center; background:#000; color:#fff; text-decoration:none; font-family:var(--head); font-size:20px; letter-spacing:.04em; text-transform:uppercase; padding:10px 12px 12px; border:3px solid #000; }
+  .btn:hover { background:#fff; color:#000; }
+  ol.steps { padding-left:0; list-style:none; counter-reset:s; max-width:680px; }
+  ol.steps li { counter-increment:s; position:relative; padding-left:48px; margin:14px 0; }
+  ol.steps li::before { content:counter(s); position:absolute; left:0; top:-2px; width:34px; height:34px; border-radius:50%; background:#000; color:#fff; font-family:var(--head); font-size:19px; display:flex; align-items:center; justify-content:center; transform:rotate(-8deg); }
+  ol.steps b { font-family:var(--type); font-weight:700; letter-spacing:.06em; text-transform:uppercase; }
+  .ask { border:3px solid #000; padding:14px 18px; max-width:680px; transform:rotate(-.4deg); margin-top:26px; }
+  .ask p { margin:0; font-family:var(--head); font-size:24px; line-height:1.15; text-transform:uppercase; }
+  .more { max-width:680px; } .more a { color:#000; } .more li { margin:6px 0; }
+  @media (max-width:680px){ .top{flex-wrap:wrap;gap:8px} .nav{gap:12px;font-size:11px} h1{font-size:40px} .pair{grid-template-columns:1fr} }
+</style>
+</head>
+<body>
+<header class="top"><a class="brand" href="index.html">The Way <b>Flyers</b></a><nav class="nav"><a href="index.html">the library</a><a href="thesis.html">thesis</a><a href="canvas.html">deep research</a><a href="https://github.com/the-nazarene/way">the repo</a></nav></header>
+<main>
+<h1>Print one.<br>Put it where people read.</h1>
+<p class="lede">Most people have never had the chance to set what Jesus said beside what was later said about him. This library is here so anyone can read the sources and decide for themselves.</p>
+<p>You can help more people find it. Two pages, made for a home printer. Pick the one that fits the place, or print both.</p>
+
+<h2>Two flyers</h2>
+<div class="pair">
+  <div class="flyer">
+    <a class="shot" href="flyer.pdf"><img src="flyer-thumb.png" alt="Flyer: What did Jesus actually teach? Five questions, each with a verse for and a verse against." width="816" height="1056" loading="lazy"></a>
+    <div class="n">Flyer 1 · the questions</div>
+    <h3>What did Jesus actually teach?</h3>
+    <p>Five questions. Our short answer to each, the verse behind it, and the verse that cuts against it. All King James, word for word.</p>
+    <p class="for">Good for a first look: someone who has never heard of us and likes a hard question.</p>
+    <a class="btn" href="flyer.pdf">Open and print →</a>
+  </div>
+  <div class="flyer">
+    <a class="shot" href="flyer-thesis.pdf"><img src="flyer-thesis-thumb.png" alt="Flyer: What we hold. The thesis in four levels: the foundation, cornerstones, findings and what stays open." width="816" height="1056" loading="lazy"></a>
+    <div class="n">Flyer 2 · the thesis</div>
+    <h3>What we hold</h3>
+    <p>Where we stand, on one page: the foundation, the cornerstones, the findings graded by the evidence, and what is still open. It says which parts are commitments and which are findings.</p>
+    <p class="for">Good for people who want to know what this is before they read further.</p>
+    <a class="btn" href="flyer-thesis.pdf">Open and print →</a>
+  </div>
+</div>
+
+<h2>How to help</h2>
+<ol class="steps">
+  <li><b>Print it.</b> Plain letter paper, black and white. No color ink needed.</li>
+  <li><b>Post it where it's welcome.</b> A coffee shop or library board, a campus, a break room, your church's board if they'll have it. Ask first.</li>
+  <li><b>Or hand it to one person.</b> Someone you'd like to talk it over with. One real conversation is worth a hundred posters.</li>
+  <li><b>No printer?</b> Send the link: <b style="text-transform:none;letter-spacing:0">nazareneway.com</b>.</li>
+</ol>
+
+<div class="ask"><p>We're not asking anyone to agree. We're asking them to read it for themselves, and to tell us where we're wrong.</p></div>
+
+<h2>Other ways in</h2>
+<ul class="more">
+  <li><a href="index.html">Ask the library a hard question</a>, and see whether the answer holds up against the sources.</li>
+  <li><a href="thesis.html">Read the thesis</a>, with the full case behind every line.</li>
+  <li><a href="https://github.com/the-nazarene/way">Check a claim, bring a source, catch a mistake.</a> Everything is public and open to correction.</li>
+</ul>
+</main>
+</body>
+</html>
