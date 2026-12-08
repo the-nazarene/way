@@ -37,13 +37,14 @@ Don't search the repo blind — there are three purpose-built entry points, in t
 
 ## Core Thesis (the gravitational center)
 
-1. **Jesus's actual teaching** is recoverable from the red text + the Gospel of Thomas + cross-source historical reconstruction
-2. **It was substantially distorted** by Paul, by Constantine, by Augustine, by Darby — at identifiable historical moments
-3. **The original teaching** matches what mystical traditions across the world have always taught: the kingdom is within, divinity is shared, salvation is participatory, love is the law
-4. **The Essene-Nazarene-Ebionite lineage** is the direct continuity from Jesus's actual community
-5. **Modern evangelical theology** (rapture, blood atonement, faith-alone, Trinity-as-dogma) is largely a post-Constantine and post-1830 construction, not original
+**The thesis lives in `thesis/THESIS.md`. Read it before answering anything about what this library holds.** It is live at nazareneway.com/thesis.html, and the search answers' lens (`site/search/src/lens.js`) follows it. In short:
 
-Hold this lightly — it's the working thesis, not a creed. Every claim is traceable to primary sources.
+1. **The foundation (a commitment, never conceded):** love God, love your neighbour, and the Golden Rule in both forms, applied to every living creature. So the Way does not kill and does not eat what was killed. It is a commitment and we say so: no held text applies the Golden Rule itself to animals.
+2. **Cornerstones (held firmly):** his words come first; the Father is the Most High; James carried it on; Jesus over Paul; sacrifice was never what God wanted; God forgives without blood; the Way is what you do, not what you believe.
+3. **Findings (graded strong or leans by the evidence):** the kingdom is present; the rapture is an 1830s system; the Nicene Trinity is not in his words; the people at his table ate no flesh; and the rest in `POSITIONS.md`.
+4. **Open:** who Jesus was in relation to God, what Paul was, what Jesus himself ate, how the early texts are dated.
+
+**How to hold it:** say which level a claim sits on. Keep commitment and finding apart. Concede every hard text at full strength (the fish, Luke 10:8, Acts 21, Genesis 9:3), then answer from the rule. Never deny or shade a text to protect the foundation, and never raise a "leans" to "strong." Every finding is traceable to primary sources.
 
 ---
 
