@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Way · What We Hold (draft thesis)</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Narrow:wght@500;700&family=Inter:wght@400;500;700&display=swap">
+<style>
+  :root { --ink:#000; --muted:#555; --rule:#000; --soft:#f2f2ee; --head:'Anton',Impact,sans-serif; --type:'Archivo Narrow','Arial Narrow',sans-serif; --body:'Inter','Helvetica Neue',Arial,sans-serif; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:#fff; color:var(--ink); font:16px/1.6 var(--body); }
+  .top { display:flex; justify-content:space-between; align-items:center; padding:12px 24px; border-bottom:3px solid #000; }
+  .brand { font-family:var(--head); font-size:24px; text-transform:uppercase; text-decoration:none; color:#000; }
+  .brand b { font-weight:400; background:#000; color:#fff; padding:0 8px 2px; display:inline-block; transform:rotate(-2deg); }
+  .nav { display:flex; gap:18px; font:700 12px var(--type); letter-spacing:.16em; text-transform:uppercase; } .nav a { color:#000; text-decoration:none; }
+  .draftbar { text-align:center; font:700 11px var(--type); letter-spacing:.16em; text-transform:uppercase; background:#fff4a0; padding:6px; border-bottom:2px solid #000; }
+  .proto { font:700 11px var(--type); letter-spacing:.16em; text-transform:uppercase; border:2px solid #000; padding:3px 8px; transform:rotate(1.5deg); }
+  main { max-width:760px; margin:0 auto; padding:28px 22px 80px; }
+  h1 { font-family:var(--head); font-weight:400; font-size:52px; line-height:1; text-transform:uppercase; margin:10px 0 8px; }
+  h2 { font:700 13px var(--type); letter-spacing:.2em; text-transform:uppercase; border-bottom:3px solid #000; padding-bottom:6px; margin:38px 0 6px; display:flex; justify-content:space-between; align-items:baseline; }
+  h2 .lvl { background:#000; color:#fff; padding:1px 8px; margin-right:8px; }
+  h3 { font-family:var(--head); font-weight:400; font-size:24px; text-transform:uppercase; margin:30px 0 6px; }
+  .dek { color:var(--muted); font-style:italic; margin:0 0 14px; }
+  .note { font-style:italic; color:var(--muted); margin:4px 0 12px; }
+  a.x { color:#000; text-decoration:none; border-bottom:2px solid #000; }
+  a.x:hover { background:#000; color:#fff; }
+  a.x::after { content:" \2192"; font-size:.8em; }
+  ol, ul { padding-left:22px; } li { margin:6px 0; }
+  .foundation { font-size:18px; }
+  .bigline { font-family:var(--head); font-weight:400; font-size:30px; line-height:1.1; text-transform:uppercase; margin:16px 0; }
+  .crumb { font:700 12px var(--type); letter-spacing:.16em; text-transform:uppercase; }
+  .crumb a { color:#000; }
+  .tag { display:inline-block; font:700 11px var(--type); letter-spacing:.14em; text-transform:uppercase; border:2px solid #000; padding:1px 7px; margin-right:6px; }
+  .tag.solid { background:#000; color:#fff; }
+  .label { font:700 12px var(--type); letter-spacing:.16em; text-transform:uppercase; margin:22px 0 4px; }
+  blockquote { margin:10px 0; padding:10px 14px; background:var(--soft); border-left:5px solid #000; }
+  blockquote cite { display:block; font:500 13px var(--type); letter-spacing:.04em; margin-top:4px; font-style:normal; color:var(--muted); }
+  .against { border:2px dashed #000; padding:4px 16px 10px; margin:22px 0; }
+  .todo { background:#fff4a0; padding:8px 12px; font-size:14px; margin:18px 0; }
+  .deeper a { color:#000; }
+  .next { display:flex; justify-content:space-between; margin-top:40px; border-top:3px solid #000; padding-top:10px; font:700 13px var(--type); letter-spacing:.12em; text-transform:uppercase; }
+  .next a { color:#000; }
+  .map { columns:2; font-size:14px; } .map a { color:#000; } .map li { break-inside:avoid; }
+  @media (max-width:600px){ .top{flex-wrap:wrap;gap:8px} .nav{gap:12px;font-size:11px}  h1{font-size:38px} .map{columns:1} }
+</style>
+</head>
+<body>
+<header class="top"><a class="brand" href="index.html">The Way <b>The Thesis</b></a><nav class="nav"><a href="index.html">the library</a><a href="canvas.html">deep research</a><a href="https://github.com/the-nazarene/way">the repo</a></nav></header>
+<div class="draftbar">Draft for the group to mark up. Not yet approved.</div>
+<main id="app"></main>
+<script>
+const CARD = slug => `index.html#/${slug}`;
+const q = (text, cite) => `<blockquote>${text}<cite>${cite}</cite></blockquote>`;
+const L = (slug, words) => `<a class="x" href="#/${slug}">${words}</a>`;
+
+/* ---------- The one-pager (draft 4, with links) ---------- */
+const HOME = `
+<p class="crumb">The thesis</p>
+<h1>What We Hold</h1>
+<p class="dek">One foundation we will not concede, cornerstones we hold firmly, findings graded by the evidence, and questions left open. Every line opens into the full case. Click anything underlined.</p>
+
+<h2><span><span class="lvl">1</span>The foundation</span></h2>
+<p class="note">A conviction, held as one. We will not concede it.</p>
+<div class="foundation">
+<p>Love God, and love your neighbor as yourself (Matthew 22:37-40). And its other half: "Whatever you want people to refrain from doing to you, you must not do to them." (Didache 1.2, Richardson) Peter in the Clementines draws the line where that rule leads: "not to taste dead flesh, not to touch blood… You would not like to be murdered; do not murder another man." (Homilies 7.4, Peterson) ${L('golden-rule','The rule and the decree')}</p>
+<p class="bigline">Killing other creatures to eat their bodies breaks the golden rule.</p>
+<p>Blood sacrifice and a God who needs blood are ${L('the-root','downstream of that one wrong')}. You can study the way while you still eat animals; you are ${L('studying-and-walking','not walking in it until you stop')}. Nobody is turned away for where they start.</p>
+</div>
+
+<h2><span><span class="lvl">2</span>Cornerstones</span></h2>
+<p class="note">Held firmly. Only major new evidence would move them.</p>
+<ol>
+<li>${L('words-first','His words come first.')} The earliest sources lead: the material the Greek gospels share, the Hebrew Matthew fragments, the Didache, the Clementines, and Thomas read alongside them.</li>
+<li>${L('father','The Father is the Most High,')} the source of all, the one Jesus prayed to and pointed to.</li>
+<li>${L('james','James carried it on.')} Jesus's brother succeeded him and led the Jerusalem church.</li>
+<li>${L('paul','Jesus over Paul.')} Where they differ, Jesus is the measure.</li>
+<li>${L('sacrifice','Sacrifice was never what God wanted.')} With Hosea and Jeremiah, Jesus put mercy above sacrifice and shut down the Temple trade.</li>
+<li>${L('forgiveness','God forgives without blood.')} He forgave on the spot, before restitution, without altar or priest. The debt is dropped, not transferred.</li>
+<li>${L('two-ways','The way is what you do, not what you believe.')} Asked how to have life, he says keep the commandments. Not a payment we bank, a pattern we join.</li>
+</ol>
+
+<h2><span><span class="lvl">3</span>Findings</span></h2>
+<p class="note">Graded by the evidence, and revised as it moves. Each opens the library's case file.</p>
+<ul>
+<li><span class="tag solid">Strong</span> <a class="x" href="${CARD('two-ways-kingdom-within')}">the kingdom is present, not a rescue after death</a> · <a class="x" href="${CARD('rapture-end-times')}">the rapture is an 1830s system</a> · <a class="x" href="${CARD('hell-afterlife')}">endless torment owes more to Greek and medieval imagery than to the red text</a> · <a class="x" href="${CARD('jesus-and-the-torah')}">Jesus kept the Law and ranked it, mercy first</a> · <a class="x" href="${CARD('trinity-deity-of-jesus')}">the Nicene Trinity is not in his words</a> · for about three centuries, the church writers who addressed it said Christians do not kill · ${L('no-flesh','the people at his table ate no flesh')}.</li>
+<li><span class="tag">Leans</span> the oldest communion prayers have no body and no blood · <a class="x" href="${CARD('the-gospel-of-thomas')}">Thomas holds an early kernel of his sayings</a>.</li>
+</ul>
+
+<h2><span><span class="lvl">4</span>Open</span></h2>
+<p class="note">For discussion. We expect to keep learning.</p>
+<p>Who Jesus was beyond the cornerstones: adoptionist Christology, the Spirit descending on him, theosis. What Paul really was. Which gospel passages are later additions. Exactly what Jesus himself ate. What the next layer of the Didache, the Clementines and the Syriac gospels will show. ${L('open','Everything we hold open')}</p>
+
+<h2><span>How we argue</span></h2>
+<p>Earliest sources first. Fair to the sources, strong on the position: state the claim, give the other side its best case, then answer it, and say which level a claim sits on. Never concede the foundation to win a smaller point. Quote only what we hold, with the translator named. Never raise a "leans" to "strong." ${L('hardest-texts','The hardest texts against us')} · ${L('how-we-argue','How we handle sources')}</p>
+<p><b>Read it yourself.</b></p>
+`;
+
+/* ---------- Depth pages (built from the merged draft + POSITIONS.md) ---------- */
+const P = {};
+
+P['golden-rule'] = { level:'Foundation', title:'The rule and the decree', src:'Merged draft §1-2', body:`
+<p class="label">Finding · strong</p>
+<p>Jesus sums up the Law in two commands, and gives the test for the second.</p>
+${q('On these two commandments hang all the law and the prophets.','Matthew 22:40, KJV')}
+${q('all things whatsoever ye would that men should do to you, do ye even so to them: for this is the law and the prophets','Matthew 7:12, KJV')}
+<p>The first community also taught it in the negative. The Didache opens with it:</p>
+${q('whatever you want people to refrain from doing to you, you must not do to them','Didache 1.2, Richardson')}
+<p class="label">Commitment</p>
+<p>The Gospels state that rule about people. We do not stop it at the edge of our own species. An animal does not want to be killed, so we don't kill it.</p>
+<h3>The decree, in four places</h3>
+<p class="label">Finding · strong that these rules existed</p>
+<p>The first community's "do not" list survives in four places. Three of the four attach the food rules to the Golden Rule.</p>
+${q('That ye abstain from meats offered to idols, and from blood, and from things strangled, and from fornication','Acts 15:29, KJV · James\'s ruling')}
+${q('abstain from meats offered to idols, and from blood, and from fornication; and whatsoever ye do not wish to be done to you, do not ye to others','Irenaeus, Against Heresies 3.12.14, ANF 1 · the decree as quoted about 180')}
+${q('to abstain from the table of devils, not to taste dead flesh, not to touch blood; to be washed from all pollution... You would not like to be murdered; do not murder another man','Clementine Homilies 7.4, Peterson, ANF 8')}
+<p>These are four different documents, and they are not saying exactly the same thing. Acts regulates blood and idol-meat. Irenaeus's form drops "things strangled" and adds the Golden Rule. The Homilies are later books. We set them side by side because they point the same way, not because they are one text.</p>
+<div class="against"><p class="label">What cuts against it</p><p><b>"Dead flesh" may mean carrion.</b> Homilies 7.8 spells the rule out as "dead carcases... animals which have been suffocated or caught by wild beasts, and... blood." Read strictly, the decree restricts meat and does not ban it. The full ban rests on the evidence in ${L('no-flesh','the people at his table')}.</p></div>
+<p class="label">In plain words</p>
+<p>Love God. Love your neighbour. Do nothing to another that you would not want done to you. So do not kill, and do not eat what was killed. Keep clear of blood. Be faithful with your body. Have nothing to do with idols.</p>`,
+deeper:[['Sacrifice, culture and a vegetarian Jesus (case file)', CARD('sacrifice-culture-vegetarian-jesus')]] };
+
+P['the-root'] = { level:'Foundation', title:'The root and what grows from it', src:'Merged draft §3', body:`
+<p class="label">Finding · strong that the texts say this</p>
+${q('I have given you every herb bearing seed... to you it shall be for meat','Genesis 1:29, KJV')}
+${q('they began to sin against birds, and beasts, and reptiles, and fish, and to devour one another\'s flesh, and drink the blood','1 Enoch 7:5, Charles')}
+<p>The Clementine Homilies tell the same story, calling it a turn "contrary to nature, to the eating of animals" (8.15, Peterson), and have Peter say of God:</p>
+${q('He then who at the first was displeased with the slaughtering of animals, not wishing them to be slain, did not ordain sacrifices as desiring them','Clementine Homilies 3.45, Smith')}
+${q('I spake not unto your fathers, nor commanded them in the day that I brought them out of the land of Egypt, concerning burnt offerings or sacrifices','Jeremiah 7:22, KJV')}
+<p class="label">Commitment · our reading</p>
+<p>Killing a creature and calling it good is the root. Altar sacrifice grows from it. The teaching that God needed Jesus's blood before he could forgive grows from that. <b>No single source lays out that chain.</b> It is our reading of how the sources fit together.</p>
+<div class="against"><p class="label">What cuts against it</p>
+<p><b>Sacrifice was not only blood.</b> Leviticus 5:11 allows a poor person "fine flour for a sin offering," which complicates "the root."</p>
+<p><b>The prophets don't speak with one voice.</b> The same Isaiah who writes "They shall not hurt nor destroy in all my holy mountain" (11:9) promises on that mountain "a feast of fat things... full of marrow" (25:6).</p>
+<p><b>Genesis 9:3.</b> "Every moving thing that liveth shall be meat for you." Conceded. Jesus called another law of Moses a concession, "For the hardness of your heart he wrote you this precept" (Mark 10:5), and we read Genesis 9 the same way, with Genesis 1:29 as the design. That is a reading.</p></div>`,
+deeper:[['Sacrifice and the Temple', '#/sacrifice'], ['God forgives without blood', '#/forgiveness']] };
+
+P['studying-and-walking'] = { level:'Foundation', title:'In the Way, and studying the Way', src:'Merged draft §5', body:`
+<p class="label">Commitment</p>
+<p>Kameron's line is that someone still eating animals is studying the Way and has not yet entered it. The oldest church manual gives us a way to say that without closing the door:</p>
+${q('If you can bear the Lord\'s full yoke, you will be perfect. But if you cannot, then do what you can. Now about food: undertake what you can.','Didache 6.2-3, Richardson')}
+<p>There is a full yoke, and it is the goal. Everyone studying is welcome to read, question our sources and add to the research, and is walking toward it. <b>Nobody is turned away for where they start.</b></p>
+<p class="label">Where this goes further than our cards</p><p>The cards rate Jesus's own vegetarianism "leans" and treat diet as a finding. This page makes abstaining the mark of being in the Way, and calls killing the root. Those are decisions we made as a community. The evidence alone does not make them.</p>`,
+deeper:[] };
+
+P['words-first'] = { level:'Cornerstone 1', title:'His words come first', src:'POSITIONS.md · method', body:`
+<p class="label">Finding · strong</p>
+<p>The library uses a stated, public method, applied the same way to passages it likes and dislikes: multiple independent attestation, the direction of redaction (distrusting edits that move toward an editor's theology), the criterion of embarrassment, and the manuscript record.</p>
+<p>The order we read in: Jesus's own words in the gospels, then Thomas, then the other early texts, then the Jewish-Christian writings that preserved his community's teaching (the Didache, the Clementines), then scholarship. <b>Paul's letters are a separate stack:</b> they are the source for what Paul taught.</p>
+<p class="label">What we don't claim</p>
+<p>We don't call the Bible corrupt. The text has an editorial history visible at specific, nameable seams that textual critics of every persuasion document. And the method costs us verses: we keep Mark 10:45 and Mark 10:18 as authentic.</p>
+<div class="todo">Prototype note: built from the card's position, which carries no quotations. Add held quotes before this goes live.</div>`,
+deeper:[['Method and criteria (case file)', CARD('method-and-criteria')], ['Is the Bible inerrant? (case file)', CARD('is-the-bible-inerrant')]] };
+
+P['father'] = { level:'Cornerstone 2', title:'The Father is the Most High', src:'Merged draft §4', body:`
+<p class="label">Finding · strong</p>
+${q('the only true God','John 17:3, KJV · Jesus of the Father')}
+${q('my Father is greater than I','John 14:28, KJV')}
+${q('my Father, and your Father; and... my God, and your God','John 20:17, KJV')}
+<p>The teaching that the Son is of one substance with the Father was defined at the councils of 325 and 381.</p>
+<p class="label">Held open</p>
+<p>Who Jesus was in relation to God, adopted, exalted, or sharing a divinity open to all, stays ${L('open','open')}.</p>`,
+deeper:[['Did Jesus claim to be God? (case file)', CARD('trinity-deity-of-jesus')], ['How we read John (case file)', CARD('how-we-read-john')]] };
+
+P['james'] = { level:'Cornerstone 3', title:'James carried it on', src:'Merged draft §4', body:`
+<p class="label">Finding · strong</p>
+<p>James gives the ruling at the Jerusalem council ("my sentence is," Acts 15:19, KJV).</p>
+${q('you are to go to James the righteous, for whose sake heaven and earth came into being','Gospel of Thomas 12, Lambdin')}
+${q('believe no teacher, unless he bring from Jerusalem the testimonial of James the Lord\'s brother','Clementine Recognitions 4.35, Smith')}
+${q('he drank no wine nor strong drink, nor did he eat flesh','Hegesippus in Eusebius, Church History 2.23.5, McGiffert')}
+<div class="against"><p class="label">What cuts against it · our hardest text</p><p>In Acts 21:23-26 James sends Paul to pay for Temple offerings, and Hegesippus places James in the Temple. That James opposed sacrifice is an inference, and Acts cuts against it.</p></div>`,
+deeper:[['Essene and Nazarene origins (case file)', CARD('essene-nazarene-origins')]] };
+
+P['paul'] = { level:'Cornerstone 4', title:'Jesus over Paul', src:'Merged draft §4', body:`
+<p class="label">Finding · strong</p>
+<p>Paul says his gospel did not come from the people who knew Jesus:</p>
+${q('I neither received it of man, neither was I taught it, but by the revelation of Jesus Christ','Galatians 1:12, KJV')}
+${q('in conference added nothing to me','Galatians 2:6, KJV · of the Jerusalem leaders')}
+<p>On food offered to idols he told his churches the opposite of James's ruling:</p>
+${q('Whatsoever is sold in the shambles, that eat','1 Corinthians 10:25, KJV')}
+<p><b>Paul is the source for what Paul taught. Jesus is the source for what Jesus taught.</b></p>
+<p class="label">Held open</p><p>What Paul was, and why, stays ${L('open','open')}.</p>`,
+deeper:[['Is Paul a reliable source for Jesus? (case file)', CARD('pauls-legitimacy')]] };
+
+P['sacrifice'] = { level:'Cornerstone 5', title:'Sacrifice was never what God wanted', src:'Merged draft §3 · POSITIONS.md · sacrifice', body:`
+<p class="label">Finding · strong</p>
+<p>Jesus quotes Hosea twice:</p>
+${q('I will have mercy, and not sacrifice','Matthew 9:13 and 12:7, KJV')}
+${q('I spake not unto your fathers... concerning burnt offerings or sacrifices','Jeremiah 7:22, KJV')}
+<p>The Ebionites' gospel, as their opponent reports it, had Jesus say "I have come to do away with the sacrifices" (Epiphanius, Panarion 30,16,5a, Wescoe).</p>
+<p>See ${L('the-root','the root')} for how this ties back to the foundation.</p>`,
+deeper:[['Sacrifice, culture and a vegetarian Jesus (case file)', CARD('sacrifice-culture-vegetarian-jesus')]] };
+
+P['forgiveness'] = { level:'Cornerstone 6', title:'God forgives without blood', src:'POSITIONS.md · atonement, grace', body:`
+<p class="label">Finding · strong</p>
+<p>Every time Jesus is asked directly how to be saved or forgiven, he answers with repentance, mercy, keeping the commandments and forgiving others, never with his own death. He forgave on the spot, before restitution, without altar, priest or blood, for the worst-placed people around him. The thief on the cross shows the turn is open to anyone still breathing.</p>
+<p>Penal substitution is a Levitical framework laid over a Roman execution: argued by Paul, formalized by later theologians, read back into the gospels. The earliest communion prayers give thanks "for the holy vine of David" (Didache 9, Richardson) with no mention of blood.</p>
+<p class="label">What we don't claim</p>
+<p>We don't minimize the cross or dismiss Mark 10:45, which we concede is early ransom language. We argue only that ransom is not God demanding blood before he can forgive. And we don't teach that people earn God's welcome.</p>
+<div class="todo">Prototype note: mostly from the cards' positions. Add held quotes (the forgiveness scenes) before this goes live.</div>`,
+deeper:[['Blood atonement and salvation (case file)', CARD('blood-atonement-and-salvation')], ['What we actually offer (case file)', CARD('what-we-actually-offer')]] };
+
+P['two-ways'] = { level:'Cornerstone 7', title:'The way is what you do', src:'POSITIONS.md · kingdom, torah', body:`
+<p class="label">Finding · strong</p>
+<p>The oldest recoverable teaching of the Jesus movement is not a creed but the Two Ways, a way of life and a way of death chosen by what you do. Jesus taught it, the Didache catechized converts in it before baptism, and Qumran already held it.</p>
+<p>Jesus kept the Law and ranked it: justice, mercy and faithfulness first, and where ritual and mercy collide, mercy is what the ritual was for. The faith-versus-works frame was never his question. Matthew 7:21 puts the line at doing the will of the Father, not at believing.</p>
+<p class="label">What we don't claim</p>
+<p>We don't deny a future fulfilment (the kingdom is present and coming, both), and we grant the Didache has a late layer, though the editor who added sayings added more conduct, not a creed.</p>`,
+deeper:[['The Two Ways and the kingdom within (case file)', CARD('two-ways-kingdom-within')], ['Jesus and the Torah (case file)', CARD('jesus-and-the-torah')]] };
+
+P['no-flesh'] = { level:'Finding · strong', title:'The people at his table ate no flesh', src:'Merged draft §4', body:`
+<p class="label">Finding · strong for the people around and after Jesus</p>
+${q('he drank no wine nor strong drink, nor did he eat flesh','James · Hegesippus in Eusebius, Church History 2.23.5, McGiffert')}
+${q('the apostle Matthew partook of seeds, and nuts, and vegetables, without flesh','Clement of Alexandria, Paedagogus 2.1, Wilson')}
+${q('I use only bread and olives, and rarely pot-herbs','Peter · Clementine Homilies 12.6, Peterson')}
+${q('with fasting and abstinence from wine and meat','The disciples · Eusebius, Demonstratio Evangelica 3.5, Ferrar')}
+${q('Ebion himself and the Ebionites abstain from these things entirely','Epiphanius, Panarion 30,15,3, Wescoe')}
+${q('another, who is weak, eateth herbs','Romans 14:2, KJV · Paul knew of believers who ate no meat')}
+${q('presbyters and deacons who abstain from flesh shall taste of it','Council of Ancyra, canon 14 (314), Percival')}<p class="note">Limit: Ancyra shows abstaining clergy, not a suppressed apostolic vegetarianism.</p>
+<p class="label">Finding · leans, not proven, for Jesus himself</p>
+<p>No source records what he ate.</p>
+<div class="against"><p class="label">What cuts against it</p><p>The fish in Luke 24 and Mark 6:43, and "eat such things as are set before you" (Luke 10:8). See ${L('hardest-texts','the hardest texts')}.</p></div>`,
+deeper:[['Sacrifice, culture and a vegetarian Jesus (case file)', CARD('sacrifice-culture-vegetarian-jesus')]] };
+
+P['open'] = { level:'Open', title:'What stays open', src:'Merged draft §6', body:`
+<ul>
+<li>Who Jesus was in relation to God: adopted, exalted, or sharing a divinity open to all. How the Spirit rests on or in a person.</li>
+<li>What Paul was, and why.</li>
+<li>The dating and layers of the Didache, the Clementines, Thomas, the Hebrew Gospel fragments and the Syriac Gospels.</li>
+<li>What Jesus himself ate.</li>
+<li>What happens to the lost, and how much of the Law binds Gentiles beyond the decree.</li>
+</ul>
+<p>We expect to be corrected on these and will change the page when we are.</p>`, deeper:[] };
+
+P['hardest-texts'] = { level:'How we argue', title:'The hardest texts against us', src:'Merged draft §7 + weakest points', body:`
+<p>Stated at full strength, then answered from the rule. We never deny, shade or skip a text to protect the commitment.</p>
+<h3>The fish</h3>
+${q('They gave him a piece of a broiled fish... And he took it, and did eat before them','Luke 24:42-43, KJV')}
+<p>The fish is in the earliest Greek text; only the honeycomb varies. Mark counts fish among the leftovers of the feeding (6:43), though when Jesus recalls the feeding he names only the loaves (Mark 8:19). <b>We concede both.</b> Our commitment rests on the rule. It does not rest on proving Jesus's menu.</p>
+<h3>"Eat such things as are set before you"</h3>
+<p>Luke 10:8, also Thomas 14. Jesus tells travelling disciples to eat what their hosts serve. This cuts against a strict food rule in his own teaching, and <b>we have no full answer to it yet.</b></p>
+<h3>James and the Temple</h3>
+<p>Acts 21:23-26. See ${L('james','James')}. Our hardest text.</p>
+<h3>Genesis 9:3 and Isaiah 25:6</h3>
+<p>See ${L('the-root','the root')}.</p>
+<h3>The Clementines are late</h3>
+<p>Third- or fourth-century books built on older Jewish-Christian material. They show what that community taught. They are not a transcript of Peter.</p>
+<h3>Panarion 18</h3>
+<p>The Nasaraeans there held it "unlawful to eat meat or to offer sacrifice" (18,1,4a, Wescoe), but Epiphanius says they existed before Christ and did not know him. They show the stream ran through Judaism before Jesus. They are not his followers.</p>
+<h3>Our three weakest points</h3>
+<ol>
+<li><b>The step from the community to Jesus.</b> Everything strong is about James and the later Jewish-Christian groups.</li>
+<li><b>The step from "no blood, nothing strangled" to "no meat."</b> Reaching a full ban takes sources that are late or come from opponents.</li>
+<li><b>"The root"</b> is a reading that ties the sources together. No source states it.</li>
+</ol>`, deeper:[] };
+
+P['how-we-argue'] = { level:'How we argue', title:'How we handle sources', src:'Merged draft · rules + §8 source code', body:`
+<ul>
+<li><b>Keep commitment and finding apart,</b> and say which is which. A commitment is what we hold and practise. A finding is what the sources show, at the strength they show it.</li>
+<li><b>Quote only held texts,</b> word for word, with the translator named.</li>
+<li><b>No absolutes the texts can't carry.</b> Never raise a "leans" to "strong."</li>
+<li><b>Name the strongest objections</b> and our weakest points (${L('hardest-texts','here')}).</li>
+</ul>
+<h3>The source code</h3>
+<p>The block proposed as the foundation for the library's AI:</p>
+<blockquote><p><b>Fixed (commitment).</b> The Way is love of God, love of neighbour, and the Golden Rule in both forms, applied to every living creature. We do not kill and we do not eat what was killed. James succeeded Jesus. Jesus's words outrank Paul's. The Father is the Most High. Never argue that killing creatures is acceptable in The Way.</p>
+<p><b>Fixed (how we handle sources).</b> Keep commitment and finding apart and say which is which. Quote only from held texts, word for word, with the translator named. Use no absolutes the texts can't carry.</p>
+<p><b>Evidence against us.</b> State it accurately and at full strength, then answer from the rule. Never deny, shade or skip a text to protect the commitment.</p></blockquote>
+<p>Why: the debates we lost were lost when a text was denied or left out, not when one was conceded. The ethic stands on the Golden Rule, so we can concede every hard text and give up nothing.</p>`, deeper:[] };
+
+/* ---------- Router ---------- */
+const ORDER = Object.keys(P);
+function render(){
+  const slug = location.hash.replace(/^#\/?/, '');
+  const app = document.getElementById('app');
+  if (!slug || !P[slug]) { app.innerHTML = HOME + mapHtml(); window.scrollTo(0,0); return; }
+  const p = P[slug], i = ORDER.indexOf(slug);
+  const prev = ORDER[i-1], next = ORDER[i+1];
+  app.innerHTML = `
+    <p class="crumb"><a href="#/">The thesis</a> / ${p.level}</p>
+    <h1>${p.title}</h1>
+    <p class="dek">From: ${p.src}</p>
+    ${p.body}
+    ${p.deeper.length ? `<p class="label">Go deeper</p><ul class="deeper">${p.deeper.map(([t,u])=>`<li><a href="${u}">${t}</a></li>`).join('')}</ul>` : ''}
+    <div class="next"><span>${prev?`<a href="#/${prev}">← ${P[prev].title}</a>`:''}</span><a href="#/">Back to the one page</a><span>${next?`<a href="#/${next}">${P[next].title} →</a>`:''}</span></div>`;
+  window.scrollTo(0,0);
+}
+function mapHtml(){
+  return `<h2><span>Every page behind this one</span></h2><ul class="map">${ORDER.map(s=>`<li><a href="#/${s}">${P[s].title}</a> <span class="note">· ${P[s].level}</span></li>`).join('')}</ul>`;
+}
+window.addEventListener('hashchange', render); render();
+</script>
+</body>
+</html>

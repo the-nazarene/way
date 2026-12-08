@@ -307,7 +307,7 @@ def main():
         return
     DIST.mkdir(parents=True, exist_ok=True)
     for name in ("index.html", "app.js", "styles.css", "favicon.svg", "favicon-room.svg", "apple-touch-icon.png", "apple-touch-icon-room.png", "og.png",
-                 "canvas.html", "canvas.css", "canvas.js", "desk-door.js", "street.css", "skin.js", "flyer.pdf"):
+                 "canvas.html", "thesis.html", "canvas.css", "canvas.js", "desk-door.js", "street.css", "skin.js", "flyer.pdf"):
         shutil.copy(SITE / "src" / name, DIST / name)
     # The go-deeper files, copied as they are, so a card's GO DEEPER opens
     # them on the site instead of sending the reader to GitHub.
