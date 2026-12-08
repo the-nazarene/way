@@ -664,7 +664,7 @@ export const POSITIONS = [
  },
  {
   "id": "table",
-  "title": "Did the people around Jesus eat meat?",
+  "title": "Were James, Peter and the disciples vegetarian?",
   "status": "draft",
   "card": null,
   "strength": "strong",

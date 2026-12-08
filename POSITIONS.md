@@ -224,7 +224,7 @@ Format: see any entry below. Fields: status, strength, level, thesis, asks (the 
   - questions/sacrifice-culture-vegetarian-jesus.md → "Jesus ate fish — Luke 24:42–43 — and he fed thousands with fish. The vegetarian claim is fiction."
   - questions/nazarene-sect-sacrifice-and-diet.md → What to concede, early and in your own words
 
-## table · Did the people around Jesus eat meat?
+## table · Were James, Peter and the disciples vegetarian?
 - status: draft
 - strength: strong
 - level: finding

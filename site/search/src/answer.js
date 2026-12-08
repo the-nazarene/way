@@ -616,7 +616,9 @@ async function compose(env, question, { search, lookup = lookupVerses, now = new
     console.error(err);
     return fallback('the answer service is unavailable', pack);
   }
-  await spend(db, cost, now);
+  // A trial is our own testing: it is paid for, but it is not the public's
+  // use, so it doesn't count against the day's share that keeps answers on.
+  if (!trial) await spend(db, cost, now);
   if (!raw) return fallback('no structured answer came back', pack);
 
   const { answer: ans, problems, warnings } = await check(raw, pack.passages, lookup);
