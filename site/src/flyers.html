@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Way · Print a flyer</title>
-<meta name="description" content="Two one-page flyers to print and post. Help more people read what Jesus actually said, and decide for themselves.">
+<title>The Way · Print or share</title>
+<meta name="description" content="Two one-page flyers to print and five posts to share. Help more people read what Jesus actually said, and decide for themselves.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Narrow:wght@500;700&family=Inter:wght@400;500;700&display=swap">
@@ -31,6 +31,14 @@
   .flyer .for { color:var(--muted); font-style:italic; }
   .btn { display:block; margin-top:auto; text-align:center; background:#000; color:#fff; text-decoration:none; font-family:var(--head); font-size:20px; letter-spacing:.04em; text-transform:uppercase; padding:10px 12px 12px; border:3px solid #000; }
   .btn:hover { background:#fff; color:#000; }
+  .note { max-width:680px; margin:0 0 14px; }
+  .posts { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+  .post { border:3px solid #000; padding:10px; display:flex; flex-direction:column; }
+  .post img { display:block; width:100%; height:auto; border:1px solid #bbb; }
+  .post .n { font:700 12px var(--type); letter-spacing:.16em; text-transform:uppercase; margin:10px 0 8px; }
+  .post .two { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:auto; }
+  .post .btn { font-size:17px; padding:7px 6px 9px; }
+  .fb { display:inline-block; margin-top:18px; padding-left:18px; padding-right:18px; }
   ol.steps { padding-left:0; list-style:none; counter-reset:s; max-width:680px; }
   ol.steps li { counter-increment:s; position:relative; padding-left:48px; margin:14px 0; }
   ol.steps li::before { content:counter(s); position:absolute; left:0; top:-2px; width:34px; height:34px; border-radius:50%; background:#000; color:#fff; font-family:var(--head); font-size:19px; display:flex; align-items:center; justify-content:center; transform:rotate(-8deg); }
@@ -39,7 +47,8 @@
   .ask p { margin:0; font-family:var(--head); font-size:24px; line-height:1.15; text-transform:uppercase; }
   .ask a { display:inline-block; margin-top:8px; color:#000; font:700 13px var(--type); letter-spacing:.16em; text-transform:uppercase; }
   .more { max-width:680px; } .more a { color:#000; } .more li { margin:6px 0; }
-  @media (max-width:680px){ .top{flex-wrap:wrap;gap:8px} .nav{gap:12px;font-size:11px} h1{font-size:40px} .pair{grid-template-columns:1fr} }
+  @media (max-width:680px){ .top{flex-wrap:wrap;gap:8px} .nav{gap:12px;font-size:11px} h1{font-size:40px} .pair{grid-template-columns:1fr} .posts{grid-template-columns:1fr 1fr;gap:12px} }
+  @media (max-width:420px){ .posts{grid-template-columns:1fr} }
 </style>
 </head>
 <body>
@@ -68,12 +77,43 @@
   </div>
 </div>
 
+<h2>Five posts to share</h2>
+<p class="note">Each one comes in two sizes: a square for a post and a tall one for a story. On a phone, tap <b>Post</b> or <b>Story</b> and pick Facebook or Instagram. On a computer the image saves, ready to post.</p>
+<div class="posts">
+  <div class="post">
+    <img src="share-1-the-answer.png" alt="Post: What did Jesus actually teach? Love God. Love your neighbor. Keep the Golden Rule, toward every creature." width="1080" height="1080" loading="lazy">
+    <div class="n">Post 1 · the foundation</div>
+    <div class="two"><a class="btn" href="share-1-the-answer.png" download data-share>Post</a><a class="btn" href="share-1-the-answer-story.png" download data-share>Story</a></div>
+  </div>
+  <div class="post">
+    <img src="share-2-without-blood.png" alt="Post: God forgives without blood. The debt is dropped, not transferred. With Matthew 6:14." width="1080" height="1080" loading="lazy">
+    <div class="n">Post 2 · a cornerstone</div>
+    <div class="two"><a class="btn" href="share-2-without-blood.png" download data-share>Post</a><a class="btn" href="share-2-without-blood-story.png" download data-share>Story</a></div>
+  </div>
+  <div class="post">
+    <img src="share-3-mercy.png" alt="Post: I will have mercy, and not sacrifice. Matthew 9:13. He said it twice." width="1080" height="1080" loading="lazy">
+    <div class="n">Post 3 · his own words</div>
+    <div class="two"><a class="btn" href="share-3-mercy.png" download data-share>Post</a><a class="btn" href="share-3-mercy-story.png" download data-share>Story</a></div>
+  </div>
+  <div class="post">
+    <img src="share-4-what-we-hold.png" alt="Post: What we hold: the seven cornerstones of the thesis, as a list." width="1080" height="1080" loading="lazy">
+    <div class="n">Post 4 · the seven cornerstones</div>
+    <div class="two"><a class="btn" href="share-4-what-we-hold.png" download data-share>Post</a><a class="btn" href="share-4-what-we-hold-story.png" download data-share>Story</a></div>
+  </div>
+  <div class="post">
+    <img src="share-5-what-you-do.png" alt="Post: The way is what you do, not what you believe. With Matthew 19:17." width="1080" height="1080" loading="lazy">
+    <div class="n">Post 5 · a cornerstone</div>
+    <div class="two"><a class="btn" href="share-5-what-you-do.png" download data-share>Post</a><a class="btn" href="share-5-what-you-do-story.png" download data-share>Story</a></div>
+  </div>
+</div>
+<a class="btn fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fnazareneway.com%2F" target="_blank" rel="noopener">Or share the link on Facebook →</a>
+
 <h2>How to help</h2>
 <ol class="steps">
   <li><b>Print it.</b> Plain letter paper, black and white. No color ink needed.</li>
   <li><b>Post it where it's welcome.</b> A coffee shop or library board, a campus, a break room, your church's board if they'll have it. Ask first.</li>
   <li><b>Or hand it to one person.</b> Someone you'd like to talk it over with. One real conversation is worth a hundred posters.</li>
-  <li><b>No printer?</b> Send the link: <b style="text-transform:none;letter-spacing:0">nazareneway.com</b>.</li>
+  <li><b>No printer?</b> Share one of the posts above, or send the link: <b style="text-transform:none;letter-spacing:0">nazareneway.com</b>.</li>
 </ol>
 
 <div class="ask"><p>This library is open, and anyone can help build it. Bring a source, check a claim, add what you know.</p><a href="https://github.com/the-nazarene/way/blob/main/CONTRIBUTING.md">How to contribute →</a></div>
@@ -85,5 +125,25 @@
   <li><a href="thesis.html">Read the thesis</a>, with the full case behind every line.</li>
 </ul>
 </main>
+<script>
+// On a phone, Post and Story open the share sheet with the image attached.
+// Anywhere else (or if sharing a file isn't supported) the link just downloads it.
+(function () {
+  if (!navigator.canShare || !matchMedia('(pointer: coarse)').matches) return;
+  var links = document.querySelectorAll('a[data-share]'), files = new Map();
+  // Fetched ahead of the tap: Safari only allows share() straight from the tap itself.
+  links.forEach(function (a) {
+    fetch(a.href).then(function (r) { return r.blob(); }).then(function (b) {
+      files.set(a, new File([b], a.getAttribute('href'), { type: 'image/png' }));
+    }).catch(function () {});
+    a.addEventListener('click', function (e) {
+      var f = files.get(a);
+      if (!f || !navigator.canShare({ files: [f] })) return;
+      e.preventDefault();
+      navigator.share({ files: [f] }).catch(function () {});
+    });
+  });
+})();
+</script>
 </body>
 </html>
