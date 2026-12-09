@@ -8,4 +8,6 @@ To rebuild after a wording change:
 
     python3 print/share-posts/make.py site/src
 
-That writes `share-<n>-<name>.png` and `share-<n>-<name>-story.png`. The site build copies every `share-*.png`. A new image also needs a card on `site/src/flyers.html`.
+That writes three sizes of each: `share-<n>-<name>.png` (square), `-story.png` (tall) and `-wide.png` (the link preview).
+
+Each post also has a small page, `site/src/post-<n>-<name>.html`, whose link preview is the wide image. The Post button on a computer shares that page on Facebook. `page.html.tpl` here is the template those pages were made from. The site build copies every `share-*.png` and `post-*.html`. A new post needs its page and a card on `site/src/flyers.html`.
