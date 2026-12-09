@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Five share posts for The Way, each as a square (1080 x 1080) and a story (1080 x 1920).
+"""Five share posts for The Way, each as a square (1080 x 1080), a story (1080 x 1920)
+and a wide link preview (1200 x 630).
 Run from the repo root:  python3 print/share-posts/make.py site/src
 Needs Google Chrome and the macOS fonts Avenir Next / Avenir Next Condensed."""
 import subprocess, pathlib
@@ -136,6 +137,56 @@ for name, (css, body) in LOOKS.items():
         html.write_text(f'<!doctype html><html><head><meta charset="utf-8"><style>{BASE}{css}{extra}</style></head><body><div class="page">{body}</div></body></html>')
         shot(html, OUT / f"{PREFIX}{name}{kind}.png", size)
     print(name)
+
+# Wide format (1200 x 630): the link preview Facebook shows when a post's page is shared.
+WBASE = """
+html, body { width: 1200px; height: 630px; }
+.page { width: 1200px; height: 630px; padding: 38px 56px; }
+.strip { font-size: 19px; } .open { display: none; }
+.url { left: 56px; bottom: 36px; font-size: 44px; }
+.tape { width: 150px; height: 34px; }
+.stamp { right: 56px; bottom: 40px; top: auto; font-size: 40px; padding: 10px 18px 7px; transform: rotate(7deg); } .stamp small { font-size: 17px; }
+"""
+WIDE = {
+"1-the-answer": """
+.blk { font-size: 46px; padding: 12px 20px 15px; margin: 34px 0 0 -4px; }
+.t1 { top: 78px; left: 8px; } .t2 { top: 70px; left: 640px; }
+.ans { font-size: 78px; margin-top: 30px; } .sub { display: none; }
+""",
+"2-without-blood": """
+.blk { font-size: 128px; padding: 18px 30px 26px; margin: 46px 0 30px -4px; }
+.t1 { top: 86px; left: 8px; } .t2 { top: 74px; left: 700px; }
+.say { font-size: 0; margin: 0; } .say b { font-size: 34px; } .v { display: none; }
+""",
+"3-mercy": """
+.q { font-size: 112px; margin-top: 44px; }
+.t1 { top: 84px; left: 4px; }
+.cite { font-size: 22px; margin-top: 26px; } .sub { font-size: 30px; margin-top: 8px; max-width: 760px; }
+.stamp { border-color: #fff; transform: rotate(-6deg); }
+""",
+"4-what-we-hold": """
+.blk { font-size: 76px; padding: 12px 22px 18px; margin: 34px 0 22px -4px; }
+.t1 { top: 84px; left: 6px; } .t2 { top: 82px; left: 330px; }
+.rows { columns: 2; column-gap: 40px; }
+.r { grid-template-columns: 44px 1fr; gap: 14px; padding: 7px 0 6px; break-inside: avoid; border-top-width: 3px; }
+.dot { width: 44px; height: 44px; font-size: 27px; } .r h2 { font-size: 29px; white-space: normal; }
+.end { display: none; }
+.url { font-size: 44px; bottom: 36px; }
+""",
+"5-what-you-do": """
+.no { font-size: 70px; } .no.a { margin-top: 36px; } .no.b { margin-top: 26px; }
+.blk { font-size: 132px; padding: 10px 30px 22px; margin: 22px 0 0 -6px; }
+.t1 { display: none; } .t2 { top: 150px; left: 640px; }
+.v { display: none; }
+""",
+}
+for name, (css, body) in LOOKS.items():
+    if name == "4-what-we-hold":
+        body = body.replace('<div class="r">', '<div class="rows"><div class="r">', 1).replace('<div class="end">', '</div><div class="end">', 1)
+    body = body.replace("not<br>sacrifice", "not sacrifice")
+    html = SRC / f"{name}-wide.html"
+    html.write_text(f'<!doctype html><html><head><meta charset="utf-8"><style>{BASE}{css}{WBASE}{WIDE[name]}</style></head><body><div class="page">{body}</div></body></html>')
+    shot(html, OUT / f"{PREFIX}{name}-wide.png", "1200,630")
 
 if not PREFIX:
     sheet = SRC / "sheet.html"
