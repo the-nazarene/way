@@ -135,7 +135,7 @@ test('the lens section: tagged, unquoted, verses pasted', async () => {
 test('citations, length and first person', async () => {
   let { problems, warnings } = await check({ ...good(), library_view: 'See [9].' }, passages, lookup);
   assert.ok(problems.some((p) => /\[9\]/.test(p)));
-  ({ problems } = await check({ ...good(), library_view: 'word '.repeat(400) }, passages, lookup));
+  ({ problems } = await check({ ...good(), library_view: 'word '.repeat(480) }, passages, lookup));
   assert.ok(problems.some((p) => /too long/.test(p)));
   ({ problems, warnings } = await check({ ...good(), short_answer: 'I think not.' }, passages, lookup));
   assert.deepEqual(problems, []);
@@ -336,6 +336,16 @@ test('the diet topic carries its talk brief: our notes, with the checked table, 
   assert.match(brief.brief, /Reads differently/);
   assert.doesNotMatch(brief.brief, /\*\*\[\d\d:\d\d\]\*\*/);   // no caption paragraphs
   assert.ok(diet.leads.some((l) => /James the Just/.test(l.text)));
+});
+
+test('an answer cut off for lack of room is never shown', async () => {
+  const reply = (stop_reason) => async () => new Response(JSON.stringify({
+    stop_reason, usage: { input_tokens: 10, output_tokens: 10 },
+    content: [{ type: 'tool_use', name: 'answer', input: { answerable: true, short_answer: 'Half an ans' } }],
+  }), { status: 200 });
+  const env = { ANTHROPIC_API_KEY: 'k' };
+  assert.equal((await callModel(env, 'q', [], reply('max_tokens'))).raw, null);
+  assert.equal((await callModel(env, 'q', [], reply('tool_use'))).raw.short_answer, 'Half an ans');
 });
 
 test('/answer does not exist without the token', async () => {
