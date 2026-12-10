@@ -6,7 +6,7 @@ The search bar's written answers read this file. Every question is routed to its
 
 **Rules.** A position opens with the claim itself (No. / Yes. / Probably not.), not with the library concludes: the answer is already labelled as the library's. It says it at exactly the strength its card or research argues: no stronger, no weaker. `strength` says how hard: `strong` (the evidence carries it), `leans` (the evidence points one way, no proof), `open` (the library's best reading of a thin record); answers show it as a label, so the caveat lives there and in limit, not in every sentence. A fourth value, `commitment`, is for the foundation only: what the library holds and practises and does not claim the sources prove. `level` says where the topic sits in the thesis (`thesis/THESIS.md`): `foundation`, `cornerstone 1` to `cornerstone 7`, `finding` or `open`; `thesis` names the page behind it on the thesis page (`site/src/thesis.html`), and is left out when there is none. The thesis is the source: a level here follows it, never the other way round. `against` is the other side at its best; `answer` takes it apart, conceding what is true and saying why the position still stands. No quotation marks in position, against, answer or limit. Evidence lines are held primary texts with a phrase copied word for word. `python scripts/build-positions.py` checks all of it and writes `site/search/src/positions.js`; the site build fails if that file is out of date. The search Worker must then be deployed for a change to reach answers.
 
-Format: see any entry below. Fields: status, strength, level, thesis, asks (the ways people ask, comma-separated), position, against, answer, limit, evidence (`path | exact phrase | what it shows`), research (`path → heading`).
+Format: see any entry below. Fields: status, strength, level, thesis, asks (the ways people ask, comma-separated), position, against, answer, limit, evidence (`path | exact phrase | what it shows`), research (`path → heading`). Optional: talks (`path | what it is`, or `path | what it is | brief`): the talks that are about the topic's question, shown first beside an answer; a `brief` gives the answer model our notes on that talk (its argument and its claims checked against the held texts) as a lead, never as a source. leads (`path | exact phrase | what it shows`): a held text a talk pointed to, checked word for word, given to the model beside the evidence but not yet part of the position.
 
 ## golden-rule · Does the Golden Rule cover animals? Is it wrong to kill animals for food?
 - status: draft
@@ -223,6 +223,11 @@ Format: see any entry below. Fields: status, strength, level, thesis, asks (the 
   - questions/sacrifice-culture-vegetarian-jesus.md → 4. The people closest to him held the same line
   - questions/sacrifice-culture-vegetarian-jesus.md → "Jesus ate fish — Luke 24:42–43 — and he fed thousands with fish. The vegetarian claim is fiction."
   - questions/nazarene-sect-sacrifice-and-diet.md → What to concede, early and in your own words
+- talks:
+  - podcast-archive/kameron-waters/09-the-gospel-catch-something-fishy-about-jesus-dinner.md | Kam's film on the whole fish question: the catch, the feeding, Luke 24, John 21 and the bread with James | brief
+  - podcast-archive/craig-wescoe/creation-care-church/019-friday-night-live-19-jesus-and-fish-in-the-new-testament.md | Craig Wescoe goes through every fish passage in the New Testament
+- leads:
+  - christianity/Incoming/jerome-lives-of-illustrious-men-full-text.md | brake and gave to James the Just | the Gospel according to the Hebrews, quoted by Jerome: the risen Jesus breaks bread with James
 
 ## table · Were James, Peter and the disciples vegetarian?
 - status: draft

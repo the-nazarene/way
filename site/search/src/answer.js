@@ -4,7 +4,11 @@
 // nothing else. The model never types scripture: it names a verse ("Mark 2:5")
 // and the King James text is pasted in here from the held file. Any other
 // quotation (Thomas, the Scrolls, a church father) must be an exact span of a
-// passage it was given. Talks never reach the model; they are listed as links.
+// passage it was given. Talk transcripts never reach the model; talks are
+// listed as links. A topic in POSITIONS.md may pin the talks that are about its
+// question: those are listed first, and one marked brief gives the model our
+// notes on the talk (its argument, and its claims checked against the held
+// texts) as a lead, never as a source.
 // Every check below either passes or the reader gets the closest card and the
 // passages instead, so a bad answer is never shown, only a plainer one.
 //
@@ -66,6 +70,7 @@ Rules:
 - Make the other side's best case, then answer it. mainstream gives the mainstream reading in its strongest, fairest form, a sentence or two. against gives the strongest passage on that side: a Bible verse by reference, or an exact quote from a held source passage, never a line from a card or from our research. reply then takes it apart: grant what is true in it, then show from the passages, cited [n], why it does not carry the conclusion. When a topic gives an answer to the case against, build reply on it. Never leave the other side unanswered, and never answer a weaker version of it than the one you gave.
 - Cite passages in prose as [n].
 - A topic position, when one is given above the passages, is the library's own summary of where it stands on the question's topic. Its thesis level says how it is held (lens point L27); a strength of commitment means the foundation: state it as a commitment, never as something the sources prove. Treat it like a card's position: lead with it, at its strength, build library_view on the evidence passages given for it, and build reply on its answer. It is a summary, not a source: never quote it; cite the passages.
+- A talk brief, when one is given with a topic, is the library's own notes on a talk that is about this question: the speaker's argument step by step, then a table of its claims checked against the held texts. It is a lead, never a source. Use it to see which texts bear on the question and how the case is built, and bring into library_view or reply the points that answer the question asked and whose row says Matches, each one resting on its verse (by reference) or on a passage given, cited [n]. Credit the speaker by name once, in plain prose (as Kameron Waters argues in his film The Gospel Catch), and never quote him. Where a row says Reads differently or Partly, say only what the held text supports. Leave out anything listed as not held or still to check, and anything the speaker marks as his own theory. A passage marked raised in a talk is a held text the talk pointed to: quote it like any other source.
 - Passages marked case file are the held texts the card's authors pinned as the evidence for this question. When the closest card answers the question, build the library's view on what they show, by name, not on the card's caveats alone. A caveat (the library stops short of certainty) qualifies the case; it never replaces it.
 - Cards are the library's checked positions; prefer them. Set card_match true only if the closest card [1] directly answers this question. Our-research passages are the team's notes, not sources: never quote them as evidence of what Jesus said.
 - If the passages don't actually answer the question, set answerable=false and say in one or two sentences what the library does and doesn't hold.
@@ -439,6 +444,7 @@ function prompt(q, passages, topics = []) {
     `The library's answer to it: ${t.answer}`,
     `What it stops short of: ${t.limit}`,
     t.research.length ? `Research behind it: ${t.research.map((r) => `${r.file} (${r.heading})`).join('; ')}` : '',
+    ...(t.talks || []).filter((k) => k.brief).map((k) => `Talk brief: ${k.title}, by ${k.speaker || 'the speaker'} (a lead, never a source; never quote it)\n${k.brief}`),
   ].filter(Boolean).join('\n')).join('\n\n');
   return `${pos ? pos + '\n\n' : ''}Passages:\n\n${body}\n\nQuestion: ${q}\n\nReply only by calling the answer tool.`;
 }
@@ -474,9 +480,23 @@ export function pickTopics(scored) {
 
 // The held texts behind a topic, as passages the model may quote.
 export function topicPassages(topics) {
-  return topics.flatMap(({ t }) => t.evidence.map((e) => ({
-    kind: 'source', title: e.what, header: `position evidence · ${t.title}`, file: e.file, line: e.phrase, url: REPO + e.file, text: e.text,
-  })));
+  return topics.flatMap(({ t }) => [
+    ...t.evidence.map((e) => ({
+      kind: 'source', title: e.what, header: `position evidence · ${t.title}`, file: e.file, line: e.phrase, url: REPO + e.file, text: e.text,
+    })),
+    ...(t.leads || []).map((e) => ({
+      kind: 'source', title: e.what, header: `raised in a talk, checked in the held text · ${t.title}`, file: e.file, line: e.phrase, url: REPO + e.file, text: e.text,
+    })),
+  ]);
+}
+
+// The talks pinned to a topic are about its question, so they are listed
+// before the ones the search found by a passing passage.
+const MAX_TALKS = 4;
+export function addTalks(pack, picked) {
+  const pinned = picked.flatMap(({ t }) => (t.talks || []).map((k) => ({ title: k.title, url: k.url, speakers: k.speaker || '' })));
+  const seen = new Set();
+  pack.talks = [...pinned, ...pack.talks].filter((k) => !seen.has(k.title) && seen.add(k.title)).slice(0, MAX_TALKS);
 }
 
 function addTopics(pack, picked) {
@@ -604,6 +624,7 @@ async function compose(env, question, { search, lookup = lookupVerses, now = new
     console.error(err);
   }
   addTopics(pack, picked);
+  addTalks(pack, picked);
   const topics = picked.map((p) => p.t);
   if (!pack.passages.length) return fallback('nothing in the library is close enough', pack);
   if (!env.ANTHROPIC_API_KEY) return fallback('written answers are switched off', pack);

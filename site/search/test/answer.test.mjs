@@ -6,7 +6,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { check, norm, canSpend, costOf, normQuestion, cosine, packFor, casePassages, routeScores, pickTopics, topicPassages, answer, outOfMoney, callModel, expand } from '../src/answer.js';
+import { check, norm, canSpend, costOf, normQuestion, cosine, packFor, casePassages, routeScores, pickTopics, topicPassages, addTalks, answer, outOfMoney, callModel, expand } from '../src/answer.js';
 import worker from '../src/index.js';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..', '..', '..');
@@ -306,6 +306,36 @@ test('POSITIONS: every topic has a strength, a position, a case against, an answ
     assert.ok(!/^the library (concludes|reads|treats|judges)/i.test(t.position), `${t.id} opens with the library, not the claim`);
     assert.ok(t.evidence.length && t.evidence.every((e) => e.text.includes(e.phrase.replace(/\s+/g, ' '))), `${t.id} evidence`);
   }
+});
+
+test('talks pinned to a topic are listed first, and a talk-raised text is a quotable source', () => {
+  const t = {
+    title: 'T', evidence: [{ file: 'a/Incoming/x.md', phrase: 'p', what: 'w', text: 'held words' }],
+    leads: [{ file: 'a/Incoming/y.md', phrase: 'q', what: 'bread with James', text: 'brake and gave to James the Just' }],
+    talks: [{ title: 'Pinned', url: 'u1', speaker: 'Kam', brief: 'notes' }, { title: 'Ep 2', url: 'u2', speaker: 'Craig' }],
+  };
+  const pack = { talks: [{ title: 'Ep 1', url: 'a' }, { title: 'Ep 2', url: 'b' }, { title: 'Ep 3', url: 'c' }, { title: 'Ep 4', url: 'd' }] };
+  addTalks(pack, [{ t }]);
+  assert.deepEqual(pack.talks.map((k) => k.title), ['Pinned', 'Ep 2', 'Ep 1', 'Ep 3']);
+  assert.equal(pack.talks[0].speakers, 'Kam');
+  const ps = topicPassages([{ t }]);
+  assert.equal(ps.length, 2);
+  assert.equal(ps[1].kind, 'source');
+  assert.match(ps[1].header, /raised in a talk/);
+  // a topic with no talks changes nothing
+  const plain = { talks: [{ title: 'Ep 1', url: 'a' }] };
+  addTalks(plain, [{ t: { title: 'U', evidence: [] } }]);
+  assert.deepEqual(plain.talks.map((k) => k.title), ['Ep 1']);
+});
+
+test('the diet topic carries its talk brief: our notes, with the checked table, and no transcript', async () => {
+  const { POSITIONS } = await import('../src/positions.js');
+  const diet = POSITIONS.find((p) => p.id === 'diet');
+  const brief = diet.talks.find((k) => k.brief);
+  assert.ok(brief && /Gospel Catch/.test(brief.title));
+  assert.match(brief.brief, /Reads differently/);
+  assert.doesNotMatch(brief.brief, /\*\*\[\d\d:\d\d\]\*\*/);   // no caption paragraphs
+  assert.ok(diet.leads.some((l) => /James the Just/.test(l.text)));
 });
 
 test('/answer does not exist without the token', async () => {
