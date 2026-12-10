@@ -471,6 +471,7 @@
 
   /* The bar keeps the reader's own words; the card that matched is named in
      the hint instead of replacing what they typed. */
+  var fromSearch = false;   // go() places the page itself; route() leaves it alone that once
   function go(card) {
     /* When the library panel is open the results are the point of the search;
        scrolling to the card would throw the reader straight past them. The
@@ -481,7 +482,7 @@
     } else {
       $('hint').textContent = 'Nearest card: ' + card.question + ' It is open below the library results.';
     }
-    if (location.hash !== '#/' + card.slug) location.hash = '#/' + card.slug; else renderCard(card);
+    if (location.hash !== '#/' + card.slug) { fromSearch = true; location.hash = '#/' + card.slug; } else renderCard(card);
   }
 
   /* Setting location.hash renders the room on the next task, so the card has
@@ -987,6 +988,8 @@
   }
 
   function route() {
+    var viaSearch = fromSearch;
+    fromSearch = false;
     var m = /^#\/([a-z0-9-]+)(?:\/(\d+))?/.exec(location.hash);
     var card = m ? DATA.cards.filter(function (c) { return c.slug === m[1]; })[0] : null;
     var om = /^#\/o\/([A-Za-z0-9_-]+)/.exec(location.hash);
@@ -1002,7 +1005,13 @@
     $('objpage').hidden = true;
     $('home').hidden = true;
     $('room').hidden = false;
-    if (!current || current.slug !== card.slug) renderCard(card);
+    if (!current || current.slug !== card.slug) {
+      renderCard(card);
+      /* A card pulled from the drawer opens at its top. The drawer sits a long
+         way down the front page, and the page would otherwise keep that place:
+         on a phone, the middle or the end of the card. */
+      if (!viaSearch) window.scrollTo(0, 0);
+    }
     var rd = /^#\/[a-z0-9-]+\/read\/(\d+)/.exec(location.hash);
     if (rd && card.goDeeper && card.goDeeper[+rd[1]]) openResearch(card, +rd[1]);
     else if (m[2] && card.sources[+m[2]]) openReader(card.sources[+m[2]]); else closeReader();
