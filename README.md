@@ -54,7 +54,7 @@ As of October 2026 the repo lives in its own organization, [`the-nazarene`](http
 | The published website source | `jesus-site-reference/` |
 | **The Reading Room — the public front door to the cards** | `site/` — static site built from `questions/`, every source stamped HELD / NOT YET HELD by the build. See `site/README.md` |
 | **The Desk — a workbench, not a front page** | `site/` also holds the Desk: the same evidence on an open surface, reached from the nav's **deep research** link, a case file's OPEN ON THE DESK tab, or by link. See `site/DESK.md`. **`site/` is the viewer.** Contributors write cards and texts; the site reads what they write. You never need to open `site/` to contribute. |
-| The Jesus Way podcast raw transcripts | `podcast-archive/the-jesus-way/` (65 episodes) |
+| The Jesus Way podcast raw transcripts | `podcast-archive/the-jesus-way/` (70 episodes) |
 | Dr. James Tabor's "Paul" playlist, synthesized (77 videos) | `podcast-archive/dr-tabor/` |
 | Kameron Waters' channel transcripts (7 videos) | `podcast-archive/kameron-waters/` |
 
@@ -102,7 +102,7 @@ the-way/
 │
 └── podcast-archive/        ← Raw transcripts + synthesized research notes (working material)
     ├── README.md
-    ├── the-jesus-way/      ← The Jesus Way podcast (Aaron Abke & James Benefico) — 65 episodes, raw transcripts
+    ├── the-jesus-way/      ← The Jesus Way podcast (Aaron Abke & James Benefico) — 70 episodes, raw transcripts
     ├── dr-tabor/           ← Dr. James Tabor's "Paul" YouTube playlist — 77 videos, synthesized
     └── kameron-waters/     ← Kam Waters' channel (Christspiracy, The Way Skool) — 7 videos
 ```

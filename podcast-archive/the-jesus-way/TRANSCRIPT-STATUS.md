@@ -1,10 +1,10 @@
 # Jesus Way Podcast Transcript Status
 
-**Last Updated:** 2026-10-10
+**Last Updated:** 2026-12-10
 
 ---
 
-## ✅ TRANSCRIPTS COMPLETE (66 of 66 episodes) — all timestamped as of 2026-10-10
+## ✅ TRANSCRIPTS COMPLETE (70 of 70 episodes) — all timestamped as of 2026-12-10
 
 All available transcripts have been pulled from YouTube and appended to their respective markdown files.
 
@@ -15,6 +15,10 @@ Episodes 053–055 (Gregg Braden, Eastern Orthodox / Braden Wuerch, John St. Jul
 Episodes 056–065 were pulled on 2026-10-06 — transcript + stub summary (synthesized notes pending; indexed summaries added to `00-overview.md`).
 
 Episode 066 (Kyle Cease, posted 2026-10-08) was pulled on 2026-10-10 through Apify (yt-dlp was rate-limited).
+
+Episodes 067–070 (posted 2026-11-10 to 2026-12-04) were pulled on 2026-12-10 with `youtube-transcript-api` (yt-dlp hung on YouTube's throttling and Apify had no token set); the captions were saved in the script's cache and formatted by `scripts/pull-transcripts.py`. Transcript + stub summary; synthesized notes pending. The channel was checked through 2026-12-10.
+
+**Also not in the archive (clips, checked 2026-12-10):** `Uct8lIqwYz0` Proof That Paul Was NOT Accepted By Peter (41:56, 2026-11-17); `pAWYj8krLeM` Why The Bible CANNOT Be Infallible (8:56, 2026-11-12).
 
 **Not in the archive (short, unnumbered uploads on the channel, checked 2026-10-10):** `WCRVzKB99g0` Essenes bathing, with Veda Austin (19:41, 2026-07-20); `6OShBYWuzNo` PROOF Paul was a false prophet (10:31, 2026-05-11); `aJ17YN916kY` Responding to InspiringPhilosophy (9:37, 2026-08-11). Pull them if they become useful.
 
@@ -86,6 +90,10 @@ Episode 066 (Kyle Cease, posted 2026-10-08) was pulled on 2026-10-10 through Api
 | 64 | `064-spiritual-warfare-darius-j-wright.md` | ✅ Done (2026-10-06) |
 | 65 | `065-why-christians-hate-jesus-salvation-teachings.md` | ✅ Done (2026-10-06) |
 | 66 | `066-why-humanity-is-outgrowing-religion-kyle-cease.md` | ✅ Done (2026-10-10) |
+| 67 | `067-only-verse-endorsing-paul-is-a-forgery-david-the-nazarene.md` | ✅ Done (2026-12-10) |
+| 68 | `068-wes-huff-plagiarism-scandal-christian-apologetics.md` | ✅ Done (2026-12-10) |
+| 69 | `069-number-one-text-for-living-the-jesus-way.md` | ✅ Done (2026-12-10) |
+| 70 | `070-romes-apostolic-succession-original-church-was-nazarene.md` | ✅ Done (2026-12-10) |
 
 ---
 
@@ -93,9 +101,9 @@ Episode 066 (Kyle Cease, posted 2026-10-08) was pulled on 2026-10-10 through Api
 
 | Status | Count |
 |--------|-------|
-| ✅ Completed | 65 |
+| ✅ Completed | 69 |
 | ✅ Captions disabled at source, transcribed locally with Whisper (ep. 045) | 1 |
-| **Total** | **66** |
+| **Total** | **70** |
 
 ---
 

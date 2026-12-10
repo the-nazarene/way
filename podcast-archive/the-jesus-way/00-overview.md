@@ -2,7 +2,7 @@
 
 This folder contains episode-by-episode research notes for **The Jesus Way Podcast**, hosted by Aaron Abke and James Benefico (with frequent co-host Kameron Waters). The podcast recovers what Jesus (Yeshua) actually taught -- before Paul, before Nicaea, before institutional Christianity reshaped the message. Core thesis: Jesus was a Jewish reformer from the Nazarene/Essene tradition who taught salvation through repentance, love, and works -- not through blood atonement or belief-based confession.
 
-65 episodes are documented here, spanning foundational theology, historical origins, the Paul critique, diet and health, spiritual warfare, mystical practice, and guest deep dives. Most files contain a full summary, key teachings, scripture citations, and cross-tradition connections. (Episodes 43 and 47–52 are transcript-complete but their synthesized notes are still pending, so their index entries below are derived from the episode titles; episodes 53–55 include full synthesized research notes; episodes 56–65 were added 2026-10-06 with full transcripts and indexed summaries, synthesized notes pending.)
+70 episodes are documented here (067-070 added 2026-12-10: transcripts only, topics taken from the video descriptions until notes are written), spanning foundational theology, historical origins, the Paul critique, diet and health, spiritual warfare, mystical practice, and guest deep dives. Most files contain a full summary, key teachings, scripture citations, and cross-tradition connections. (Episodes 43 and 47–52 are transcript-complete but their synthesized notes are still pending, so their index entries below are derived from the episode titles; episodes 53–55 include full synthesized research notes; episodes 56–65 were added 2026-10-06 with full transcripts and indexed summaries, synthesized notes pending.)
 
 **Connection to the broader repo:** This is the backbone of the Christianity research. Findings here feed directly into `esoteric-knowledge/perennial-philosophy/`, the Ethiopian Bible collection (`esoteric-knowledge/christianity/ethiopian-bible/`), and Matt's synthesis docs (`esoteric-knowledge/christianity/matt-notes/`). The Jesus Way's "Two Ways" doctrine, works-based soteriology, and anti-sacrifice theology are confirmed independently by Hermetic, Kabbalistic, Law of One, and Sufi sources across the knowledge base.
 
@@ -40,6 +40,7 @@ Who Jesus actually was, where his movement came from, and what early Jewish Chri
 | 44 | `044-three-forgotten-nazarene-practices.md` | Scott Shepard: vegetarianism, fasting, prayer as Nazarene core practices |
 | 53 | `053-gregg-braden-essene-origins.md` | Gregg Braden: Essene origins, Gnostic cosmology, DNA, transhumanism |
 | 54 | `054-eastern-orthodox-search-original-christianity.md` | Braden Wuerch: Eastern Orthodoxy and the search for original Christianity |
+| 70 | `070-romes-apostolic-succession-original-church-was-nazarene.md` | Christian Florez: apostolic succession claims, Irenaeus and the Roman succession lists, Peter in Rome, and the Jerusalem community under James |
 
 ### The Paul Critique
 Systematic case that Paul hijacked Jesus's message and that "Christianity" is really "Paulianity."
@@ -52,6 +53,7 @@ Systematic case that Paul hijacked Jesus's message and that "Christianity" is re
 | 46 | `046-james-rejected-paul-scriptural-proof.md` | Scriptural proof James the Just opposed Paul's theology |
 | 56 | `056-responding-to-angela-scafidi.md` | Responding to Angela Scafidi's defense of Pauline theology, with Bart Ehrman clips |
 | 63 | `063-9-problems-with-paul.md` | Nine textual arguments that Paul was the false apostle Jesus warned about |
+| 67 | `067-only-verse-endorsing-paul-is-a-forgery-david-the-nazarene.md` | David The Nazarene: 2 Peter 3:16 as the one verse cited for Peter endorsing Paul, the Greek of the passage, and the second-century dating of 2 Peter |
 
 ### Challenging Core Doctrines
 Direct challenges to blood atonement, the Trinity, the rapture, and eternal hell.
@@ -111,6 +113,7 @@ Christ consciousness, shadow work, Swedenborg, Steiner, DNA activation, and inne
 | 59 | `059-hidden-water-codes-veda-austin.md` | Veda Austin: water as responsive intelligence, living-water baptism |
 | 61 | `061-secret-to-changing-reality-david-bayer.md` | David Bayer: beliefs create reality, desire plus non-resistance, Jesus on belief |
 | 62 | `062-kundalini-awakening-holy-spirit-chris-sartain.md` | Chris Sartain: Kundalini as the Holy Spirit baptism, chrism, Gospel of Philip |
+| 69 | `069-number-one-text-for-living-the-jesus-way.md` | Solo: the text Aaron says most helps him live the Jesus Way (the description links *A Course in Miracles*), framed by Mark 4:33-34 |
 
 ### NDEs and Afterlife Evidence
 Near-death experiences as empirical validation of Jesus's works-based gospel.
@@ -129,6 +132,7 @@ Leaving fundamentalism, nonviolence, and the gap between Jesus and modern Christ
 | 14 | `14-jesus-and-war.md` | Radical nonviolence, enemy love, Christianity and war |
 | 58 | `058-ex-hebrew-israelite-malaki-macabee.md` | Malaki Macabee: leaving the Black Hebrew Israelites for the Nazarene way |
 | 60 | `060-kam-waters-felony-saving-dogs.md` | Kam Waters: felony charge for rescuing dogs from torture |
+| 68 | `068-wes-huff-plagiarism-scandal-christian-apologetics.md` | With Kameron Waters: the plagiarism accusation against Wes Huff, Christian apologetics, and a review of the January 2025 debate with him |
 
 ---
 
