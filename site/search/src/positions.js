@@ -97,7 +97,9 @@ export const POSITIONS = [
     "file": "thesis/THESIS.md",
     "heading": "How we argue"
    }
-  ]
+  ],
+  "talks": [],
+  "leads": []
  },
  {
   "id": "atonement",
@@ -158,7 +160,9 @@ export const POSITIONS = [
     "file": "questions/blood-atonement-and-salvation.md",
     "heading": "\"Mark 10:45 — 'the Son of Man came to give his life as a ransom for many.' That's in Mark, not Matthew.\""
    }
-  ]
+  ],
+  "talks": [],
+  "leads": []
  },
  {
   "id": "paul",
@@ -225,7 +229,9 @@ export const POSITIONS = [
     "file": "questions/pauls-legitimacy.md",
     "heading": "\"Galatians 1:18-19 destroys your whole premise. He spent fifteen days with Peter and met James.\""
    }
-  ]
+  ],
+  "talks": [],
+  "leads": []
  },
  {
   "id": "trinity",
@@ -286,7 +292,9 @@ export const POSITIONS = [
     "file": "questions/trinity-deity-of-jesus.md",
     "heading": "\"Thomas says 'My Lord and my God' and Jesus accepts it. John 20:28 ends the argument.\""
    }
-  ]
+  ],
+  "talks": [],
+  "leads": []
  },
  {
   "id": "rapture",
@@ -343,7 +351,9 @@ export const POSITIONS = [
     "file": "questions/rapture-end-times.md",
     "heading": "5. The paper trail is a bibliography, not a conspiracy theory"
    }
-  ]
+  ],
+  "talks": [],
+  "leads": []
  },
  {
   "id": "hell",
@@ -398,7 +408,9 @@ export const POSITIONS = [
     "file": "questions/hell-afterlife.md",
     "heading": "\"Matthew 25:46 says 'eternal punishment' — the same word as 'eternal life.' You can't have one without the other.\""
    }
-  ]
+  ],
+  "talks": [],
+  "leads": []
  },
  {
   "id": "origins",
@@ -465,7 +477,9 @@ export const POSITIONS = [
     "file": "questions/essene-nazarene-origins.md",
     "heading": "\"Jesus can't have been an Essene — he ate with sinners, healed on the Sabbath, and drank wine. The Essenes were rigid separatists.\""
    }
-  ]
+  ],
+  "talks": [],
+  "leads": []
  },
  {
   "id": "kingdom",
@@ -526,7 +540,9 @@ export const POSITIONS = [
     "file": "questions/two-ways-kingdom-within.md",
     "heading": "\"'Within you' is a mistranslation — *entos hymon* means 'among you,' 'in your midst.'\""
    }
-  ]
+  ],
+  "talks": [],
+  "leads": []
  },
  {
   "id": "sacrifice",
@@ -593,7 +609,9 @@ export const POSITIONS = [
     "file": "questions/sacrifice-culture-vegetarian-jesus.md",
     "heading": "\"Jesus commands a Temple sacrifice. Matthew 8:4, Mark 1:44, Luke 5:14 — 'Go, show yourself to the priest, and offer the gift that Moses commanded.' Triple-attested red text. Your thesis is dead.\""
    }
-  ]
+  ],
+  "talks": [],
+  "leads": []
  },
  {
   "id": "diet",
@@ -659,6 +677,31 @@ export const POSITIONS = [
    {
     "file": "questions/nazarene-sect-sacrifice-and-diet.md",
     "heading": "What to concede, early and in your own words"
+   }
+  ],
+  "talks": [
+   {
+    "file": "podcast-archive/kameron-waters/09-the-gospel-catch-something-fishy-about-jesus-dinner.md",
+    "title": "The Gospel Catch: Something Fishy About Jesus' Dinner?",
+    "url": "https://www.youtube.com/watch?v=IgKI-3zUXWw",
+    "speaker": "Kameron Waters",
+    "note": "Kam's film on the whole fish question: the catch, the feeding, Luke 24, John 21 and the bread with James",
+    "brief": "The argument, step by step:\n1. **The scale is different now** (02:41). Humans kill 1.1 to 2.2 trillion fish a year, with 20 million tonnes of bycatch. Even if Jesus ate fish, a linen net is nothing like this.\n2. **The miraculous catch grows in the telling** (03:43). Mark 1 and Matthew have no catch; only Luke 5 does, and there the nets tear and the men leave fishing. John 1 has no boat. He calls it legendary development.\n3. **The feeding is about bread** (04:47 to 06:24). The blessing, breaking and leftovers centre on loaves. When Jesus recalls it (Matthew 16, Mark 8) he names loaves only. The Didache and Irenaeus mention bread and no fish, and he lists Clement of Alexandria, Arnobius, Cyril of Jerusalem, Augustine, Chrysostom and Theodore of Heraclea as discussing the miracle as bread alone. He says no papyrus before 200 CE has the fish.\n4. **Luke 24 is the only place Jesus eats fish, and it is unstable** (06:29 to 08:53).\n   - The manuscripts differ on the food (he says boiled fish in some, broiled fish and honeycomb in others).\n   - Tertullian mentions only the honeycomb.\n   - N. T. Wright and John Dominic Crossan read the chapter as crafted literature.\n   - Stylometry puts Luke 24 closer to Acts than to the rest of Luke. He gives the method as 96 to 98% accurate and reads the gap as a later hand, decades after Luke's core.\n   - He compares it to the long ending of Mark, which Wes Huff himself does not accept as original.\n5. **John 21 is an appendix** (12:02). John closes at 20:30-31; chapter 21 reads like Luke 5 and Luke 24 recombined. Here the net does not break.\n6. **Three Greek words are flattened into \"fish\"** (13:37): *prosphagion* (21:5), *opsarion* (21:9, 10, 13) and *ichthys* (21:11).\n   - *Prosphagion* means anything eaten with bread; he cites the Septuagint's Leviticus 2:1.\n   - *Opsarion* comes from *opson*, any relish or side dish. He cites Homer (a relish of onions), James Davidson's *Courtesans and Fishcakes*, Plato and Socrates on the *opson* as indulgence, and the second-century grammarian Phrynichus Arabius (\"Finicius Arabius\" in the captions) for the wide sense still being current.\n   - Against Wes Huff: *opsarion* is not in Luke at all, and *optos* (broiled, Luke 24:42) is not related to it.\n7. **His own theory, labelled as such** (16:43 to 22:50).\n   - *Ichthys* is the acronym and the secret sign.\n   - 153 is a triangular number, sacred to Pythagoreans, who refused flesh and sacrifice. Josephus and Philo link the Essenes with Pythagoreans.\n   - The vesica piscis has the ratio 265:153, close to the square root of three. Augustine notes that 153 is triangular.\n   - Thomas 8: the fisherman keeps the one large fish and throws the rest back; John 21 has 153 *large* fish. He adds that Elaine Pagels reads John as a polemic against Thomas.\n   - Iamblichus, *Life of Pythagoras*: Pythagoras names the number of fish in a net and has them released.\n   - Jesus asks for the *opson* they caught, not the *ichthys*. Perhaps greens, nettles or sea vegetables came up in the net. He cites Hippocrates, Diocles, Galen and Athenaeus (\"Athanasius\" in the captions) for vegetable *opson*.\n8. **The earlier resurrection meal is bread with James** (23:04). Jerome, Origen and Epiphanius know a Hebrew gospel, which he takes to be earlier than Greek Matthew. In it the risen Jesus appears first to James and they break bread. Hegesippus: James ate no flesh and wore no wool. If Mary raised James that way, did she raise Jesus differently?\n9. **The community** (24:22). The Nazarenes and Ebionites refused meat and sacrifice. Paul calls the vegetable-eaters weak (Romans 14) and never settles it by saying the Lord ate meat. The title on the cross reads \"the Nazarene\", a sect and not a town; he says Netflix flagged this point in *Christspiracy*.\n\nIts claims, checked against the held texts:\n| Claim | Held text | Result |\n|---|---|---|\n| Mark 1 has no miraculous catch; Luke 5 does, and the net breaks | KJV Mark 1:16-20; Luke 5:6, \"their net brake\" | Matches |\n| Luke 5 uses *ichthys* | Westcott-Hort Luke 5:6, ιχθυων | Matches |\n| When Jesus recalls the feedings he names loaves only | KJV Mark 8:19-20; Matthew 16:9-10 | Matches |\n| \"Every gospel\" has baskets of leftover bread | KJV Mark 6:43: \"twelve baskets full of the fragments, **and of the fishes**\" | **Reads differently in Mark.** John 6:13 is bread only; logged as A51 in `AUDIT-LIST.md` |\n| The Didache's bread has no fish | Didache 9, the thanksgiving over the cup and \"the piece [broken off the loaf]\"; no fish anywhere in the text | Matches, with a limit: it is the Eucharist prayer, not an account of the feeding |\n| Luke 24's food differs between manuscripts | Westcott-Hort Luke 24:42: ιχθυος οπτου μερος, a piece of broiled fish, no honeycomb. KJV adds \"and of an honeycomb\" | **Partly.** The honeycomb varies. The broiled fish is in the earliest text. A \"boiled fish\" reading is not in either held text |\n| John ends at 20:30-31 | KJV John 20:30-31 | Matches: it reads as a close. That chapter 21 is a later addition is a scholarly judgment, not in the text |\n| In John 21 the net does not break | KJV John 21:11, \"yet was not the net broken\" | Matches |\n| John 21's three words | Westcott-Hort John 21:5 προσφαγιον; 21:6, 8, 11 *ichthys*; 21:9, 10, 13 *opsarion* | Matches |\n| *Opsarion* appears only in John 21 | Westcott-Hort John 6:9, δυο οψαρια (also 6:11) | **Reads differently.** John's own feeding story calls the two fish *opsaria*. It is not in Luke, as the film says |\n| Thomas 8: the large fish kept, the rest thrown back | Thomas 8 (held translation) | Partly. It is a parable about \"the man\", and the large fish is chosen, not freed |\n| The Hebrew gospel: the risen Jesus breaks bread with James | Jerome, *Lives of Illustrious Men* 2: \"He brought bread and blessed and brake and gave to James the Just\" | Matches. Jerome calls it the Gospel according to the Hebrews and says Origen often uses it |\n| He appears *first* to James | Jerome: \"after he had given his grave clothes to the servant of the priest, appeared to James\" | Partly. James is the first named; Jerome does not say \"first\" |\n| The bread is \"exactly what Jesus said he wouldn't eat again until the kingdom\" | Jerome: \"James had sworn that he would not eat bread from that hour in which he drank the cup of the Lord\". KJV Luke 22:16 (\"I will not any more eat thereof\", of the Passover) and 22:18, Mark 14:25 (the fruit of the vine) | **Reads differently.** In Jerome the vow is James's, not Jesus's. Jesus's own vows are about the Passover and the cup |\n| James: holy from the womb, no flesh, no wool | Hegesippus in Eusebius, *Church History* 2.23: \"nor did he eat flesh\"; \"he wore not woolen but linen garments\" | Matches |\n| Paul calls the vegetable-eaters weak | KJV Romans 14:2 | Matches |\n| The cross reads \"the Nazarene\", not \"of Nazareth\" | Westcott-Hort John 19:19: ιησους ο ναζωραιος. KJV: \"JESUS OF NAZARETH\" | Matches for the word in John. That it names a sect is a reading (see the origins position) |\n| 153 is a triangular number | 1 + 2 + … + 17 = 153 | Matches (arithmetic) |\n\n**Not held, so not checked:**\n- Tertullian on the honeycomb\n- Irenaeus, Clement, Arnobius, Cyril, Augustine, Chrysostom and Theodore of Heraclea on the feeding as bread alone\n- \"No papyrus before 200 CE has the fish\"\n- N. T. Wright and Crossan on Luke 24\n- The stylometry study. The film names no author or paper aloud; the chart is on screen (about 08:00) and someone needs to watch it\n- The Greek Septuagint at Leviticus 2:1 (only Brenton's English is held)\n- Homer, Plato, Davidson, Phrynichus, Hippocrates, Diocles, Galen and Athenaeus on *opson*\n- Iamblichus on Pythagoras and the fishermen; Josephus and Philo on Essenes and Pythagoreans\n- Augustine on 153; the 265:153 ratio\n- Pagels on John and Thomas\n- The Netflix account"
+   },
+   {
+    "file": "podcast-archive/craig-wescoe/creation-care-church/019-friday-night-live-19-jesus-and-fish-in-the-new-testament.md",
+    "title": "Friday Night Live #19 - Jesus and fish in the New Testament",
+    "url": "https://www.youtube.com/watch?v=nl1nzm32ax8",
+    "speaker": "Craig Wescoe",
+    "note": "Craig Wescoe goes through every fish passage in the New Testament"
+   }
+  ],
+  "leads": [
+   {
+    "file": "christianity/Incoming/jerome-lives-of-illustrious-men-full-text.md",
+    "phrase": "brake and gave to James the Just",
+    "what": "the Gospel according to the Hebrews, quoted by Jerome: the risen Jesus breaks bread with James",
+    "text": "of the priest, appeared to James (for James had sworn that he would not eat bread from that hour in which he drank the cup of the Lord until he should see him rising again from among those that sleep)\" and again, a little later, it says \"Bring a table and bread,' said the Lord.\" And immediately it is added, \"He brought bread and blessed and brake and gave to James the Just and said to him, my brother eat thy bread, for the son of man is risen from among those that sleep.'\" And so he ruled the church of Jerusalem thirty years, that is until the seventh year of Nero, and was buried near the temple from which he had been cast down. His tombstone with its inscription was well known until the siege of Titus and the end of"
    }
   ]
  },
@@ -729,7 +772,9 @@ export const POSITIONS = [
     "file": "questions/nazarene-sect-sacrifice-and-diet.md",
     "heading": "What to concede, early and in your own words"
    }
-  ]
+  ],
+  "talks": [],
+  "leads": []
  },
  {
   "id": "resurrection",
@@ -790,7 +835,9 @@ export const POSITIONS = [
     "file": "questions/resurrection.md",
     "heading": "\"If Christ has not been raised, your faith is futile — 1 Corinthians 15:14. The whole thing collapses without it.\""
    }
-  ]
+  ],
+  "talks": [],
+  "leads": []
  },
  {
   "id": "inerrancy",
@@ -851,7 +898,9 @@ export const POSITIONS = [
     "file": "questions/is-the-bible-inerrant.md",
     "heading": "8. Why it matters: a flat book lets any verse outvote Jesus"
    }
-  ]
+  ],
+  "talks": [],
+  "leads": []
  },
  {
   "id": "torah",
@@ -912,7 +961,9 @@ export const POSITIONS = [
     "file": "questions/jesus-and-the-torah.md",
     "heading": "\"Mark 7:19 — 'thus he declared all foods clean.' That kills your vegetarian Jesus *and* James's Acts 15 food decrees.\""
    }
-  ]
+  ],
+  "talks": [],
+  "leads": []
  },
  {
   "id": "john",
@@ -967,7 +1018,9 @@ export const POSITIONS = [
     "file": "questions/how-we-read-john.md",
     "heading": "The honest cost — what this principle takes from us"
    }
-  ]
+  ],
+  "talks": [],
+  "leads": []
  },
  {
   "id": "thomas",
@@ -1022,7 +1075,9 @@ export const POSITIONS = [
     "file": "questions/the-gospel-of-thomas.md",
     "heading": "\"Thomas 114. Read it out loud and you're done.\""
    }
-  ]
+  ],
+  "talks": [],
+  "leads": []
  },
  {
   "id": "method",
@@ -1083,7 +1138,9 @@ export const POSITIONS = [
     "file": "questions/method-and-criteria.md",
     "heading": "\"You've reinvented Marcion. Same canon surgery, same anti-sacrifice God, same discarded Hebrew cult — you just cut Paul instead of the Jews.\""
    }
-  ]
+  ],
+  "talks": [],
+  "leads": []
  },
  {
   "id": "grace",
@@ -1144,7 +1201,9 @@ export const POSITIONS = [
     "file": "questions/what-we-actually-offer.md",
     "heading": "\"'Be perfect as your Father is perfect.' That's an impossible standard, which is exactly why you need substitution.\""
    }
-  ]
+  ],
+  "talks": [],
+  "leads": []
  },
  {
   "id": "nazarene-sect",
@@ -1211,7 +1270,9 @@ export const POSITIONS = [
     "file": "questions/nazarene-sect-sacrifice-and-diet.md",
     "heading": "HOLE 3 — Thomas 14 and Q 10:8. The best weapons against us, in our own `Incoming/` folder."
    }
-  ]
+  ],
+  "talks": [],
+  "leads": []
  },
  {
   "id": "nonviolence",
@@ -1268,7 +1329,9 @@ export const POSITIONS = [
     "file": "christianity/early-christian-pacifism-before-constantine.md",
     "heading": "The Constantine Reversal"
    }
-  ]
+  ],
+  "talks": [],
+  "leads": []
  },
  {
   "id": "fasting",
@@ -1331,7 +1394,9 @@ export const POSITIONS = [
     "file": "christianity/fasting-removed-from-bible.md",
     "heading": "Early Church Practice"
    }
-  ]
+  ],
+  "talks": [],
+  "leads": []
  },
  {
   "id": "communion",
@@ -1388,7 +1453,9 @@ export const POSITIONS = [
     "file": "christianity/didache-eucharist-vs-pauline-eucharist.md",
     "heading": "Didache 14: Where the Didache *Does* Say \"Sacrifice\""
    }
-  ]
+  ],
+  "talks": [],
+  "leads": []
  },
  {
   "id": "james-the-just",
@@ -1455,7 +1522,9 @@ export const POSITIONS = [
     "file": "questions/pauls-legitimacy.md",
     "heading": "3. James ruled, and Paul reversed it in writing"
    }
-  ]
+  ],
+  "talks": [],
+  "leads": []
  },
  {
   "id": "theosis",
@@ -1512,7 +1581,9 @@ export const POSITIONS = [
     "file": "christianity/eastern-orthodox-theosis-closest-to-original.md",
     "heading": "What Eastern Orthodoxy Gets Right (and Wrong)"
    }
-  ]
+  ],
+  "talks": [],
+  "leads": []
  },
  {
   "id": "old-testament-violence",
@@ -1573,7 +1644,9 @@ export const POSITIONS = [
     "file": "questions/method-and-criteria.md",
     "heading": "\"You've reinvented Marcion. Same canon surgery, same anti-sacrifice God, same discarded Hebrew cult — you just cut Paul instead of the Jews.\""
    }
-  ]
+  ],
+  "talks": [],
+  "leads": []
  },
  {
   "id": "shadow-work",
@@ -1630,6 +1703,8 @@ export const POSITIONS = [
     "file": "christianity/shadow-work-missing-half-of-christianity.md",
     "heading": "What Went Wrong: Sin/Shame Theology as Shadow Suppression"
    }
-  ]
+  ],
+  "talks": [],
+  "leads": []
  }
 ];
