@@ -45,7 +45,8 @@ const CARD_SCORE = 0.55;            // closest card shown first in a fallback at
 const BANK_MATCH = 0.9;             // cosine to an approved question; paraphrases score 0.88-0.96, near misses up to 0.86
 const MAX_VERSES = 6;               // one reference pastes at most this many verses
 const SOFT_WORDS = 240;             // prose length asked for
-const HARD_WORDS = 420;             // prose length past which the answer is not shown
+const HARD_WORDS = 480;             // prose length past which the answer is not shown
+const MAX_TOKENS = 4000;            // room for the whole answer; a long one with its quotations ran to about 2,000
 const MAX_QUESTION = 300;
 const CASE_PINS = 8;                // held texts from the matched card's case file given to the model
 const ROUTE_MIN = 0.55;             // cosine (plus word bonus) a topic needs before its position goes to the model
@@ -70,7 +71,7 @@ Rules:
 - Make the other side's best case, then answer it. mainstream gives the mainstream reading in its strongest, fairest form, a sentence or two. against gives the strongest passage on that side: a Bible verse by reference, or an exact quote from a held source passage, never a line from a card or from our research. reply then takes it apart: grant what is true in it, then show from the passages, cited [n], why it does not carry the conclusion. When a topic gives an answer to the case against, build reply on it. Never leave the other side unanswered, and never answer a weaker version of it than the one you gave.
 - Cite passages in prose as [n].
 - A topic position, when one is given above the passages, is the library's own summary of where it stands on the question's topic. Its thesis level says how it is held (lens point L27); a strength of commitment means the foundation: state it as a commitment, never as something the sources prove. Treat it like a card's position: lead with it, at its strength, build library_view on the evidence passages given for it, and build reply on its answer. It is a summary, not a source: never quote it; cite the passages.
-- A talk brief, when one is given with a topic, is the library's own notes on a talk that is about this question: the speaker's argument step by step, then a table of its claims checked against the held texts. It is a lead, never a source. Use it to see which texts bear on the question and how the case is built, and bring into library_view or reply the points that answer the question asked and whose row says Matches, each one resting on its verse (by reference) or on a passage given, cited [n]. Credit the speaker by name once, in plain prose (as Kameron Waters argues in his film The Gospel Catch), and never quote him. Where a row says Reads differently or Partly, say only what the held text supports. Leave out anything listed as not held or still to check, and anything the speaker marks as his own theory. A passage marked raised in a talk is a held text the talk pointed to: quote it like any other source.
+- A talk brief, when one is given with a topic, is the library's own notes on a talk that is about this question: the speaker's argument step by step, then a table of its claims checked against the held texts. It is a lead, never a source. Use it to see which texts bear on the question and how the case is built, and bring into library_view or reply the points that answer the question asked and whose row says Matches, each one resting on its verse (by reference) or on a passage given, cited [n]. Credit the speaker by name once, in plain prose (as Kameron Waters argues in his film The Gospel Catch), and never quote him. Where a row says Reads differently or Partly, say only what the held text supports. Leave out anything listed as not held or still to check, and anything the speaker marks as his own theory. The brief adds no length: the word limits below still hold, so bring in only the two or three points that most directly answer the question. A passage marked raised in a talk is a held text the talk pointed to: quote it like any other source.
 - Passages marked case file are the held texts the card's authors pinned as the evidence for this question. When the closest card answers the question, build the library's view on what they show, by name, not on the card's caveats alone. A caveat (the library stops short of certainty) qualifies the case; it never replaces it.
 - Cards are the library's checked positions; prefer them. Set card_match true only if the closest card [1] directly answers this question. Our-research passages are the team's notes, not sources: never quote them as evidence of what Jesus said.
 - If the passages don't actually answer the question, set answerable=false and say in one or two sentences what the library does and doesn't hold.
@@ -530,7 +531,7 @@ export async function callModel(env, q, passages, fetcher = fetch, topics = []) 
 
 async function post(env, request, fetcher = fetch) {
   const model = modelOf(env);
-  const body = JSON.stringify({ model, max_tokens: 2000, ...request });
+  const body = JSON.stringify({ model, max_tokens: MAX_TOKENS, ...request });
   let r;
   for (const key of keysOf(env)) {
     r = await fetcher(API, {
@@ -549,7 +550,10 @@ async function post(env, request, fetcher = fetch) {
   if (!r.ok) throw new Error('Anthropic: every key is out of credit');
   const msg = await r.json();
   const use = (msg.content || []).find((b) => b.type === 'tool_use');
-  return { raw: use ? use.input : null, cost: costOf(msg.usage || {}, model), model };
+  // An answer that ran out of room is cut off part-way: fields missing, or a
+  // quotation stopped mid-sentence. It is never shown.
+  if (msg.stop_reason === 'max_tokens') console.log(JSON.stringify({ answer_cut_off: true }));
+  return { raw: use && msg.stop_reason !== 'max_tokens' ? use.input : null, cost: costOf(msg.usage || {}, model), model };
 }
 
 const cardOf = (c) => (c ? { title: c.title, url: c.url, file: c.file } : null);
