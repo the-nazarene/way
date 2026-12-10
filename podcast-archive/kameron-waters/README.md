@@ -18,6 +18,7 @@ Numbered oldest-first by upload date.
 | 06 | `06-ufc-champion-stopped-eating-meat.md` | The Real Reason This UFC Champion Stopped Eating Meat |
 | 07 | `07-vegan-bodybuilder-bet-with-god.md` | This Vegan Bodybuilder Made a Bet With God. Then He Won His Pro Card. |
 | 08 | `08-nazdogs-03-thanksgiving-lie-last-supper-cover-up.md` | The Thanksgiving Lie & the Last Supper Cover-Up \| NazDogs Episode 3 (livestream, 2026-11-29, 4:28:12; **notes**: the fish stories, a wineless Eucharist, the Passover lamb) |
+| 09 | `09-the-gospel-catch-something-fishy-about-jesus-dinner.md` | The Gospel Catch: Something Fishy About Jesus' Dinner? (short film, 2025-05-06, 27:56, from the Christspiracy channel; added 2026-12-10, so out of date order; **notes**: the whole fish argument, 18 claims checked against held texts) |
 
 ## Guest appearances
 
