@@ -11,7 +11,9 @@ What it does, per archive file:
      explicit map passed with --map)
   2. fetches the English captions as timed segments — from Apify when
      APIFY_TOKEN is set (no rate limits, a fraction of a cent per video), else
-     from yt-dlp (free, but YouTube throttles after a few videos)
+     from the youtube-transcript-api library when it is installed (free, no
+     key: `python -m pip install youtube-transcript-api`), else from yt-dlp
+     (free, but YouTube throttles after a few videos and it can hang)
   3. rewrites everything from `## Full Transcript` down as timestamped
      paragraphs, leaving the synthesized header above it untouched
 
@@ -23,7 +25,8 @@ Usage:
 
 Options:
   --map FILE        JSON of {"<file path>": "<youtube id>"} for files whose header has no link
-  --source apify|yt-dlp|auto   default auto: Apify if APIFY_TOKEN is set, else yt-dlp
+  --source apify|api|yt-dlp|auto   default auto: Apify if APIFY_TOKEN is set, else the
+                    youtube-transcript-api library if installed, else yt-dlp
   --lang CODE       caption language for the Apify path (default en; Kam's Costa Rica video is es)
   --sleep N         seconds between yt-dlp requests (default 12; YouTube 429s if you hurry)
   --only-missing    skip files whose transcript already carries timestamps
@@ -67,6 +70,41 @@ def mmss(ms: int) -> str:
 
 
 # ---------------------------------------------------------------- fetchers --
+
+def have_api() -> bool:
+    try:
+        import youtube_transcript_api  # noqa: F401
+        return True
+    except ImportError:
+        return False
+
+
+def fetch_api(yt_id: str, cache: Path, lang: str, sleep: float) -> list[tuple[int, str]] | None:
+    """youtube-transcript-api: free, no key. Saves a json3-shaped cache file so
+    a later run (or the yt-dlp path) reads the same captions."""
+    out = cache / f"{yt_id}.{lang}.json3"
+    if not (out.exists() and out.stat().st_size > 0):
+        from youtube_transcript_api import YouTubeTranscriptApi
+        try:
+            try:
+                segs = [(s.start, s.text) for s in YouTubeTranscriptApi().fetch(yt_id, languages=[lang])]
+            except AttributeError:      # library older than 1.0
+                segs = [(s["start"], s["text"]) for s in YouTubeTranscriptApi.get_transcript(yt_id, languages=[lang])]
+        except Exception as e:
+            print(f"    youtube-transcript-api: {type(e).__name__}: {str(e)[:200]}", file=sys.stderr)
+            return None
+        events = [{"tStartMs": int(start * 1000), "segs": [{"utf8": text}]} for start, text in segs]
+        out.write_text(json.dumps({"events": events}), encoding="utf-8")
+        time.sleep(sleep)
+    d = json.loads(out.read_text(encoding="utf-8"))
+    evs = []
+    for e in d.get("events", []):
+        text = "".join(s.get("utf8", "") for s in e.get("segs") or [])
+        text = re.sub(r"\s+", " ", html.unescape(text).replace("\n", " ")).strip()
+        if text:
+            evs.append((int(e.get("tStartMs", 0)), text))
+    return evs
+
 
 def fetch_ytdlp(yt_id: str, cache: Path, sleep: float) -> list[tuple[int, str]] | None:
     out = cache / f"{yt_id}.en.json3"
@@ -219,7 +257,7 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("files", nargs="+")
     ap.add_argument("--map", type=Path)
-    ap.add_argument("--source", choices=["apify", "yt-dlp", "auto"], default="auto")
+    ap.add_argument("--source", choices=["apify", "api", "yt-dlp", "auto"], default="auto")
     ap.add_argument("--lang", default="en", help="caption language code (Apify path); e.g. es for Kam's Costa Rica video")
     ap.add_argument("--sleep", type=float, default=12)
     ap.add_argument("--only-missing", action="store_true")
@@ -232,9 +270,12 @@ def main() -> int:
     token = os.environ.get("APIFY_TOKEN", "")
     source = a.source
     if source == "auto":
-        source = "apify" if token else "yt-dlp"
+        source = "apify" if token else ("api" if have_api() else "yt-dlp")
     if source == "apify" and not token:
         print("APIFY_TOKEN is not set; use --source yt-dlp", file=sys.stderr)
+        return 2
+    if source == "api" and not have_api():
+        print("youtube-transcript-api is not installed: python -m pip install youtube-transcript-api", file=sys.stderr)
         return 2
     print(f"caption source: {source}", file=sys.stderr)
 
@@ -264,6 +305,8 @@ def main() -> int:
             if evs is None:
                 # a cached yt-dlp pull is just as good
                 evs = fetch_ytdlp(yt_id, a.cache, 0) if (a.cache / f"{yt_id}.en.json3").exists() else None
+        elif source == "api":
+            evs = fetch_api(yt_id, a.cache, a.lang, min(a.sleep, 3))
         else:
             evs = fetch_ytdlp(yt_id, a.cache, a.sleep)
         if not evs:

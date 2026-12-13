@@ -5,6 +5,18 @@ are optional research aids that run on your own machine.
 
 ---
 
+## check-channels.py — what's new on the YouTube channels we follow
+
+`podcast-archive/channels.json` lists the channels the archive draws from. This script lists
+the videos each has posted that the repo doesn't hold yet. It only lists; it changes nothing.
+In Claude Code, `/channels` runs it, reports, and pulls the ones you pick.
+
+```
+python scripts/check-channels.py             # every channel, the latest 40 videos per tab
+python scripts/check-channels.py kameron     # one channel
+python scripts/check-channels.py --all       # the whole channel
+```
+
 ## pull-transcripts.py — timestamped transcripts for the podcast archive
 
 Every file in `podcast-archive/` carries its transcript as timestamped paragraphs
