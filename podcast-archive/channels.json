@@ -5,58 +5,80 @@
       "name": "The Jesus Way (Aaron Abke's channel)",
       "url": "https://www.youtube.com/channel/UC867Q451mPjjD52peYqpF4A",
       "folder": "podcast-archive/the-jesus-way",
-      "tabs": ["videos", "streams"],
+      "tabs": [
+        "videos",
+        "streams"
+      ],
       "title_match": "jesus way",
       "scope": "Only the Jesus Way podcast: numbered episodes, clips and unnumbered Jesus Way videos. Aaron's other series (Law of One, Spiritual Intelligence, MindScience, A Course in Miracles) are outside this repo's scope.",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Kameron Waters",
       "url": "https://www.youtube.com/@Kameron_Waters",
       "folder": "podcast-archive/kameron-waters",
-      "tabs": ["videos", "streams"],
+      "tabs": [
+        "videos",
+        "streams"
+      ],
       "scope": "Everything on Jesus, the Nazarenes, sacrifice and diet, including the NazDogs live episodes and debates.",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Christian Florez",
       "url": "https://www.youtube.com/@christianfflorez",
       "folder": "podcast-archive/christian-florez",
-      "tabs": ["videos", "streams"],
+      "tabs": [
+        "videos",
+        "streams"
+      ],
       "scope": "His Jesus-research videos. None pulled yet as of 2026-12-13; the folder is made with the first pull. His written research sheets are in extended-library/.",
-      "last_checked": "2026-12-10"
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Dr. James Tabor",
       "url": "https://www.youtube.com/@JamesTaborVideos",
       "folder": "podcast-archive/dr-tabor-channel",
-      "tabs": ["videos", "streams"],
+      "tabs": [
+        "videos",
+        "streams"
+      ],
       "scope": "The whole channel. 00-queue.md lists every video, including the ones left out and why.",
-      "last_checked": null
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Scott's Nazarene Way",
       "url": "https://www.youtube.com/@NazareneWay",
       "folder": "podcast-archive/scott-nazarene-way",
-      "tabs": ["videos", "streams"],
+      "tabs": [
+        "videos",
+        "streams"
+      ],
       "scope": "The whole channel.",
-      "last_checked": null
+      "last_checked": "2026-12-13"
     },
     {
       "name": "David The Nazarene",
       "url": "https://www.youtube.com/@DavidTheNazarene",
       "folder": "podcast-archive/david-the-nazarene",
-      "tabs": ["videos", "streams", "shorts"],
+      "tabs": [
+        "videos",
+        "streams",
+        "shorts"
+      ],
       "scope": "Every video is listed; notes are written for the most relevant ones first (PROCESSING-ROADMAP.md, Next Up 13).",
-      "last_checked": null
+      "last_checked": "2026-12-13"
     },
     {
       "name": "SixSeven Podcast",
       "url": "https://www.youtube.com/@SixSevenPodcast",
       "folder": "podcast-archive/sixseven-podcast",
-      "tabs": ["videos", "streams"],
+      "tabs": [
+        "videos",
+        "streams"
+      ],
       "scope": "The whole channel.",
-      "last_checked": null
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Shabbat Studies with Jen & Chris (playlist)",
@@ -64,31 +86,40 @@
       "folder": "podcast-archive/shabbat-studies",
       "tabs": [],
       "scope": "The playlist.",
-      "last_checked": null
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Craig Wescoe: Creation Care Church",
       "url": "https://www.youtube.com/@creationcarechurch",
       "folder": "podcast-archive/craig-wescoe",
-      "tabs": ["videos", "streams"],
+      "tabs": [
+        "videos",
+        "streams"
+      ],
       "scope": "The whole channel. Each note says whether the talk argues from Paul, at Craig's request.",
-      "last_checked": null
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Craig Wescoe: Vegan School",
       "url": "https://www.youtube.com/@veganschool",
       "folder": "podcast-archive/craig-wescoe",
-      "tabs": ["videos", "streams"],
+      "tabs": [
+        "videos",
+        "streams"
+      ],
       "scope": "The whole channel.",
-      "last_checked": null
+      "last_checked": "2026-12-13"
     },
     {
       "name": "Craig Wescoe: Bible Origin",
       "url": "https://www.youtube.com/@bibleorigin",
       "folder": "podcast-archive/craig-wescoe",
-      "tabs": ["videos", "streams"],
+      "tabs": [
+        "videos",
+        "streams"
+      ],
       "scope": "The whole channel.",
-      "last_checked": null
+      "last_checked": "2026-12-13"
     }
   ],
   "skip": {
